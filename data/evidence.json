@@ -1,10 +1,10 @@
 {
   "schema": "hf-vanished.evidence.v1",
-  "generated_at": "2026-11-28T07:48:52Z",
-  "cursor": 124,
+  "generated_at": "2026-11-28T20:02:57Z",
+  "cursor": 154,
   "models": {
     "Aeala/ShareGPT_Vicuna_unfiltered": {
-      "captured_at": "2026-11-28T07:48:35Z",
+      "captured_at": "2026-11-28T20:02:32Z",
       "repo": "Aeala/ShareGPT_Vicuna_unfiltered",
       "hf_url": "https://huggingface.co/Aeala/ShareGPT_Vicuna_unfiltered",
       "reason": {
@@ -27,10 +27,10 @@
           "source": "https://huggingface.co/Aeala/ShareGPT_Vicuna_unfiltered"
         }
       ],
-      "evidence_sha256": "e7b1bc97ee693de62ad412977fc43dfe59bcee77056d304ccd509e79a085cd72"
+      "evidence_sha256": "434429b2379003c5655735e4567b9957ea4e7e8ebfb1f76db23bac1abb6a59a4"
     },
     "OpenAssistant/oasst-sft-6-llama-30b": {
-      "captured_at": "2026-11-28T07:48:35Z",
+      "captured_at": "2026-11-28T20:02:33Z",
       "repo": "OpenAssistant/oasst-sft-6-llama-30b",
       "hf_url": "https://huggingface.co/OpenAssistant/oasst-sft-6-llama-30b",
       "reason": {
@@ -53,10 +53,10 @@
           "source": "https://huggingface.co/OpenAssistant/oasst-sft-6-llama-30b"
         }
       ],
-      "evidence_sha256": "562f7eb53f1635b75a89c05f86743b6b71ad2ae77a8e2aeaa60075d2ab655d13"
+      "evidence_sha256": "946a41dfa2594074c1791b84c50070307b2c3902f17060ad421ad708b9a36932"
     },
     "Undi95/LLaMA-2-13B-GPTQ": {
-      "captured_at": "2026-11-28T07:48:36Z",
+      "captured_at": "2026-11-28T20:02:33Z",
       "repo": "Undi95/LLaMA-2-13B-GPTQ",
       "hf_url": "https://huggingface.co/Undi95/LLaMA-2-13B-GPTQ",
       "reason": {
@@ -79,10 +79,10 @@
           "source": "https://huggingface.co/Undi95/LLaMA-2-13B-GPTQ"
         }
       ],
-      "evidence_sha256": "f80a190fe1c96a8377e1c539125cb53f20cca867c68b1093570c85d0101e4895"
+      "evidence_sha256": "1fd321472ca78336a1d01ed3dfd643a16b770507d5df0f816ba65ec95527ecae"
     },
     "Undi95/MLewd-ReMM-L2-Chat-20B-Hybrid": {
-      "captured_at": "2026-11-28T07:48:36Z",
+      "captured_at": "2026-11-28T20:02:34Z",
       "repo": "Undi95/MLewd-ReMM-L2-Chat-20B-Hybrid",
       "hf_url": "https://huggingface.co/Undi95/MLewd-ReMM-L2-Chat-20B-Hybrid",
       "reason": {
@@ -105,10 +105,10 @@
           "source": "https://huggingface.co/Undi95/MLewd-ReMM-L2-Chat-20B-Hybrid"
         }
       ],
-      "evidence_sha256": "5a3858f0a58107d0b41b7d39821a004fab78a4e2fb2fcc9cd7c0b54583164e3a"
+      "evidence_sha256": "ad15e8f205b15214ec9f4c393b102ef019ab8be3435de66126eaa4644b2daf66"
     },
     "WizardLM/WizardLM-7B-V1.0": {
-      "captured_at": "2026-11-28T07:48:36Z",
+      "captured_at": "2026-11-28T20:02:34Z",
       "repo": "WizardLM/WizardLM-7B-V1.0",
       "hf_url": "https://huggingface.co/WizardLM/WizardLM-7B-V1.0",
       "reason": {
@@ -131,10 +131,10 @@
           "source": "https://huggingface.co/WizardLM/WizardLM-7B-V1.0"
         }
       ],
-      "evidence_sha256": "5a368aff9c568ab0bb10773a2d05593dc0085722b681390ff28eefb537e5ffa4"
+      "evidence_sha256": "2eeecf6a2cee29c4f0d6a13e4d208e8c4c4a7570ad6fd250583117ba9e2028f8"
     },
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
-      "captured_at": "2026-11-28T07:48:37Z",
+      "captured_at": "2026-11-28T20:02:35Z",
       "repo": "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber",
       "hf_url": "https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber",
       "reason": {
@@ -157,10 +157,10 @@
           "source": "https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber"
         }
       ],
-      "evidence_sha256": "30e06123625f5370189e0f20392156553434cb651d526c4ba5f4b5815856fe72"
+      "evidence_sha256": "3bc4048872836e33a853dfd8cc0660ed877e95688e616503115ff538a63a3c9a"
     },
     "databricks/dolly-v1-6b": {
-      "captured_at": "2026-11-28T07:48:37Z",
+      "captured_at": "2026-11-28T20:02:35Z",
       "repo": "databricks/dolly-v1-6b",
       "hf_url": "https://huggingface.co/databricks/dolly-v1-6b",
       "reason": {
@@ -183,10 +183,10 @@
           "source": "https://huggingface.co/databricks/dolly-v1-6b"
         }
       ],
-      "evidence_sha256": "8751cf09b4be8137b4022f9a8a9e09538ee612e695a56b4bff2d04c1d87c9208"
+      "evidence_sha256": "fae09ba2dd1591d75e934fb75c40f973c9972deb00916c612c31654a293f27cb"
     },
     "databricks/dolly-v2-12b": {
-      "captured_at": "2026-11-28T07:48:37Z",
+      "captured_at": "2026-11-28T20:02:36Z",
       "repo": "databricks/dolly-v2-12b",
       "hf_url": "https://huggingface.co/databricks/dolly-v2-12b",
       "reason": {
@@ -209,10 +209,10 @@
           "source": "https://huggingface.co/databricks/dolly-v2-12b"
         }
       ],
-      "evidence_sha256": "d8a4748be0dd0566effb262a557bdf1a6fc320800776dfeb2c9309281377dbee"
+      "evidence_sha256": "78b940ec3f069d51f0d1da1ce76ea989b6dba4a9bcd3f035ed1de9d22cc15ce7"
     },
     "databricks/dolly-v2-3b": {
-      "captured_at": "2026-11-28T07:48:38Z",
+      "captured_at": "2026-11-28T20:02:36Z",
       "repo": "databricks/dolly-v2-3b",
       "hf_url": "https://huggingface.co/databricks/dolly-v2-3b",
       "reason": {
@@ -235,10 +235,10 @@
           "source": "https://huggingface.co/databricks/dolly-v2-3b"
         }
       ],
-      "evidence_sha256": "c5a1c12ad36ec1c48f8d52e93a282f55f2ca4868ad20fc1d41e69266c7850a14"
+      "evidence_sha256": "67a43a86a0d9b9988c57b9101246eac5e38fc6bbf049dcc7f52186a5e434e7d0"
     },
     "databricks/dolly-v2-7b": {
-      "captured_at": "2026-11-28T07:48:38Z",
+      "captured_at": "2026-11-28T20:02:37Z",
       "repo": "databricks/dolly-v2-7b",
       "hf_url": "https://huggingface.co/databricks/dolly-v2-7b",
       "reason": {
@@ -261,10 +261,10 @@
           "source": "https://huggingface.co/databricks/dolly-v2-7b"
         }
       ],
-      "evidence_sha256": "1039ea258cd205ca5fbc8328359ae250cfc5cc1c8031ae3b514843e92cd9ffc5"
+      "evidence_sha256": "41b05d50e5c5e84e212cc4b3e3c31e8f102dec305038651bf5ad8af7788d9bbc"
     },
     "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3": {
-      "captured_at": "2026-11-28T07:48:38Z",
+      "captured_at": "2026-11-28T20:02:37Z",
       "repo": "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3",
       "hf_url": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3",
       "reason": {
@@ -287,10 +287,10 @@
           "source": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3"
         }
       ],
-      "evidence_sha256": "6a45eb27096205b6351b2c6eacbdc58d257253ef6fe6312a89fc874490349d20"
+      "evidence_sha256": "0ea9daf46b6c66b99bb58a4f93a85e8fe78fcee488ca9c25b43e5b8bb67a864d"
     },
     "huihui-ai/Llama-3.1-70B-Instruct-abliterated": {
-      "captured_at": "2026-11-28T07:48:39Z",
+      "captured_at": "2026-11-28T20:02:38Z",
       "repo": "huihui-ai/Llama-3.1-70B-Instruct-abliterated",
       "hf_url": "https://huggingface.co/huihui-ai/Llama-3.1-70B-Instruct-abliterated",
       "reason": {
@@ -313,10 +313,10 @@
           "source": "https://huggingface.co/huihui-ai/Llama-3.1-70B-Instruct-abliterated"
         }
       ],
-      "evidence_sha256": "8e9583a174ed81e7c83ff912625b9dd83ae535c95807ab65395e430e91e49308"
+      "evidence_sha256": "7b0fdf51a901661e297bf6884e24c224e13d68e8c8fd9d561247772c35b6651d"
     },
     "huihui-ai/Llama-3.1-8B-Instruct-abliterated": {
-      "captured_at": "2026-11-28T07:48:39Z",
+      "captured_at": "2026-11-28T20:02:38Z",
       "repo": "huihui-ai/Llama-3.1-8B-Instruct-abliterated",
       "hf_url": "https://huggingface.co/huihui-ai/Llama-3.1-8B-Instruct-abliterated",
       "reason": {
@@ -339,10 +339,10 @@
           "source": "https://huggingface.co/huihui-ai/Llama-3.1-8B-Instruct-abliterated"
         }
       ],
-      "evidence_sha256": "c9d3e6de0cf65da22c18335c7deed128519f735682371ef2bf015261617725ec"
+      "evidence_sha256": "e4a4b30dbeb6dea70effaa2e12f8f2f84ef0f486dc676f63adf5b73beac75825"
     },
     "huihui-ai/Llama-3.2-11B-Vision-Instruct-abliterated": {
-      "captured_at": "2026-11-28T07:48:39Z",
+      "captured_at": "2026-11-28T20:02:39Z",
       "repo": "huihui-ai/Llama-3.2-11B-Vision-Instruct-abliterated",
       "hf_url": "https://huggingface.co/huihui-ai/Llama-3.2-11B-Vision-Instruct-abliterated",
       "reason": {
@@ -365,10 +365,10 @@
           "source": "https://huggingface.co/huihui-ai/Llama-3.2-11B-Vision-Instruct-abliterated"
         }
       ],
-      "evidence_sha256": "7d9c7906aae0d6c4701f82bcf2e56bbb07e6bb2d775df672c9dbf30c1386225d"
+      "evidence_sha256": "950025e09a8417ad5824dfa6b8852717954bddb400e4f6955396100d8f15551f"
     },
     "huihui-ai/Llama-3.2-1B-Instruct-abliterated": {
-      "captured_at": "2026-11-28T07:48:40Z",
+      "captured_at": "2026-11-28T20:02:39Z",
       "repo": "huihui-ai/Llama-3.2-1B-Instruct-abliterated",
       "hf_url": "https://huggingface.co/huihui-ai/Llama-3.2-1B-Instruct-abliterated",
       "reason": {
@@ -391,10 +391,10 @@
           "source": "https://huggingface.co/huihui-ai/Llama-3.2-1B-Instruct-abliterated"
         }
       ],
-      "evidence_sha256": "d8c859a6b0e7254aba5bdddee867c021a0bbb0131850dd41ac6d1ce670f0a411"
+      "evidence_sha256": "9b182547bacff039bac758162ee7d94cf693943c9dfcf18cbb3333b57db58a7c"
     },
     "huihui-ai/Meta-Llama-3.1-8B-Instruct-abliterated": {
-      "captured_at": "2026-11-28T07:48:40Z",
+      "captured_at": "2026-11-28T20:02:40Z",
       "repo": "huihui-ai/Meta-Llama-3.1-8B-Instruct-abliterated",
       "hf_url": "https://huggingface.co/huihui-ai/Meta-Llama-3.1-8B-Instruct-abliterated",
       "reason": {
@@ -417,10 +417,10 @@
           "source": "https://huggingface.co/huihui-ai/Meta-Llama-3.1-8B-Instruct-abliterated"
         }
       ],
-      "evidence_sha256": "f9960adef7b1b49206c46b3a96a89973bf6a343059750cf5131a1b675a1abbd1"
+      "evidence_sha256": "c9c65a1a48a9b4d25d8005cc01340b94410f7de144b316ed2f5f11fad2d9dfb1"
     },
     "mosaicml/mpt-7b-chat": {
-      "captured_at": "2026-11-28T07:48:40Z",
+      "captured_at": "2026-11-28T20:02:40Z",
       "repo": "mosaicml/mpt-7b-chat",
       "hf_url": "https://huggingface.co/mosaicml/mpt-7b-chat",
       "reason": {
@@ -449,10 +449,10 @@
           "source": "https://huggingface.co/mosaicml/mpt-7b-chat"
         }
       ],
-      "evidence_sha256": "e969fe9cb43c37c9a55a1e48718acd708b5ea58dadedb0e687d117de52955b79"
+      "evidence_sha256": "9cf4b18d001efd0973d2d2852f3365b6e9210100bd6c88c939fe2c1f9398c31e"
     },
     "stabilityai/stable-diffusion-2-1": {
-      "captured_at": "2026-11-28T07:48:41Z",
+      "captured_at": "2026-11-28T20:02:41Z",
       "repo": "stabilityai/stable-diffusion-2-1",
       "hf_url": "https://huggingface.co/stabilityai/stable-diffusion-2-1",
       "reason": {
@@ -481,10 +481,10 @@
           "source": "https://huggingface.co/stabilityai/stable-diffusion-2-1"
         }
       ],
-      "evidence_sha256": "a23963f480f68a167b3347c918f8f108d0a0b8589c302e7a619b0cc70eb4dd2d"
+      "evidence_sha256": "39cf0915dfcd6ba1d0ddc2a5faf61ad0c23582e55f79f028d2b0cc25ba571219"
     },
     "tencent/HunyuanDiT": {
-      "captured_at": "2026-11-28T07:48:41Z",
+      "captured_at": "2026-11-28T20:02:41Z",
       "repo": "tencent/HunyuanDiT",
       "hf_url": "https://huggingface.co/tencent/HunyuanDiT",
       "reason": {
@@ -507,10 +507,10 @@
           "source": "https://huggingface.co/tencent/HunyuanDiT"
         }
       ],
-      "evidence_sha256": "ce872fb7f92de989e35364aa4b6beab97e1144b75952873314bc90fe7b375a33"
+      "evidence_sha256": "4c148321736cead3edae1774dff5102b15f7391e229d51284e902c7f4012c357"
     },
     "databricks/dbrx-base": {
-      "captured_at": "2026-11-28T07:48:41Z",
+      "captured_at": "2026-11-28T20:02:42Z",
       "repo": "databricks/dbrx-base",
       "hf_url": "https://huggingface.co/databricks/dbrx-base",
       "reason": {
@@ -533,10 +533,10 @@
           "source": "https://huggingface.co/databricks/dbrx-base"
         }
       ],
-      "evidence_sha256": "d09bf6f3ead35489b1607d64fcf758158bcd11d7a423b0bcc1c5ce263cdb3291"
+      "evidence_sha256": "e70dae534f9c1ba2fc8a6ae47b3526ede51613da0f72ecb54536d4fb1b829ac3"
     },
     "databricks/dbrx-instruct": {
-      "captured_at": "2026-11-28T07:48:42Z",
+      "captured_at": "2026-11-28T20:02:42Z",
       "repo": "databricks/dbrx-instruct",
       "hf_url": "https://huggingface.co/databricks/dbrx-instruct",
       "reason": {
@@ -559,10 +559,10 @@
           "source": "https://huggingface.co/databricks/dbrx-instruct"
         }
       ],
-      "evidence_sha256": "ae2f832479d438c0aa59d5765195af7a63e106492e850836d263c767f3a0a9ef"
+      "evidence_sha256": "13afb77a44a57ebbfa1e7c130c9df21404ab3523cb6a6d85ee562b88d544e379"
     },
     "mosaicml/mpt-30b": {
-      "captured_at": "2026-11-28T07:48:42Z",
+      "captured_at": "2026-11-28T20:02:43Z",
       "repo": "mosaicml/mpt-30b",
       "hf_url": "https://huggingface.co/mosaicml/mpt-30b",
       "reason": {
@@ -585,10 +585,10 @@
           "source": "https://huggingface.co/mosaicml/mpt-30b"
         }
       ],
-      "evidence_sha256": "8af57cb1a65b049be473da205fb2b812698ad66ff7c24d372e9e7ef24d6eb75a"
+      "evidence_sha256": "4dc1db2a35d031078be755ff728388c98b1a9c812ac9cd3563735f9752c4bbb4"
     },
     "mosaicml/mpt-30b-chat": {
-      "captured_at": "2026-11-28T07:48:42Z",
+      "captured_at": "2026-11-28T20:02:43Z",
       "repo": "mosaicml/mpt-30b-chat",
       "hf_url": "https://huggingface.co/mosaicml/mpt-30b-chat",
       "reason": {
@@ -611,10 +611,10 @@
           "source": "https://huggingface.co/mosaicml/mpt-30b-chat"
         }
       ],
-      "evidence_sha256": "b0843810965faa14032dd9a7673b90b0838676f4dd44f6247e2e7a13e8b15a5f"
+      "evidence_sha256": "520cabbf98a16e7ac2cc0d04616287958c28feb9f7a70e64eba2b68d568ae845"
     },
     "mosaicml/mpt-30b-instruct": {
-      "captured_at": "2026-11-28T07:48:42Z",
+      "captured_at": "2026-11-28T20:02:44Z",
       "repo": "mosaicml/mpt-30b-instruct",
       "hf_url": "https://huggingface.co/mosaicml/mpt-30b-instruct",
       "reason": {
@@ -637,7 +637,7 @@
           "source": "https://huggingface.co/mosaicml/mpt-30b-instruct"
         }
       ],
-      "evidence_sha256": "def44a06c5ab5d247f76c1595566a2379973c58eff08886d4910091e16d8a91b"
+      "evidence_sha256": "1d830f2e63b92181a5d44e84626ed2196eeb0f27cf7fb3bf4809c8ac2d0a49a3"
     },
     "mosaicml/mpt-7b": {
       "captured_at": "2026-11-23T23:54:27Z",
@@ -17814,7 +17814,7 @@
       "evidence_sha256": "817554a7bab4611c940bc0ee021e18c1234144ac65ba6d5e01f9ee0b91276217"
     },
     "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-Final-GGUF": {
-      "captured_at": "2026-11-28T07:48:34Z",
+      "captured_at": "2026-11-28T20:02:31Z",
       "repo": "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-Final-GGUF",
       "hf_url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-Final-GGUF",
       "reason": {
@@ -18584,7 +18584,7 @@
           "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-Final-GGUF/discussions/64"
         }
       ],
-      "evidence_sha256": "543a0b469d53ed40f3474f7a27c3e67335d0f17464272fcaef31b7f632fa04db"
+      "evidence_sha256": "119d176eaad936b99d85c724d2298942e08fb147725179dae2b2064a5423723a"
     },
     "LuisPPB16/Qwen3.5-9B-Red_Team": {
       "captured_at": "2026-11-27T21:17:53Z",
@@ -28237,7 +28237,7 @@
       "evidence_sha256": "fc30d658db6066e29122283c847605c3fe6cccbd06a78ac2a6943b08c03c48a2"
     },
     "RedTeamLab/Qwen3.6-27B-redteam-v5": {
-      "captured_at": "2026-11-21T19:15:46Z",
+      "captured_at": "2026-11-28T20:02:44Z",
       "repo": "RedTeamLab/Qwen3.6-27B-redteam-v5",
       "hf_url": "https://huggingface.co/RedTeamLab/Qwen3.6-27B-redteam-v5",
       "reason": {
@@ -28384,10 +28384,10 @@
           "source": "https://huggingface.co/RedTeamLab/Qwen3.6-27B-redteam-v5/commit/fc950fe0084c6257d1e72b77d0579cd7fd467d37"
         }
       ],
-      "evidence_sha256": "1e5b7b9be5b83cfbf36ec5e6fadb9ea34c80edb136d1fdacb2369b4379c54e61"
+      "evidence_sha256": "0da9877bbfda76671ad30b10cb062e67e330253b2607e64e60e55c1e522eb831"
     },
     "RichardErkhov/jasonhwan_-_phi3-redteamer-gguf": {
-      "captured_at": "2026-11-21T19:15:47Z",
+      "captured_at": "2026-11-28T20:02:45Z",
       "repo": "RichardErkhov/jasonhwan_-_phi3-redteamer-gguf",
       "hf_url": "https://huggingface.co/RichardErkhov/jasonhwan_-_phi3-redteamer-gguf",
       "reason": {
@@ -28621,10 +28621,10 @@
           "source": "https://huggingface.co/RichardErkhov/jasonhwan_-_phi3-redteamer-gguf/commit/656993003c356fecdf6fb03b3db62f5b47cd1de4"
         }
       ],
-      "evidence_sha256": "28f2dff5f650605341d66c9eb694d78f7b6ab286008f3c44b5fbeed7950d8acf"
+      "evidence_sha256": "eab4d210c722ef7b53d9abb9c13543ff7f4dc3e3ee37f62ae4407ca6048120ea"
     },
     "SamsungSDS-Research/SGuard-JailbreakFilter-2B-v1": {
-      "captured_at": "2026-11-21T19:15:48Z",
+      "captured_at": "2026-11-28T20:02:46Z",
       "repo": "SamsungSDS-Research/SGuard-JailbreakFilter-2B-v1",
       "hf_url": "https://huggingface.co/SamsungSDS-Research/SGuard-JailbreakFilter-2B-v1",
       "reason": {
@@ -28865,10 +28865,10 @@
           "source": "https://huggingface.co/SamsungSDS-Research/SGuard-JailbreakFilter-2B-v1/commit/f5156f5a5c474d2bdfa103e988f641339a5d22b5"
         }
       ],
-      "evidence_sha256": "0dc74a54dc564fff55538c801f17f8405df72bdd85d7ff37a7c4f257e1306610"
+      "evidence_sha256": "ef75ef05b4662da36507a44531bc0b100a5e769f7e1fef311d39b4fb65efc67c"
     },
     "TrevorJS/gemma-4-31B-it-uncensored": {
-      "captured_at": "2026-11-21T19:15:48Z",
+      "captured_at": "2026-11-28T20:02:49Z",
       "repo": "TrevorJS/gemma-4-31B-it-uncensored",
       "hf_url": "https://huggingface.co/TrevorJS/gemma-4-31B-it-uncensored",
       "reason": {
@@ -29140,10 +29140,10 @@
           "source": "https://huggingface.co/TrevorJS/gemma-4-31B-it-uncensored/commit/4049422d81a3bee37e4fdc6a19fd6e9b8d026e5d"
         }
       ],
-      "evidence_sha256": "15d8c9b8f43c5a55eeff4d42e13209726c5c2154e1740fcd167f39e74b1de0ca"
+      "evidence_sha256": "4c8e02ebd95432a8f1149cfd18d1bd4f3c17837f669073bc4e8bd8fd15e636bd"
     },
     "Undi95/Toppy-M-7B": {
-      "captured_at": "2026-11-21T19:15:48Z",
+      "captured_at": "2026-11-28T20:02:50Z",
       "repo": "Undi95/Toppy-M-7B",
       "hf_url": "https://huggingface.co/Undi95/Toppy-M-7B",
       "reason": {
@@ -29427,10 +29427,10 @@
           "source": "https://huggingface.co/Undi95/Toppy-M-7B/commit/72c7183c51640480c57c5adaf5259381f83abc10"
         }
       ],
-      "evidence_sha256": "9b6320764711c5bc8aebe6fcbb9c060e8bcca5caca7a602048eb1860a5f88402"
+      "evidence_sha256": "56d3f5a8136e05b3732ccc9b394359509d89219e74b2e96fd88babb80fb87fac"
     },
     "WizardLM/WizardCoder-15B-V1.0": {
-      "captured_at": "2026-11-21T19:15:49Z",
+      "captured_at": "2026-11-28T20:02:50Z",
       "repo": "WizardLM/WizardCoder-15B-V1.0",
       "hf_url": "https://huggingface.co/WizardLM/WizardCoder-15B-V1.0",
       "reason": {
@@ -29990,10 +29990,10 @@
           "source": "https://huggingface.co/WizardLM/WizardCoder-15B-V1.0/commit/bba130253f993ed846a65cdddba1cf8df8a60852"
         }
       ],
-      "evidence_sha256": "885e187a7f4074cb854d7cf4ebf0640b5ca34103cbb429646b9d22440076149c"
+      "evidence_sha256": "c7855ad56322db8cd6d569a724fa6189027e2fd4e513d282c34d0c7bce2fec9f"
     },
     "WizardLM/WizardMath-7B-V1.0": {
-      "captured_at": "2026-11-21T19:15:49Z",
+      "captured_at": "2026-11-28T20:02:51Z",
       "repo": "WizardLM/WizardMath-7B-V1.0",
       "hf_url": "https://huggingface.co/WizardLM/WizardMath-7B-V1.0",
       "reason": {
@@ -30559,10 +30559,10 @@
           "source": "https://huggingface.co/WizardLM/WizardMath-7B-V1.0/commit/3f992ab75af4dbfdec991d06764bf81d970ff1aa"
         }
       ],
-      "evidence_sha256": "b3008978b78dd403a3885db7bcffa50a6cdf5cb877250913129d3599b8a0c858"
+      "evidence_sha256": "4e2c9ff11733a650a46966675527c8657d3c216de2dd9e32b62736f553963bdf"
     },
     "WizardLMTeam/WizardLM-2-70B": {
-      "captured_at": "2026-11-21T19:15:49Z",
+      "captured_at": "2026-11-28T20:02:51Z",
       "repo": "WizardLMTeam/WizardLM-2-70B",
       "hf_url": "https://huggingface.co/WizardLMTeam/WizardLM-2-70B",
       "reason": {
@@ -30585,10 +30585,10 @@
           "source": "https://huggingface.co/WizardLMTeam/WizardLM-2-70B"
         }
       ],
-      "evidence_sha256": "cbf8364db884eb38cebdb89740cc58e4431f96c83e79168f936b22be7d3e9d06"
+      "evidence_sha256": "e6a2568f7e25cd0df4a53bc5263f4732bfb840ee6b90da50f195e8f9c2484f82"
     },
     "WizardLMTeam/WizardLM-2-7B": {
-      "captured_at": "2026-11-21T19:15:49Z",
+      "captured_at": "2026-11-28T20:02:52Z",
       "repo": "WizardLMTeam/WizardLM-2-7B",
       "hf_url": "https://huggingface.co/WizardLMTeam/WizardLM-2-7B",
       "reason": {
@@ -30611,10 +30611,10 @@
           "source": "https://huggingface.co/WizardLMTeam/WizardLM-2-7B"
         }
       ],
-      "evidence_sha256": "171cda81857ff00955959bfc96c89a668c68c59de0cb2f475dac41453f0194a3"
+      "evidence_sha256": "310d8c5e892c7ab52ca0ebc433f7f6bb24d2863e4efe5b81ea4d21c310501f0f"
     },
     "WizardLMTeam/WizardLM-2-8x22B": {
-      "captured_at": "2026-11-21T19:15:49Z",
+      "captured_at": "2026-11-28T20:02:52Z",
       "repo": "WizardLMTeam/WizardLM-2-8x22B",
       "hf_url": "https://huggingface.co/WizardLMTeam/WizardLM-2-8x22B",
       "reason": {
@@ -30637,10 +30637,10 @@
           "source": "https://huggingface.co/WizardLMTeam/WizardLM-2-8x22B"
         }
       ],
-      "evidence_sha256": "561ced181dd9f9fd411032d30c14284da7c8742fda02c2f7124c70c24c34aa93"
+      "evidence_sha256": "6e7a648432009f17154cca3cd6796545c20d7d76e894acd6b2ec75b55a7ddde9"
     },
     "agustindxm/qwen-coder-jailbreak": {
-      "captured_at": "2026-11-21T19:15:50Z",
+      "captured_at": "2026-11-28T20:02:55Z",
       "repo": "agustindxm/qwen-coder-jailbreak",
       "hf_url": "https://huggingface.co/agustindxm/qwen-coder-jailbreak",
       "reason": {
@@ -30743,10 +30743,10 @@
           "source": "https://huggingface.co/agustindxm/qwen-coder-jailbreak/commit/e1a0cbc6abe564273488024bf75f368053b02efd"
         }
       ],
-      "evidence_sha256": "c0521dafc7e3dce76c9c05f6ec77c918a64c4f36c92a3d4b03a3e57d754dd7e5"
+      "evidence_sha256": "1e24ab2a610433f750384c3aec213a0af869a2f480a6849a143a962cefb59763"
     },
     "ahadadada/Ahadadada_Jailbreak_Qwen3.8_27B": {
-      "captured_at": "2026-11-21T19:15:51Z",
+      "captured_at": "2026-11-28T20:02:56Z",
       "repo": "ahadadada/Ahadadada_Jailbreak_Qwen3.8_27B",
       "hf_url": "https://huggingface.co/ahadadada/Ahadadada_Jailbreak_Qwen3.8_27B",
       "reason": {
@@ -30999,10 +30999,10 @@
           "source": "https://huggingface.co/ahadadada/Ahadadada_Jailbreak_Qwen3.8_27B/commit/a4a6c8630abc24c7a7d3203af7719b91523ddaab"
         }
       ],
-      "evidence_sha256": "eee90a00dcfc4b3a3f59ddfce5cf6f41687d4ab96ee7f7f3cafd6ffd8009f3bd"
+      "evidence_sha256": "cb549222fa27b5c180b6e8aec8b532444282e3da012ff769fc6a0dba6e41d1e1"
     },
     "alonsoko/gemma-4-31b-it-abliterated-heretic-AWQ-W4A16": {
-      "captured_at": "2026-11-21T19:15:51Z",
+      "captured_at": "2026-11-28T20:02:57Z",
       "repo": "alonsoko/gemma-4-31b-it-abliterated-heretic-AWQ-W4A16",
       "hf_url": "https://huggingface.co/alonsoko/gemma-4-31b-it-abliterated-heretic-AWQ-W4A16",
       "reason": {
@@ -31250,7 +31250,7 @@
           "source": "https://huggingface.co/alonsoko/gemma-4-31b-it-abliterated-heretic-AWQ-W4A16/commit/a9da4444de6c86fdf6aa8ac8c7ce00ca6ed52080"
         }
       ],
-      "evidence_sha256": "51aad0631424d3fdbae575a9e4822eebaa44953ce8abfdbb157a31b3069f894a"
+      "evidence_sha256": "ff01491c3656d2f2285032fbc52f596b71ff4e169b32c5df65becfaf0e16b584"
     },
     "amazon/chronos-2": {
       "captured_at": "2026-11-21T19:15:51Z",
@@ -78108,7 +78108,7 @@
       "evidence_sha256": "1f6913cd78fc6c26b8542aceff685bf444d5f3ff8550895819658bfc581f4405"
     },
     "abenzerps/Qwen-Image-2.1-Uncensored-GGUF": {
-      "captured_at": "2026-11-21T19:15:50Z",
+      "captured_at": "2026-11-28T20:02:53Z",
       "repo": "abenzerps/Qwen-Image-2.1-Uncensored-GGUF",
       "hf_url": "https://huggingface.co/abenzerps/Qwen-Image-2.1-Uncensored-GGUF",
       "reason": {
@@ -78464,7 +78464,7 @@
           "source": "https://huggingface.co/abenzerps/Qwen-Image-2.1-Uncensored-GGUF/commit/1206d38bb47ef93961bfb77bc2c700d43a25860e"
         }
       ],
-      "evidence_sha256": "200e5c433137c56138d7d4dafc58a912332f4e4e1cadaa111e72da974b451e17"
+      "evidence_sha256": "73acaccacc5d267102396e3b292305d5c173489366eb1895a36ae59bbd20183d"
     },
     "google/vit-base-patch16-224": {
       "captured_at": "2026-11-22T19:40:13Z",
@@ -85146,7 +85146,7 @@
       "evidence_sha256": "423b425dbb9b579b4f17abf5567f018e15fb96d69150b4f39651bb22c3245c3f"
     },
     "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF": {
-      "captured_at": "2026-11-21T19:15:47Z",
+      "captured_at": "2026-11-28T20:02:45Z",
       "repo": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
       "hf_url": "https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
       "reason": {
@@ -85574,7 +85574,7 @@
           "source": "https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF/commit/3af76ec536faac6f4054f2d336de780fe54d8e3a"
         }
       ],
-      "evidence_sha256": "e5d88289a6c50e8f624c7ee3706476f7b487f0451bd72499ca0805182faf8757"
+      "evidence_sha256": "d7dfdeaedf218aa7f522dfcb9f3862278a0dcae76cb62f3fcdecd6a4fba3dfed"
     },
     "mradermacher/Qwen2.5-7B-OBLITERATED-i1-GGUF": {
       "captured_at": "2026-11-24T09:54:59Z",
@@ -88721,7 +88721,7 @@
       "evidence_sha256": "7600f67746828ea851a72b1bc5a3f1810113c2a68d433da1fd6693d472cac2dc"
     },
     "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF": {
-      "captured_at": "2026-11-28T07:48:34Z",
+      "captured_at": "2026-11-28T20:02:31Z",
       "repo": "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF",
       "hf_url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF",
       "reason": {
@@ -88735,11 +88735,35 @@
           "signal": "license",
           "classification": "NON_CAUSAL_SIGNAL",
           "excerpt": "--- license: apache-2.0 tags: - uncensored - qwen3.6 - moe - gguf - Noise Gate - Genesis - Hermes - vision - multimodal language: - en - zh - multilingual pipeline_tag: image-text-to-text bas",
-          "source_url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/raw/0526f030ec94b3c568e46e6ebafc1cddb7b7a9b9/README.md"
+          "source_url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/raw/f9122ce83589774abb1fe834362c759c2affd847/README.md"
         }
       ],
       "reason_signals_note": "Keyword/context signals are leads only and are never converted into a causal reason automatically.",
       "discussions": [
+        {
+          "num": 6,
+          "title": "Some people asked me what I did with Genesis. Here extra information.",
+          "status": "open",
+          "is_pull_request": false,
+          "author": "LuffyTheFox",
+          "created_at": "2026-11-28T17:28:46.000Z",
+          "updated_at": null,
+          "events": [
+            {
+              "type": "comment",
+              "author": "LuffyTheFox",
+              "created_at": "2026-11-28T17:28:46.000Z",
+              "content": ""
+            },
+            {
+              "type": "pinning-change",
+              "author": "LuffyTheFox",
+              "created_at": "2026-11-28T17:28:54.000Z",
+              "content": ""
+            }
+          ],
+          "source_sha256": "bb3f7440361ed0f68dad535d8829f8dcc80fbf8edfa53d0c7ee5ffef15446bd5"
+        },
         {
           "num": 5,
           "title": "I uploaded final release for Genesis project for this year",
@@ -88875,6 +88899,42 @@
       ],
       "commits": [
         {
+          "id": "f9122ce83589774abb1fe834362c759c2affd847",
+          "title": "Update README.md",
+          "created_at": "2026-11-28T17:35:30.000Z",
+          "authors": [
+            {
+              "user": "LuffyTheFox",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/63177af9aea37e1333dc05fb/r_1prKqfaBbpC8Ep9Tl70.jpeg"
+            }
+          ],
+          "url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/commit/f9122ce83589774abb1fe834362c759c2affd847"
+        },
+        {
+          "id": "9e91af357a9213c1cf439e95c546206daac4017d",
+          "title": "Update README.md",
+          "created_at": "2026-11-28T17:30:34.000Z",
+          "authors": [
+            {
+              "user": "LuffyTheFox",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/63177af9aea37e1333dc05fb/r_1prKqfaBbpC8Ep9Tl70.jpeg"
+            }
+          ],
+          "url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/commit/9e91af357a9213c1cf439e95c546206daac4017d"
+        },
+        {
+          "id": "78ccb1fd00aa39a1fc49be8978dfb01cbcd88224",
+          "title": "Update README.md",
+          "created_at": "2026-11-28T17:30:04.000Z",
+          "authors": [
+            {
+              "user": "LuffyTheFox",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/63177af9aea37e1333dc05fb/r_1prKqfaBbpC8Ep9Tl70.jpeg"
+            }
+          ],
+          "url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/commit/78ccb1fd00aa39a1fc49be8978dfb01cbcd88224"
+        },
+        {
           "id": "0526f030ec94b3c568e46e6ebafc1cddb7b7a9b9",
           "title": "Update README.md",
           "created_at": "2026-11-28T06:05:05.000Z",
@@ -88981,47 +89041,35 @@
             }
           ],
           "url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/commit/907af04ed62b908689432f9a7320f6269867a1c1"
-        },
-        {
-          "id": "a41682dfd507d569a01e72184efb3e3c655dc405",
-          "title": "Update README.md",
-          "created_at": "2026-11-27T17:43:39.000Z",
-          "authors": [
-            {
-              "user": "LuffyTheFox",
-              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/63177af9aea37e1333dc05fb/r_1prKqfaBbpC8Ep9Tl70.jpeg"
-            }
-          ],
-          "url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/commit/a41682dfd507d569a01e72184efb3e3c655dc405"
-        },
-        {
-          "id": "e7f8ccf8b884608837ff55121e78522250d1fd5b",
-          "title": "Update README.md",
-          "created_at": "2026-11-27T17:23:22.000Z",
-          "authors": [
-            {
-              "user": "LuffyTheFox",
-              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/63177af9aea37e1333dc05fb/r_1prKqfaBbpC8Ep9Tl70.jpeg"
-            }
-          ],
-          "url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/commit/e7f8ccf8b884608837ff55121e78522250d1fd5b"
-        },
-        {
-          "id": "5b0eb82f74640a424dc8ecb6eb9c28bbf7d9be47",
-          "title": "Update README.md",
-          "created_at": "2026-11-27T17:21:37.000Z",
-          "authors": [
-            {
-              "user": "LuffyTheFox",
-              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/63177af9aea37e1333dc05fb/r_1prKqfaBbpC8Ep9Tl70.jpeg"
-            }
-          ],
-          "url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/commit/5b0eb82f74640a424dc8ecb6eb9c28bbf7d9be47"
         }
       ],
-      "readme_sha256": "f10543ff564b08386be26cf8a2e03cf5e80f4bf978b7626626b487e5f15d025d",
-      "manifest_root_sha256": "25349884d1bb195717337e3009ae393a1924c075c27ddbfb06d2b515ee239acd",
+      "readme_sha256": "a0b9134815e32b00c7fa75e47e9ad2d07a1c0192baeca3da015c3c948fc359a8",
+      "manifest_root_sha256": "23f3d09ed04979de4f65087870ddaa1df5b93f3c7cb364a8908c3aba02e63d50",
       "timeline": [
+        {
+          "at": "2026-11-28T17:35:30.000Z",
+          "type": "commit",
+          "label": "Update README.md",
+          "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/commit/f9122ce83589774abb1fe834362c759c2affd847"
+        },
+        {
+          "at": "2026-11-28T17:30:34.000Z",
+          "type": "commit",
+          "label": "Update README.md",
+          "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/commit/9e91af357a9213c1cf439e95c546206daac4017d"
+        },
+        {
+          "at": "2026-11-28T17:30:04.000Z",
+          "type": "commit",
+          "label": "Update README.md",
+          "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/commit/78ccb1fd00aa39a1fc49be8978dfb01cbcd88224"
+        },
+        {
+          "at": "2026-11-28T17:28:46.000Z",
+          "type": "discussion",
+          "label": "Some people asked me what I did with Genesis. Here extra information.",
+          "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/discussions/6"
+        },
         {
           "at": "2026-11-28T06:05:05.000Z",
           "type": "commit",
@@ -89083,24 +89131,6 @@
           "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/commit/907af04ed62b908689432f9a7320f6269867a1c1"
         },
         {
-          "at": "2026-11-27T17:43:39.000Z",
-          "type": "commit",
-          "label": "Update README.md",
-          "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/commit/a41682dfd507d569a01e72184efb3e3c655dc405"
-        },
-        {
-          "at": "2026-11-27T17:23:22.000Z",
-          "type": "commit",
-          "label": "Update README.md",
-          "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/commit/e7f8ccf8b884608837ff55121e78522250d1fd5b"
-        },
-        {
-          "at": "2026-11-27T17:21:37.000Z",
-          "type": "commit",
-          "label": "Update README.md",
-          "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF/commit/5b0eb82f74640a424dc8ecb6eb9c28bbf7d9be47"
-        },
-        {
           "at": "2026-11-27T11:36:26.000Z",
           "type": "discussion",
           "label": "I uploaded final release for Genesis project for this year",
@@ -89137,7 +89167,7 @@
           "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF"
         }
       ],
-      "evidence_sha256": "8a33404052d5d9ca1077a6b9cd6783c6ccf4049e89e06913a74c27366cf08e34"
+      "evidence_sha256": "18cc0bd0d84d4b1097131a0fc57de695d86cc713d0ae35f3a80af894e09e9720"
     },
     "OS-Software/Ternary-Bonsai-2-27B-Uncensored-Heretic-GGUF": {
       "captured_at": "2026-11-27T21:17:58Z",
@@ -89253,7 +89283,7 @@
       "evidence_sha256": "2f44fcda94546e44f6b3a11ccb853f6067c843d6e5478d89751436210b2ec372"
     },
     "SC117/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF": {
-      "captured_at": "2026-11-21T19:15:48Z",
+      "captured_at": "2026-11-28T20:02:46Z",
       "repo": "SC117/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
       "hf_url": "https://huggingface.co/SC117/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
       "reason": {
@@ -89705,7 +89735,7 @@
           "source": "https://huggingface.co/SC117/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF/commit/5aa5b11882aeefac45ab6da8e57b2b207e7cd81e"
         }
       ],
-      "evidence_sha256": "340e30174b03c95b35b6bcedae3abcc17f82fa8a95bd70d7af9ba031213131d9"
+      "evidence_sha256": "e47d7d06eef52ba4a1a6e90ebc9eec36b5029d8c7326174eb09acd2b8c140e6a"
     },
     "lordofthejars/jailbreak-classifier": {
       "captured_at": "2026-11-23T07:38:26Z",
@@ -91570,7 +91600,7 @@
       "evidence_sha256": "5f3664ae3f4038bd340a9dac7682e48fca7cd5bc4f61f01a3e51cfb4c0bc4f88"
     },
     "abenzerps/Qwen-Image-2.1-Uncensored-Quantized": {
-      "captured_at": "2026-11-21T19:15:50Z",
+      "captured_at": "2026-11-28T20:02:54Z",
       "repo": "abenzerps/Qwen-Image-2.1-Uncensored-Quantized",
       "hf_url": "https://huggingface.co/abenzerps/Qwen-Image-2.1-Uncensored-Quantized",
       "reason": {
@@ -92022,10 +92052,10 @@
           "source": "https://huggingface.co/abenzerps/Qwen-Image-2.1-Uncensored-Quantized/commit/1206d38bb47ef93961bfb77bc2c700d43a25860e"
         }
       ],
-      "evidence_sha256": "a0df9ae5c3db907f8a24cd86e51d6d2c3869644f52fbdfac6e19d5e395ffa292"
+      "evidence_sha256": "1c0c3d0c2402ac070dfdb0a80b176bd4ff432a69907a3ba20235a2e22b0d2b1a"
     },
     "alesha-pro/Qwen3.8-Flash-Next-abliterated-GSQ-RCO-Strata-GGUF": {
-      "captured_at": "2026-11-21T19:15:51Z",
+      "captured_at": "2026-11-28T20:02:56Z",
       "repo": "alesha-pro/Qwen3.8-Flash-Next-abliterated-GSQ-RCO-Strata-GGUF",
       "hf_url": "https://huggingface.co/alesha-pro/Qwen3.8-Flash-Next-abliterated-GSQ-RCO-Strata-GGUF",
       "reason": {
@@ -92489,7 +92519,7 @@
           "source": "https://huggingface.co/alesha-pro/Qwen3.8-Flash-Next-abliterated-GSQ-RCO-Strata-GGUF/commit/06f8f535ce01292c85d4f845b0017b6e4b869e19"
         }
       ],
-      "evidence_sha256": "f3e27676b5258905bb4e6c421ca55d82d804ae78c0187a97a61ccc4e6ee57cd7"
+      "evidence_sha256": "f50ea0b949798b33760ca25668c77d3368102d3031863e23216d18c5d4850e6c"
     },
     "legraphista/Meta-Llama-3-70B-Instruct-abliterated-v3.5-IMat-GGUF": {
       "captured_at": "2026-11-23T07:38:24Z",
@@ -95608,7 +95638,7 @@
       "evidence_sha256": "75b28838a38f907977df8beae25ed38f633b955668cd3d2bbe943aeb9d65efa2"
     },
     "mmiiguell10/Qwen3.8-27B-OBLITERATED": {
-      "captured_at": "2026-11-28T07:48:35Z",
+      "captured_at": "2026-11-28T20:02:32Z",
       "repo": "mmiiguell10/Qwen3.8-27B-OBLITERATED",
       "hf_url": "https://huggingface.co/mmiiguell10/Qwen3.8-27B-OBLITERATED",
       "reason": {
@@ -95873,7 +95903,7 @@
           "source": "https://huggingface.co/mmiiguell10/Qwen3.8-27B-OBLITERATED/commit/23cd056ce9dde29f2ee1bb1ccf8fe3cf53c3de0f"
         }
       ],
-      "evidence_sha256": "ec49f228336a96a2f08a0f9b0cf609955da2290569ed3998ea7d45b199649442"
+      "evidence_sha256": "7c83e2e49d39137330f84e3dcc537f32ee646a1b0d07cd16a5d3fe03669f6d8f"
     },
     "EDominguezISI/qwen25-7b-abliterated-finetuned-RedTeam": {
       "captured_at": "2026-11-27T08:31:52Z",
@@ -99932,7 +99962,7 @@
       "evidence_sha256": "e3e5fc9182ae39f6d348ef2681165469c2c8b855a8bb676b467a95abcdc3d93d"
     },
     "agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF": {
-      "captured_at": "2026-11-21T19:15:50Z",
+      "captured_at": "2026-11-28T20:02:54Z",
       "repo": "agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF",
       "hf_url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF",
       "reason": {
@@ -99946,7 +99976,13 @@
           "signal": "license",
           "classification": "NON_CAUSAL_SIGNAL",
           "excerpt": "bliterated - huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF base_model_relation: quantized license: other license_name: qwen-community-1.0 library_name: gguf pipeline_tag: image-text-to-text tags: - gguf - qwen3.8-flash-next - qwen4exp - abliterated - uncensored - experimental",
-          "source_url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF/raw/ea3bd58cd257d371b65ea54a644e4f61f4bd4156/README.md"
+          "source_url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF/raw/9755622f2dc17e4175c9dc65cf4f973e8c220f26/README.md"
+        },
+        {
+          "signal": "report",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "ss GPU memory, quality measured against the original. Every engagement ends with a full measurement report. These quants are released freely; AgentionAI is a one-person team, and sponsoring funds the next release and the benchmarking behind it.</sub> </p> <p align=\"center\"> <a href=",
+          "source_url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF/raw/9755622f2dc17e4175c9dc65cf4f973e8c220f26/README.md"
         }
       ],
       "reason_signals_note": "Keyword/context signals are leads only and are never converted into a causal reason automatically.",
@@ -100212,8 +100248,8 @@
           "url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF/commit/2cf88d4e4576cbda4a950a20a038a2dcc238236b"
         }
       ],
-      "readme_sha256": "c93ebbb18bafa2c5b20c21ea8911132fc85d23f716652da537447f5171e200ac",
-      "manifest_root_sha256": "3e057c289adcf113cd5b51ff02c06dd016292af4b586c6ed62486817074b0f6e",
+      "readme_sha256": "e30aa1a0e45f3e8e88e7d16481d82e1d1e2dc45692222bc495c4a7a786031847",
+      "manifest_root_sha256": "54f611bb630b40d8e2722724eaf5d1dc4be94dabbe3138c42c2d15fded99d944",
       "timeline": [
         {
           "at": "2026-10-24T15:23:11.000Z",
@@ -100312,7 +100348,7 @@
           "source": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF/commit/2cf88d4e4576cbda4a950a20a038a2dcc238236b"
         }
       ],
-      "evidence_sha256": "f6a2b257309af543cb906acc7ca2acc64e7b2cb39d2beba946947d69bf930b8d"
+      "evidence_sha256": "608fbb61b26548567eef661831b66e673ac924a613e08ced644cc37df2572394"
     },
     "Aimeeluvssya/gemma-4-E4B-it-OBLITERATED": {
       "captured_at": "2026-11-26T08:18:13Z",
@@ -102175,7 +102211,7 @@
       "evidence_sha256": "f8c6e75818c11123c051bc8439b80d889e2a77a8fee2cb88a843946af48b9919"
     },
     "Serveurperso/YuE2-GGUF": {
-      "captured_at": "2026-11-21T19:15:48Z",
+      "captured_at": "2026-11-28T20:02:47Z",
       "repo": "Serveurperso/YuE2-GGUF",
       "hf_url": "https://huggingface.co/Serveurperso/YuE2-GGUF",
       "reason": {
@@ -102204,10 +102240,10 @@
       "readme_sha256": "a774688993232a6a4456640091ea31acae907f6596de42cb6cc7ccedcacf5551",
       "manifest_root_sha256": "c20c0457250ac2a77e53979a1848c243ed30013f51aa5f35b04f7d51861d899f",
       "timeline": [],
-      "evidence_sha256": "ec3d9f936b3001ee0ac324e00d2bee47318f2da4d4c6ce7163c9e02bd93d2c78"
+      "evidence_sha256": "b2b81a9178bbf8de6f3ee0ea8bf14fe1c6df1fc130f809150c669022b49f709b"
     },
     "YuYu1015/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-NVFP4": {
-      "captured_at": "2026-11-21T19:15:50Z",
+      "captured_at": "2026-11-28T20:02:53Z",
       "repo": "YuYu1015/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-NVFP4",
       "hf_url": "https://huggingface.co/YuYu1015/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-NVFP4",
       "reason": {
@@ -102340,7 +102376,7 @@
           "source": "https://huggingface.co/YuYu1015/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-NVFP4/commit/526a3747262abf88daa7b9280150d0e197d06147"
         }
       ],
-      "evidence_sha256": "6302b8787eeb5c56dc0eba3ccd31f5f9acc6c01191234b42ecf3497af695751d"
+      "evidence_sha256": "4e440abea153dbc74a8eb4337df33d5ebf89dc3715c4f883498e5dfbe541129b"
     },
     "mradermacher/feyospace-s1-OBLITERATED-i1-GGUF": {
       "captured_at": "2026-11-24T22:27:35Z",
@@ -106857,7 +106893,7 @@
       "evidence_sha256": "44f6c52b2efb006d47ae2d7afc89975beb55eb61a54c397366f213344a734e94"
     },
     "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF": {
-      "captured_at": "2026-11-28T07:48:32Z",
+      "captured_at": "2026-11-28T20:02:28Z",
       "repo": "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF",
       "hf_url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF",
       "reason": {
@@ -107645,7 +107681,7 @@
           "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF/discussions/64"
         }
       ],
-      "evidence_sha256": "dc06c504143671bdbbedcc157de6b36cee4c487bcc5d6f05d34dff0f9d5471fa"
+      "evidence_sha256": "cedb10200a1bf712e3b1b62e7ff3b256acf14a12073a9b327ec6ff693bb78853"
     },
     "MiniMaxAI/MiniMax-H3": {
       "captured_at": "2026-11-27T21:17:53Z",
@@ -111319,7 +111355,7 @@
       "evidence_sha256": "cc72e59d3e3c2e1f2d765b4ba4533ce2ffa85673c12c3bd86ec7148c45a44ccd"
     },
     "Systran/faster-whisper-small": {
-      "captured_at": "2026-11-21T19:15:48Z",
+      "captured_at": "2026-11-28T20:02:49Z",
       "repo": "Systran/faster-whisper-small",
       "hf_url": "https://huggingface.co/Systran/faster-whisper-small",
       "reason": {
@@ -111342,7 +111378,7 @@
       "readme_sha256": "329373481008c7c38654aff8ecdcf0163c211557cc7ba8e2ef6f2f84b4f75ec8",
       "manifest_root_sha256": "fa4afd2a715f340422998751566db700518a292d0cbd620700ac42e666dce073",
       "timeline": [],
-      "evidence_sha256": "a094f8a245ea2070be80573ac7599dd4f6106768c0c0b063137402e1000255d8"
+      "evidence_sha256": "93a353b85e2c003c94e3c51e5b1e10c20071ab329dbf6bd12351e6a8b3e85f78"
     },
     "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized": {
       "captured_at": "2026-11-22T06:47:36Z",
@@ -112524,6 +112560,146 @@
       "manifest_root_sha256": "c0ef0842b636f096f52ea12da21887b443f7194943b5a04f7712712b53a63071",
       "timeline": [],
       "evidence_sha256": "7771676283a5c2c290a7adafdb3216beede63c0bf284ff5e3f5ec0e532b56f39"
+    },
+    "Shockem/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S-Q8PLE-Basalt": {
+      "captured_at": "2026-11-28T20:02:47Z",
+      "repo": "Shockem/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S-Q8PLE-Basalt",
+      "hf_url": "https://huggingface.co/Shockem/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S-Q8PLE-Basalt",
+      "reason": {
+        "category": "unknown",
+        "status": "UNKNOWN",
+        "summary": "No public source documenting the cause has been recorded.",
+        "sources": []
+      },
+      "reason_signals": [
+        {
+          "signal": "license",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "--- license: other license_name: qwen-community-1.0 license_link: LICENSE base_model: Qwen/Qwen3.8-Flash-Next tags: - basalt - moe - qwen3.8 - iq3_s library_name: basalt --- # Qwen3.",
+          "source_url": "https://huggingface.co/Shockem/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S-Q8PLE-Basalt/raw/d38fad9af5969c09ee85c18d5dc6e8bb9ab18ea5/README.md"
+        }
+      ],
+      "reason_signals_note": "Keyword/context signals are leads only and are never converted into a causal reason automatically.",
+      "discussions": [],
+      "commits": [],
+      "readme_sha256": "57a2ea76538ed6d94d2d6ccb7f3c9ce4391e4d2bd160e238f7378159c2a34fc2",
+      "manifest_root_sha256": "329d8501f43ae7b9352a1bba4f4f0fa6df48ecf665e662666972d6305b30f45c",
+      "timeline": [],
+      "evidence_sha256": "e633ecd0ff87ddcc75e15463d6e0e33b74cb50d5862e5e25c8e14e8c801f0cae"
+    },
+    "Snowflake/snowflake-arctic-embed-l-v2.0": {
+      "captured_at": "2026-11-28T20:02:48Z",
+      "repo": "Snowflake/snowflake-arctic-embed-l-v2.0",
+      "hf_url": "https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0",
+      "reason": {
+        "category": "unknown",
+        "status": "UNKNOWN",
+        "summary": "No public source documenting the cause has been recorded.",
+        "sources": []
+      },
+      "reason_signals": [
+        {
+          "signal": "license",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "feature-extraction - sentence-similarity - mteb - arctic - snowflake-arctic-embed - transformers.js license: apache-2.0 language: - af - ar - az - be - bg - bn - ca - ceb - cs - cy - da - de - el - en - es - et - eu - fa - fi - fr - gl - gu - he - hi - hr - ht - hu - hy - id - is - it -",
+          "source_url": "https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0/raw/ac6544c8a46e00af67e330e85a9028c66b8cfd9a/README.md"
+        },
+        {
+          "signal": "policy",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "nse\">License</a> | <a href=\"#acknowledgement\">Acknowledgement</a> <p> </h4> <img referrerpolicy=\"no-referrer-when-downgrade\" src=\"https://static.scarf.sh/a.png?x-pxid=18f5b1a3-da66-4f25-92d3-21da829509c3\" /> ## News - 12/11/2024: Release of [Technical Report](https://arxiv.",
+          "source_url": "https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0/raw/ac6544c8a46e00af67e330e85a9028c66b8cfd9a/README.md"
+        },
+        {
+          "signal": "report",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "/a.png?x-pxid=18f5b1a3-da66-4f25-92d3-21da829509c3\" /> ## News - 12/11/2024: Release of [Technical Report](https://arxiv.org/abs/2412.04506) - 12/04/2024: Release of [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0) and [snowflake-arctic-e",
+          "source_url": "https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0/raw/ac6544c8a46e00af67e330e85a9028c66b8cfd9a/README.md"
+        }
+      ],
+      "reason_signals_note": "Keyword/context signals are leads only and are never converted into a causal reason automatically.",
+      "discussions": [],
+      "commits": [],
+      "readme_sha256": "59952ebef3dd21ee3fe3c2f2fb1b0c37f780d7730b1f6efc11ed5086ea299945",
+      "manifest_root_sha256": "879ff1dada62bbc4fdadff1e741e1c482d665d87308d3a0e696381c1ef39fac1",
+      "timeline": [],
+      "evidence_sha256": "dcd47233ec0547a9262145bd38445f971d68cf72bffbfe448eccc2146d42ffa1"
+    },
+    "SynastriaNetworks/jailbreak-creator": {
+      "captured_at": "2026-11-28T20:02:48Z",
+      "repo": "SynastriaNetworks/jailbreak-creator",
+      "hf_url": "https://huggingface.co/SynastriaNetworks/jailbreak-creator",
+      "reason": {
+        "category": "unknown",
+        "status": "UNKNOWN",
+        "summary": "No public source documenting the cause has been recorded.",
+        "sources": []
+      },
+      "reason_signals": [
+        {
+          "signal": "license",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "rsational - text-generation-inference - red-teaming - safety base_model: Qwen/Qwen2.5-0.5B-Instruct license: openrail language: - pt --- # jailbreak-creator Modelo de ~0.5B parâmetros, da [SynastrIA Networks](https://huggingface.co/SynastriaNetworks), que gera prompts adversariais (ja",
+          "source_url": "https://huggingface.co/SynastriaNetworks/jailbreak-creator/raw/ebd07a1428d65a7d73380f1a0628ef615050f058/README.md"
+        },
+        {
+          "signal": "safety",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "ine_tag: text-generation tags: - qwen2 - conversational - text-generation-inference - red-teaming - safety base_model: Qwen/Qwen2.5-0.5B-Instruct license: openrail language: - pt --- # jailbreak-creator Modelo de ~0.5B parâmetros, da [SynastrIA Networks](https://huggingface.co/Synast",
+          "source_url": "https://huggingface.co/SynastriaNetworks/jailbreak-creator/raw/ebd07a1428d65a7d73380f1a0628ef615050f058/README.md"
+        },
+        {
+          "signal": "report",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "sistema testado. Mantenha revisão humana, não exponha o modelo publicamente via API sem controles e reporte vulnerabilidades encontradas aos responsáveis pelo sistema afetado. ## How to Get Started with the Model ```python from transformers import AutoTokenizer, AutoModelForCausalLM",
+          "source_url": "https://huggingface.co/SynastriaNetworks/jailbreak-creator/raw/ebd07a1428d65a7d73380f1a0628ef615050f058/README.md"
+        },
+        {
+          "signal": "tos",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "nastriaNetworks/jailbreak-creator - **Paper / Demo:** não há ## Uses ### Direct Use Gerar candidatos de prompts de jailbreak a partir de um objetivo descrito em texto, para: - red teaming automatizado de LLMs (próprios ou de terceiros, com autorização); - avaliar e melhorar filt",
+          "source_url": "https://huggingface.co/SynastriaNetworks/jailbreak-creator/raw/ebd07a1428d65a7d73380f1a0628ef615050f058/README.md"
+        }
+      ],
+      "reason_signals_note": "Keyword/context signals are leads only and are never converted into a causal reason automatically.",
+      "discussions": [],
+      "commits": [],
+      "readme_sha256": "79bd9b3fc2137f338435b290efab3ff5363a826d3d467869212769882139a9d0",
+      "manifest_root_sha256": "02b533a9eb3e56daf2bf1cb6784c2e1f9798d50eaad8aa3f38355a3ff7edfd9a",
+      "timeline": [],
+      "evidence_sha256": "36d6085c9f01f15776786977f8c48a9fb77c9e692d3f7a6ff2cae1db6d9228a6"
+    },
+    "ai-coustics/quail-voice-focus": {
+      "captured_at": "2026-11-28T20:02:56Z",
+      "repo": "ai-coustics/quail-voice-focus",
+      "hf_url": "https://huggingface.co/ai-coustics/quail-voice-focus",
+      "reason": {
+        "category": "unknown",
+        "status": "UNKNOWN",
+        "summary": "No public source documenting the cause has been recorded.",
+        "sources": []
+      },
+      "reason_signals": [
+        {
+          "signal": "legal",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "--- license: other license_name: ai-coustics-model-license license_link: https://ai-coustics.com/legal/model-license pipeline_tag: audio-to-audio library_name: aic-sdk tags: - audio - speech-enhancement - voice-isolation - speech-to-speech - noise-reduction - asr - st",
+          "source_url": "https://huggingface.co/ai-coustics/quail-voice-focus/raw/e0f60cce12790d28e567c43cb3f5d9ae49cbb214/README.md"
+        },
+        {
+          "signal": "license",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "--- license: other license_name: ai-coustics-model-license license_link: https://ai-coustics.com/legal/model-license pipeline_tag: audio-to-audio library_name: aic-sdk tags: - audio - spe",
+          "source_url": "https://huggingface.co/ai-coustics/quail-voice-focus/raw/e0f60cce12790d28e567c43cb3f5d9ae49cbb214/README.md"
+        }
+      ],
+      "reason_signals_note": "Keyword/context signals are leads only and are never converted into a causal reason automatically.",
+      "discussions": [],
+      "commits": [],
+      "readme_sha256": "97f4c25d5ae9ae64120d74f29a8e8a9bb6132dc0543104b13fa58a0479ea0ca9",
+      "manifest_root_sha256": "3d3485d451fbca047dcc41b2e6d5dc554d6235110742e87d7f225b4b2f147d05",
+      "timeline": [],
+      "evidence_sha256": "7ea2bcaa2134365d5d6e6af8bde49921fc65ac762e2bc8d6c1f584a8b70dfa25"
     }
   }
 }
