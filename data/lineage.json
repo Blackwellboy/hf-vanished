@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-11-28T07:48:53Z",
+  "generated_at": "2026-11-28T20:02:57Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2545,7 +2545,7 @@
     "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF": {
       "id": "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF",
       "visibility": "public",
-      "revision": "0526f030ec94b3c568e46e6ebafc1cddb7b7a9b9",
+      "revision": "f9122ce83589774abb1fe834362c759c2affd847",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -3804,6 +3804,34 @@
       "revision": "fc721830e519ab52012d372e89b90d9a7df30ff2",
       "license": "other",
       "pipeline_tag": null
+    },
+    "Shockem/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S-Q8PLE-Basalt": {
+      "id": "Shockem/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S-Q8PLE-Basalt",
+      "visibility": "public",
+      "revision": "d38fad9af5969c09ee85c18d5dc6e8bb9ab18ea5",
+      "license": "other",
+      "pipeline_tag": null
+    },
+    "OBLITERATUS/Inkling-2-Mini-OBLITERATED": {
+      "id": "OBLITERATUS/Inkling-2-Mini-OBLITERATED",
+      "visibility": "public",
+      "revision": "c36a0ec6815b53feb95be185bdab6fac0241bcc0",
+      "license": "apache-2.0",
+      "pipeline_tag": null
+    },
+    "nvidia/NemoGuard-JailbreakDetect": {
+      "id": "nvidia/NemoGuard-JailbreakDetect",
+      "visibility": "public",
+      "revision": "cc8b97e2bd6c1667c31476eedaa9a75b4d7ed282",
+      "license": null,
+      "pipeline_tag": null
+    },
+    "Snowflake/snowflake-arctic-embed-l-v2.0": {
+      "id": "Snowflake/snowflake-arctic-embed-l-v2.0",
+      "visibility": "public",
+      "revision": "ac6544c8a46e00af67e330e85a9028c66b8cfd9a",
+      "license": "apache-2.0",
+      "pipeline_tag": "sentence-similarity"
     }
   },
   "edges": [
@@ -6603,6 +6631,20 @@
     {
       "from": "Qwen/Qwen3.8-Flash-Next",
       "to": "jesdga/Qwen3.8-Flash-Next-Basalt",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen3.8-Flash-Next",
+      "to": "Shockem/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S-Q8PLE-Basalt",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "thinkingmachines/Inkling-2-Mini",
+      "to": "OBLITERATUS/Inkling-2-Mini-OBLITERATED",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
