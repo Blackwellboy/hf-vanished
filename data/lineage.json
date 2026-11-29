@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-11-29T07:27:21Z",
+  "generated_at": "2026-11-29T20:31:23Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -3230,7 +3230,7 @@
     "agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF": {
       "id": "agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF",
       "visibility": "public",
-      "revision": "9755622f2dc17e4175c9dc65cf4f973e8c220f26",
+      "revision": "3ed83d4d98a144d34edb3ca564bcecb41f5066dd",
       "license": "other",
       "pipeline_tag": "image-text-to-text"
     },
@@ -3801,7 +3801,7 @@
     "jesdga/Qwen3.8-Flash-Next-Basalt": {
       "id": "jesdga/Qwen3.8-Flash-Next-Basalt",
       "visibility": "public",
-      "revision": "fc721830e519ab52012d372e89b90d9a7df30ff2",
+      "revision": "ba4f945556ceab750076bdbea8b1b3a7b8bf34a8",
       "license": "other",
       "pipeline_tag": null
     },
@@ -3832,6 +3832,31 @@
       "revision": "ac6544c8a46e00af67e330e85a9028c66b8cfd9a",
       "license": "apache-2.0",
       "pipeline_tag": "sentence-similarity"
+    },
+    "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLX-8bit": {
+      "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLX-8bit",
+      "visibility": "public",
+      "revision": "c2f5d3754bd7baa381c5718bf770be2672249614",
+      "license": "gemma",
+      "pipeline_tag": "image-text-to-text"
+    },
+    "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16": {
+      "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16",
+      "visibility": "public",
+      "revision": "c0bb2501b4df6bfe0a3eda8a68ed2fbe541a258c",
+      "license": "gemma",
+      "pipeline_tag": "text-generation"
+    },
+    "OBLITERATUS/Inkling-2-Mini-OBLITERATED-prefill": {
+      "id": "OBLITERATUS/Inkling-2-Mini-OBLITERATED-prefill",
+      "visibility": "public",
+      "revision": "a7908a893c41b905da1b91351edb4b67332dd525",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "Inkbot-AI/Inkling-2-Mini": {
+      "id": "Inkbot-AI/Inkling-2-Mini",
+      "external_to_watchset": true
     }
   },
   "edges": [
@@ -6645,6 +6670,27 @@
     {
       "from": "thinkingmachines/Inkling-2-Mini",
       "to": "OBLITERATUS/Inkling-2-Mini-OBLITERATED",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16",
+      "to": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLX-8bit",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "google/gemma-4-12B-it",
+      "to": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Inkbot-AI/Inkling-2-Mini",
+      "to": "OBLITERATUS/Inkling-2-Mini-OBLITERATED-prefill",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
