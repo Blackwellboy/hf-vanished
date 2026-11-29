@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-11-28T20:02:57Z",
+  "generated_at": "2026-11-29T07:27:21Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -3725,7 +3725,7 @@
     "AtomicChat/Inkling-2-Mini-Uncensored-GGUF": {
       "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "c5667da36fe35da026fbee394d00547a921e98ab",
+      "revision": "08c8d66f208fc48bb0d801cd5374e38fc691cfd3",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
