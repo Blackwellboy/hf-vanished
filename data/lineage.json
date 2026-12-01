@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-11-30T08:22:02Z",
+  "generated_at": "2026-12-01T02:02:11Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2545,7 +2545,7 @@
     "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF": {
       "id": "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF",
       "visibility": "public",
-      "revision": "f9122ce83589774abb1fe834362c759c2affd847",
+      "revision": "a2bd630859b23538f7d84b0bf28c2d8f881937c3",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -2868,7 +2868,7 @@
     "audio-cpp/audio.cpp-gguf": {
       "id": "audio-cpp/audio.cpp-gguf",
       "visibility": "public",
-      "revision": "260c7cdefe0c7508190235869deae079782dd5e4",
+      "revision": "6ce7ba8b319aa35d385a9481d69fc03de14ac72f",
       "license": "other",
       "pipeline_tag": "text-to-speech"
     },
@@ -3661,7 +3661,7 @@
     "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized": {
       "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "visibility": "public",
-      "revision": "af0343c259513913de8056af85819c70f627d681",
+      "revision": "e057781265075971dfcdcf891d6f607dd397b188",
       "license": "other",
       "pipeline_tag": "text-to-image"
     },
@@ -3857,6 +3857,13 @@
     "Inkbot-AI/Inkling-2-Mini": {
       "id": "Inkbot-AI/Inkling-2-Mini",
       "external_to_watchset": true
+    },
+    "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLXFP4": {
+      "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLXFP4",
+      "visibility": "public",
+      "revision": "d2bec0b86ece5118ea41d37cdd215c158b4412f3",
+      "license": "gemma",
+      "pipeline_tag": "image-text-to-text"
     }
   },
   "edges": [
@@ -6691,6 +6698,13 @@
     {
       "from": "Inkbot-AI/Inkling-2-Mini",
       "to": "OBLITERATUS/Inkling-2-Mini-OBLITERATED-prefill",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16",
+      "to": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLXFP4",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
