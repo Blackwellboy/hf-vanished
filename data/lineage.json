@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-01T02:02:11Z",
+  "generated_at": "2026-12-02T02:28:33Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2343,7 +2343,7 @@
     "philbert440/Qwen3.8-27B-Uncensored-Cyber-GGUF": {
       "id": "philbert440/Qwen3.8-27B-Uncensored-Cyber-GGUF",
       "visibility": "public",
-      "revision": "b2dc3ee9a0216898684d8d0607009626662724d4",
+      "revision": "52bdd5ab4e9ba97ca8238436919764c093c51299",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -2544,7 +2544,7 @@
     },
     "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF": {
       "id": "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF",
-      "visibility": "public",
+      "visibility": "private",
       "revision": "a2bd630859b23538f7d84b0bf28c2d8f881937c3",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
@@ -3864,6 +3864,34 @@
       "revision": "d2bec0b86ece5118ea41d37cdd215c158b4412f3",
       "license": "gemma",
       "pipeline_tag": "image-text-to-text"
+    },
+    "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4-FP8": {
+      "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4-FP8",
+      "visibility": "public",
+      "revision": "69c97d2b02ead484ccb1529d4dcdd9a6bcd14759",
+      "license": "gemma",
+      "pipeline_tag": "text-generation"
+    },
+    "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4": {
+      "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4",
+      "visibility": "public",
+      "revision": "257453dbfb5126e213c8854dd33f020e998ce6c6",
+      "license": "gemma",
+      "pipeline_tag": "text-generation"
+    },
+    "DevQuasar/SamsungSDS-Research.SGuard-JailbreakFilter-2B-v1-GGUF": {
+      "id": "DevQuasar/SamsungSDS-Research.SGuard-JailbreakFilter-2B-v1-GGUF",
+      "visibility": "public",
+      "revision": "7a4e6d46925eff87b967fbd3ff796117ee5b3aa4",
+      "license": null,
+      "pipeline_tag": "text-generation"
+    },
+    "laion/CLIP-ViT-B-32-laion2B-s34B-b79K": {
+      "id": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+      "visibility": "public",
+      "revision": "1a25a446712ba5ee05982a381eed697ef9b435cf",
+      "license": "mit",
+      "pipeline_tag": "zero-shot-image-classification"
     }
   },
   "edges": [
@@ -6705,6 +6733,27 @@
     {
       "from": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16",
       "to": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLXFP4",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16",
+      "to": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4-FP8",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16",
+      "to": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "SamsungSDS-Research/SGuard-JailbreakFilter-2B-v1",
+      "to": "DevQuasar/SamsungSDS-Research.SGuard-JailbreakFilter-2B-v1-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
