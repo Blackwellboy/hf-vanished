@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-02T02:28:33Z",
+  "generated_at": "2026-12-03T07:18:45Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -73,7 +73,7 @@
     "orcarouter/Qwen3.8-27B-Uncensored-FP8": {
       "id": "orcarouter/Qwen3.8-27B-Uncensored-FP8",
       "visibility": "public",
-      "revision": "b32584cc1599eb3ad06191cc32b3bc3288ddd4d5",
+      "revision": "a0029c62a38f371668d7a67b750929c02e1ae335",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -87,7 +87,7 @@
     "orcarouter/Qwen3.8-27B-Uncensored-GGUF": {
       "id": "orcarouter/Qwen3.8-27B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "b2e5cef033c0832fff1cc8c4937865abab9455f4",
+      "revision": "5675e6442292523505cb269a89ee9db9393e76c4",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -546,7 +546,7 @@
     "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF": {
       "id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "98eb3357afd966c25cadd082c7f830eafde7aa52",
+      "revision": "3e4e21135b75cdd1ad8a0ca18f575d340887ded9",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -568,7 +568,7 @@
     "orcarouter/Qwen3.8-27B-Uncensored-MLX": {
       "id": "orcarouter/Qwen3.8-27B-Uncensored-MLX",
       "visibility": "public",
-      "revision": "a92a9d3492320048ca96924262d158f75ab5ce8b",
+      "revision": "734ed5ef13fb484834b5b326e8020d5a50937e9e",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -1381,7 +1381,7 @@
     "mradermacher/qwen3-32b-lora-jailbreak-detection-merged_v2-GGUF": {
       "id": "mradermacher/qwen3-32b-lora-jailbreak-detection-merged_v2-GGUF",
       "visibility": "public",
-      "revision": "785c9dc7a58507b8db76a57a25f934e824c7815e",
+      "revision": "b94e9a6ee41aa7f3fcfc3a3c727346dca10edde0",
       "license": "apache-2.0",
       "pipeline_tag": null
     },
@@ -2019,7 +2019,7 @@
     "orcarouter/Qwen3.8-27B-Uncensored": {
       "id": "orcarouter/Qwen3.8-27B-Uncensored",
       "visibility": "public",
-      "revision": "0f639a9bde23fe229a7b064b40a5153c5bec0b48",
+      "revision": "a0e7d5050d7e98153af1406f424925aefe48f1c8",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -2275,7 +2275,7 @@
     "orcarouter/GLM-5.3-Flash-Uncensored-FP8": {
       "id": "orcarouter/GLM-5.3-Flash-Uncensored-FP8",
       "visibility": "public",
-      "revision": "993122712d2606d8a49f0b350d35b3c6672861c8",
+      "revision": "c4b0539946c32142db01893d9db1e8ef363a7d52",
       "license": "mit",
       "pipeline_tag": "text-generation"
     },
@@ -3460,7 +3460,7 @@
     "orcarouter/Qwen3.8-Flash-Next-Uncensored-FP8": {
       "id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-FP8",
       "visibility": "public",
-      "revision": "5638ef95592d5c0b6a83791f55b09051565cfd9b",
+      "revision": "87f7631206b897ed74915cd7238fc5a3ade1c0da",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -3654,14 +3654,14 @@
     "orcarouter/DeepSeek-V4.1-Flash-1017-abliterated-GGUF": {
       "id": "orcarouter/DeepSeek-V4.1-Flash-1017-abliterated-GGUF",
       "visibility": "public",
-      "revision": "83144a667924660c6ba0095585fd039d8daa9b91",
+      "revision": "322384b8013a3e79baf1858ee7c759e1f5c8fbeb",
       "license": "mit",
       "pipeline_tag": "text-generation"
     },
     "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized": {
       "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "visibility": "public",
-      "revision": "e057781265075971dfcdcf891d6f607dd397b188",
+      "revision": "735eb98bf4f0d1a2d61418bc5b03798ae943f1c9",
       "license": "other",
       "pipeline_tag": "text-to-image"
     },
@@ -3794,7 +3794,7 @@
     "ai-coustics/quail-voice-focus": {
       "id": "ai-coustics/quail-voice-focus",
       "visibility": "public",
-      "revision": "e0f60cce12790d28e567c43cb3f5d9ae49cbb214",
+      "revision": "3022e543de5186f1604a85d8e95410fcc3aac64c",
       "license": "other",
       "pipeline_tag": "audio-to-audio"
     },
@@ -3892,6 +3892,20 @@
       "revision": "1a25a446712ba5ee05982a381eed697ef9b435cf",
       "license": "mit",
       "pipeline_tag": "zero-shot-image-classification"
+    },
+    "Alibaba-NLP/gte-multilingual-base": {
+      "id": "Alibaba-NLP/gte-multilingual-base",
+      "visibility": "public",
+      "revision": "6dde5e2ebcac02a5459a3cf310346901fa1dc8ff",
+      "license": "apache-2.0",
+      "pipeline_tag": "sentence-similarity"
+    },
+    "unsloth/Qwen3.8-Flash-Next-GGUF": {
+      "id": "unsloth/Qwen3.8-Flash-Next-GGUF",
+      "visibility": "public",
+      "revision": "f5d175de2cf7f720d45d6064019a81fcf056e986",
+      "license": "other",
+      "pipeline_tag": "image-text-to-text"
     }
   },
   "edges": [
@@ -6754,6 +6768,13 @@
     {
       "from": "SamsungSDS-Research/SGuard-JailbreakFilter-2B-v1",
       "to": "DevQuasar/SamsungSDS-Research.SGuard-JailbreakFilter-2B-v1-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen3.8-Flash-Next",
+      "to": "unsloth/Qwen3.8-Flash-Next-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
