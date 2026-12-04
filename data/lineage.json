@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-04T07:57:17Z",
+  "generated_at": "2026-12-04T20:51:03Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2868,9 +2868,29 @@
     "audio-cpp/audio.cpp-gguf": {
       "id": "audio-cpp/audio.cpp-gguf",
       "visibility": "public",
-      "revision": "b675fd209dec9444ad9fa3cdc9e70d66c0090cd3",
+      "revision": "680397a54fcb7164b8bbcbb6c124b15f225f0806",
       "license": "other",
       "pipeline_tag": "text-to-speech"
+    },
+    "myned-ai/pocket-tts-greek": {
+      "id": "myned-ai/pocket-tts-greek",
+      "external_to_watchset": true
+    },
+    "KittenML/kitten-tts-2-mini": {
+      "id": "KittenML/kitten-tts-2-mini",
+      "external_to_watchset": true
+    },
+    "KittenML/kitten-tts-mini-0.8": {
+      "id": "KittenML/kitten-tts-mini-0.8",
+      "external_to_watchset": true
+    },
+    "ASLP-lab/YingMusic-Singer-Plus": {
+      "id": "ASLP-lab/YingMusic-Singer-Plus",
+      "external_to_watchset": true
+    },
+    "Ekam/Libra-TTS": {
+      "id": "Ekam/Libra-TTS",
+      "external_to_watchset": true
     },
     "kobimusic/dettato": {
       "id": "kobimusic/dettato",
@@ -3010,6 +3030,10 @@
     },
     "ai-sage/GigaAM-Multilingual": {
       "id": "ai-sage/GigaAM-Multilingual",
+      "external_to_watchset": true
+    },
+    "ai-sage/GigaAM-Multilingual-v2": {
+      "id": "ai-sage/GigaAM-Multilingual-v2",
       "external_to_watchset": true
     },
     "ai-sage/GigaAM-v3": {
@@ -3661,7 +3685,7 @@
     "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized": {
       "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "visibility": "public",
-      "revision": "735eb98bf4f0d1a2d61418bc5b03798ae943f1c9",
+      "revision": "79d823a994650dd1d9ba3222f2950a4cc088570a",
       "license": "other",
       "pipeline_tag": "text-to-image"
     },
@@ -5661,6 +5685,41 @@
       "inferred": false
     },
     {
+      "from": "myned-ai/pocket-tts-greek",
+      "to": "audio-cpp/audio.cpp-gguf",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "KittenML/kitten-tts-2-mini",
+      "to": "audio-cpp/audio.cpp-gguf",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "KittenML/kitten-tts-mini-0.8",
+      "to": "audio-cpp/audio.cpp-gguf",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "ASLP-lab/YingMusic-Singer-Plus",
+      "to": "audio-cpp/audio.cpp-gguf",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Ekam/Libra-TTS",
+      "to": "audio-cpp/audio.cpp-gguf",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
       "from": "kobimusic/dettato",
       "to": "audio-cpp/audio.cpp-gguf",
       "relation": "DECLARED_BASE_MODEL",
@@ -5907,6 +5966,13 @@
     },
     {
       "from": "ai-sage/GigaAM-Multilingual",
+      "to": "audio-cpp/audio.cpp-gguf",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "ai-sage/GigaAM-Multilingual-v2",
       "to": "audio-cpp/audio.cpp-gguf",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
