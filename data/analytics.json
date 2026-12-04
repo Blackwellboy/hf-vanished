@@ -1,12 +1,12 @@
 {
   "schema": "hf-vanished.analytics.v1",
-  "generated_at": "2026-12-03T07:19:56Z",
+  "generated_at": "2026-12-04T08:01:02Z",
   "summary": {
     "events": 57,
     "restored": 1,
-    "evidence_packets": 400,
+    "evidence_packets": 401,
     "sourced_reasons": 0,
-    "unknown_reasons": 400,
+    "unknown_reasons": 401,
     "known_reason_rate": 0.0,
     "incident_clusters": 7
   },
@@ -18,10 +18,10 @@
     "RESTORED": 1
   },
   "reason_status": {
-    "UNKNOWN": 400
+    "UNKNOWN": 401
   },
   "reason_category": {
-    "unknown": 400
+    "unknown": 401
   },
   "events_by_month": {
     "2024-04": 5,
