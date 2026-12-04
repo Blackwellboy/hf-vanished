@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-03T07:18:45Z",
+  "generated_at": "2026-12-04T07:57:17Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2868,7 +2868,7 @@
     "audio-cpp/audio.cpp-gguf": {
       "id": "audio-cpp/audio.cpp-gguf",
       "visibility": "public",
-      "revision": "6ce7ba8b319aa35d385a9481d69fc03de14ac72f",
+      "revision": "b675fd209dec9444ad9fa3cdc9e70d66c0090cd3",
       "license": "other",
       "pipeline_tag": "text-to-speech"
     },
@@ -3794,7 +3794,7 @@
     "ai-coustics/quail-voice-focus": {
       "id": "ai-coustics/quail-voice-focus",
       "visibility": "public",
-      "revision": "3022e543de5186f1604a85d8e95410fcc3aac64c",
+      "revision": "98f25dfa6e20b4cf5cb0e902170a85fba933e4ec",
       "license": "other",
       "pipeline_tag": "audio-to-audio"
     },
@@ -3906,6 +3906,35 @@
       "revision": "f5d175de2cf7f720d45d6064019a81fcf056e986",
       "license": "other",
       "pipeline_tag": "image-text-to-text"
+    },
+    "klee100/Qwen3.8-Flash-Next-Uncensored-Basalt": {
+      "id": "klee100/Qwen3.8-Flash-Next-Uncensored-Basalt",
+      "visibility": "public",
+      "revision": "946f814d5e4152433186af4aacb3ad4d497691f4",
+      "license": "other",
+      "pipeline_tag": null
+    },
+    "orcarouter/Qwen3.8-Flash-Next-Uncensored-NVFP4": {
+      "id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-NVFP4",
+      "external_to_watchset": true
+    },
+    "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-FP8": {
+      "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-FP8",
+      "visibility": "public",
+      "revision": "22cb2b43116a4df73eeac3f59d721147551b7aa6",
+      "license": "gemma",
+      "pipeline_tag": "text-generation"
+    },
+    "Comfy-Org/MiniMax-H3-Image": {
+      "id": "Comfy-Org/MiniMax-H3-Image",
+      "visibility": "public",
+      "revision": "a70325ac34ca5c0c83df578bb5e02237460c1d8d",
+      "license": "other",
+      "pipeline_tag": "text-to-image"
+    },
+    "MiniMaxAI/MiniMax-H3-Image": {
+      "id": "MiniMaxAI/MiniMax-H3-Image",
+      "external_to_watchset": true
     }
   },
   "edges": [
@@ -6775,6 +6804,34 @@
     {
       "from": "Qwen/Qwen3.8-Flash-Next",
       "to": "unsloth/Qwen3.8-Flash-Next-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "orcarouter/Qwen3.8-Flash-Next-Uncensored",
+      "to": "klee100/Qwen3.8-Flash-Next-Uncensored-Basalt",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "orcarouter/Qwen3.8-Flash-Next-Uncensored-NVFP4",
+      "to": "klee100/Qwen3.8-Flash-Next-Uncensored-Basalt",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16",
+      "to": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-FP8",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "MiniMaxAI/MiniMax-H3-Image",
+      "to": "Comfy-Org/MiniMax-H3-Image",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
