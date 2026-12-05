@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-05T07:46:11Z",
+  "generated_at": "2026-12-05T20:30:04Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -4006,6 +4006,45 @@
       "revision": "2a7ecd769e1609ece1a1cf703a9af7a33222f9c0",
       "license": "gemma",
       "pipeline_tag": null
+    },
+    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "visibility": "public",
+      "revision": "cad1f6be6a0dfaf5fa1fbdd47b2f7a18dd547681",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
+    },
+    "Qwen/Qwen4-35B-A3B": {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "external_to_watchset": true
+    },
+    "orcarouter/Qwen4-35B-A3B-abliterated-GGUF": {
+      "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "visibility": "public",
+      "revision": "b2a21ecd9c38ee6ce71a56015c21cadd74d0a40a",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF": {
+      "id": "huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF",
+      "visibility": "public",
+      "revision": "c43a994637c10f5c376b7a471b3afc7663f80b9b",
+      "license": "mit",
+      "pipeline_tag": "image-text-to-text"
+    },
+    "PersonneAdmin/Qwen4-35B-A3B-OBLITERATED-GGUF": {
+      "id": "PersonneAdmin/Qwen4-35B-A3B-OBLITERATED-GGUF",
+      "visibility": "public",
+      "revision": "acde1b84d9f59c85ab58fb7b6413633a23a6b685",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
+    },
+    "unsloth/Qwen4-35B-A3B-GGUF": {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "visibility": "public",
+      "revision": "85a51187d937d87d799be9a10fa30732ee31432c",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
     }
   },
   "edges": [
@@ -6980,6 +7019,48 @@
     {
       "from": "unsloth/gemma-4-E4B-it",
       "to": "RedTeamLab/Gemma-4-E4B-Sol-Traces-v4",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen4-35B-A3B",
+      "to": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen4-35B-A3B",
+      "to": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "zai-org/GLM-5.3-Flash",
+      "to": "huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "to": "PersonneAdmin/Qwen4-35B-A3B-OBLITERATED-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen4-35B-A3B",
+      "to": "PersonneAdmin/Qwen4-35B-A3B-OBLITERATED-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen4-35B-A3B",
+      "to": "unsloth/Qwen4-35B-A3B-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
