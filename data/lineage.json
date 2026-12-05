@@ -1,11 +1,11 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-04T20:51:03Z",
+  "generated_at": "2026-12-05T07:46:11Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
       "id": "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber",
-      "visibility": "disabled",
+      "visibility": "private",
       "revision": "e8e68a646dce5bda37533d9e0074a3cb2d4be28c",
       "license": "mit",
       "pipeline_tag": "text-generation"
@@ -3959,6 +3959,53 @@
     "MiniMaxAI/MiniMax-H3-Image": {
       "id": "MiniMaxAI/MiniMax-H3-Image",
       "external_to_watchset": true
+    },
+    "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF": {
+      "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "visibility": "public",
+      "revision": "81a0b3d826fcfb27cdc3a04ee91df94218a451d7",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
+    },
+    "OpenUncensored/Qwen4-35B-A3B-Uncensored": {
+      "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "external_to_watchset": true
+    },
+    "dmognie/Qwen4-35B-A3B-OBLITERATED-GGUF": {
+      "id": "dmognie/Qwen4-35B-A3B-OBLITERATED-GGUF",
+      "visibility": "public",
+      "revision": "6a04ed5bc9d472aec0bd130ad5d40d6bc7143d66",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED": {
+      "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "external_to_watchset": true
+    },
+    "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-GGUF": {
+      "id": "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-GGUF",
+      "visibility": "public",
+      "revision": "0f83d664689d92b7a996ec33e6a01748a794fa04",
+      "license": "apache-2.0",
+      "pipeline_tag": null
+    },
+    "0xkaiken/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy": {
+      "id": "0xkaiken/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy",
+      "external_to_watchset": true
+    },
+    "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-i1-GGUF": {
+      "id": "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-i1-GGUF",
+      "visibility": "public",
+      "revision": "0c88acb294443b1ba0b864bfa542064645e10b4a",
+      "license": "apache-2.0",
+      "pipeline_tag": null
+    },
+    "RedTeamLab/Gemma-4-E4B-Sol-Traces-v4": {
+      "id": "RedTeamLab/Gemma-4-E4B-Sol-Traces-v4",
+      "visibility": "public",
+      "revision": "2a7ecd769e1609ece1a1cf703a9af7a33222f9c0",
+      "license": "gemma",
+      "pipeline_tag": null
     }
   },
   "edges": [
@@ -6898,6 +6945,41 @@
     {
       "from": "MiniMaxAI/MiniMax-H3-Image",
       "to": "Comfy-Org/MiniMax-H3-Image",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "to": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "to": "dmognie/Qwen4-35B-A3B-OBLITERATED-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "0xkaiken/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy",
+      "to": "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "0xkaiken/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy",
+      "to": "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-i1-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "unsloth/gemma-4-E4B-it",
+      "to": "RedTeamLab/Gemma-4-E4B-Sol-Traces-v4",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
