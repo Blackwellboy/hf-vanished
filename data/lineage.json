@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-05T20:30:04Z",
+  "generated_at": "2026-12-06T07:31:49Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -3585,7 +3585,7 @@
     "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF": {
       "id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF",
       "visibility": "public",
-      "revision": "c6453f674da4d30f5737092d9371114cae3ca063",
+      "revision": "a27dba688a2c0c6b5d0f64ec7a13c37df97f7aca",
       "license": "apache-2.0",
       "pipeline_tag": null
     },
