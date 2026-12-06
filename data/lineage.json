@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-06T07:31:49Z",
+  "generated_at": "2026-12-06T20:31:52Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2495,7 +2495,7 @@
     "mradermacher/Huihui-Qwen3.8-Flash-Next-abliterated-i1-GGUF": {
       "id": "mradermacher/Huihui-Qwen3.8-Flash-Next-abliterated-i1-GGUF",
       "visibility": "public",
-      "revision": "b171d56e48e3c9095c31dee38c53d80333bf9213",
+      "revision": "04b99e7bba0a16ce479afae592bceb9e781de5ff",
       "license": "other",
       "pipeline_tag": null
     },
@@ -3254,7 +3254,7 @@
     "agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF": {
       "id": "agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF",
       "visibility": "public",
-      "revision": "3ed83d4d98a144d34edb3ca564bcecb41f5066dd",
+      "revision": "f184ca4a172dcb79a9ad4decd19881a9a9605f4c",
       "license": "other",
       "pipeline_tag": "image-text-to-text"
     },
@@ -3585,7 +3585,7 @@
     "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF": {
       "id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF",
       "visibility": "public",
-      "revision": "a27dba688a2c0c6b5d0f64ec7a13c37df97f7aca",
+      "revision": "e3a9111856b987a3863334d521f1d7472e6ec3b1",
       "license": "apache-2.0",
       "pipeline_tag": null
     },
@@ -3980,7 +3980,10 @@
     },
     "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED": {
       "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
-      "external_to_watchset": true
+      "visibility": "public",
+      "revision": "f0e908ccd78b6138c1282bf95c45c3750c72a148",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
     },
     "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-GGUF": {
       "id": "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-GGUF",
@@ -4010,7 +4013,7 @@
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "cad1f6be6a0dfaf5fa1fbdd47b2f7a18dd547681",
+      "revision": "ba0c5c9d155d34392e68273e50d182deee651f1d",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4045,6 +4048,70 @@
       "revision": "85a51187d937d87d799be9a10fa30732ee31432c",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
+    },
+    "bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF": {
+      "id": "bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF",
+      "visibility": "public",
+      "revision": "e5f9144f581c49e996fcd679039991ca77d894e1",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
+    },
+    "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF": {
+      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "visibility": "public",
+      "revision": "d233ec9c6dfd4a9057409e58a7bd2a007f70f9c0",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
+    },
+    "therickcain/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF": {
+      "id": "therickcain/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+      "visibility": "public",
+      "revision": "3f9b203772eb5b239c2ff8f6a0ab7e792ba5a781",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "Cdfee/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF": {
+      "id": "Cdfee/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+      "visibility": "public",
+      "revision": "e459dc4070bf9033f774af8539ca042eae70f889",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "Muyuxiao/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF": {
+      "id": "Muyuxiao/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+      "visibility": "public",
+      "revision": "c76c0aa5cb0bf390c73007a13b78f87228ab26e4",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "xannie1/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF": {
+      "id": "xannie1/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+      "visibility": "public",
+      "revision": "214a96133d9168d7ad89fde35430e66f52315858",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "mradermacher/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1-i1-GGUF": {
+      "id": "mradermacher/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1-i1-GGUF",
+      "visibility": "public",
+      "revision": "80c5eda24b14ae9a9e0ad6b9979305cdb89d59ac",
+      "license": "other",
+      "pipeline_tag": null
+    },
+    "OBLITERATUS/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1": {
+      "id": "OBLITERATUS/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1",
+      "external_to_watchset": true
+    },
+    "mradermacher/Moonlight-16B-OBLITERATED-Full-BF16-v1-i1-GGUF": {
+      "id": "mradermacher/Moonlight-16B-OBLITERATED-Full-BF16-v1-i1-GGUF",
+      "visibility": "public",
+      "revision": "f27bbef07264b49436337e4e0e552b8e43ce3600",
+      "license": "other",
+      "pipeline_tag": null
+    },
+    "OBLITERATUS/Moonlight-16B-OBLITERATED-Full-BF16-v1": {
+      "id": "OBLITERATUS/Moonlight-16B-OBLITERATED-Full-BF16-v1",
+      "external_to_watchset": true
     }
   },
   "edges": [
@@ -7061,6 +7128,69 @@
     {
       "from": "Qwen/Qwen4-35B-A3B",
       "to": "unsloth/Qwen4-35B-A3B-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "to": "bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "unsloth/Qwen4-35B-A3B-GGUF",
+      "to": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen3.8-27B",
+      "to": "therickcain/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen3.8-27B",
+      "to": "Cdfee/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen3.8-27B",
+      "to": "Muyuxiao/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen3.8-27B",
+      "to": "xannie1/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen4-35B-A3B",
+      "to": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "OBLITERATUS/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1",
+      "to": "mradermacher/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1-i1-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "OBLITERATUS/Moonlight-16B-OBLITERATED-Full-BF16-v1",
+      "to": "mradermacher/Moonlight-16B-OBLITERATED-Full-BF16-v1-i1-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
