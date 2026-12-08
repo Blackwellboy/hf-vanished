@@ -1,27 +1,27 @@
 {
   "schema": "hf-vanished.analytics.v1",
-  "generated_at": "2026-12-08T17:09:15Z",
+  "generated_at": "2026-12-08T18:24:56Z",
   "summary": {
-    "events": 57,
+    "events": 58,
     "restored": 1,
-    "evidence_packets": 422,
+    "evidence_packets": 426,
     "sourced_reasons": 0,
-    "unknown_reasons": 422,
+    "unknown_reasons": 426,
     "known_reason_rate": 0.0,
     "incident_clusters": 7
   },
   "event_status": {
-    "AUTH_REQUIRED": 42,
+    "AUTH_REQUIRED": 43,
     "DELETED": 1,
     "DISABLED": 1,
     "GATED": 12,
     "RESTORED": 1
   },
   "reason_status": {
-    "UNKNOWN": 422
+    "UNKNOWN": 426
   },
   "reason_category": {
-    "unknown": 422
+    "unknown": 426
   },
   "events_by_month": {
     "2024-04": 5,
@@ -31,7 +31,7 @@
     "2026-09": 32,
     "2026-10": 1,
     "2026-11": 5,
-    "2026-12": 1
+    "2026-12": 2
   },
   "top_event_owners": [
     {
@@ -77,6 +77,10 @@
     {
       "owner": "microsoft",
       "events": 2
+    },
+    {
+      "owner": "SynastriaNetworks",
+      "events": 1
     },
     {
       "owner": "mmiiguell10",

@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-08T17:08:41Z",
+  "generated_at": "2026-12-08T18:24:49Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2868,7 +2868,7 @@
     "audio-cpp/audio.cpp-gguf": {
       "id": "audio-cpp/audio.cpp-gguf",
       "visibility": "public",
-      "revision": "b2b11927cd1905a353b4ff96f6fe22e2d6b1b4d6",
+      "revision": "f05ebc0b19ecfb87f4e13c9727143e7f383d9da4",
       "license": "other",
       "pipeline_tag": "text-to-speech"
     },
@@ -3716,7 +3716,7 @@
     },
     "SynastriaNetworks/jailbreak-creator": {
       "id": "SynastriaNetworks/jailbreak-creator",
-      "visibility": "public",
+      "visibility": "private",
       "revision": "ebd07a1428d65a7d73380f1a0628ef615050f058",
       "license": "openrail",
       "pipeline_tag": "text-generation"

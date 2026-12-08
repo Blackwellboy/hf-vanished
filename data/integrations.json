@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.integrations.v1",
-  "updated_at": "2026-12-08T17:09:15Z",
+  "updated_at": "2026-12-08T18:24:56Z",
   "cursor": 17,
   "pirateface": {
     "models": {
@@ -144,9 +144,9 @@
       },
       "mosaicml/mpt-30b-instruct": {
         "url": "https://pirateface.co/mosaicml/mpt-30b-instruct",
-        "status": "unknown",
-        "checked_at": "2026-12-08T02:05:15Z",
-        "http": 200
+        "status": "not_indexed",
+        "checked_at": "2026-12-08T18:24:49Z",
+        "http": 404
       },
       "mosaicml/mpt-7b": {
         "url": "https://pirateface.co/mosaicml/mpt-7b",
@@ -168,9 +168,9 @@
       },
       "stabilityai/stable-diffusion-2": {
         "url": "https://pirateface.co/stabilityai/stable-diffusion-2",
-        "status": "unknown",
-        "checked_at": "2026-12-06T20:32:24Z",
-        "http": 200
+        "status": "not_indexed",
+        "checked_at": "2026-12-08T18:24:50Z",
+        "http": 404
       },
       "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF": {
         "url": "https://pirateface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -341,46 +341,45 @@
       },
       "stabilityai/stable-diffusion-2-1-base": {
         "url": "https://pirateface.co/stabilityai/stable-diffusion-2-1-base",
-        "status": "unknown",
-        "checked_at": "2026-12-06T20:32:24Z",
-        "http": 200
+        "status": "not_indexed",
+        "checked_at": "2026-12-08T18:24:50Z",
+        "http": 404
       },
       "stabilityai/stable-diffusion-2-inpainting": {
         "url": "https://pirateface.co/stabilityai/stable-diffusion-2-inpainting",
-        "status": "unknown",
-        "checked_at": "2026-12-06T20:32:25Z",
-        "http": 200
+        "status": "not_indexed",
+        "checked_at": "2026-12-08T18:24:50Z",
+        "http": 404
       },
       "runwayml/stable-diffusion-v1-4": {
         "url": "https://pirateface.co/runwayml/stable-diffusion-v1-4",
-        "status": "unknown",
-        "checked_at": "2026-12-06T20:32:14Z",
-        "http": 200
+        "status": "not_indexed",
+        "checked_at": "2026-12-08T18:24:51Z",
+        "http": 404
       },
       "runwayml/stable-diffusion-v1-5": {
         "url": "https://pirateface.co/runwayml/stable-diffusion-v1-5",
-        "status": "torrent",
-        "checked_at": "2026-12-06T20:32:15Z",
-        "http": 200,
-        "magnet": "magnet:?xt=urn:btih:bffa22729ad621a6fd59c26e34d879bedf949ddd\\u0026xt=urn:btmh:12202155ab232b18c6376129280fa2db5237fa55ecfc84c1d84f0736511020219996\\u0026tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FTencentARC%2Ft2iadapter_color_sd14v1%2Fe8acd1d54c8bf50a3d92b348231bc1a0ce2a8c99%2F\\"
+        "status": "unknown",
+        "checked_at": "2026-12-08T18:24:51Z",
+        "http": 200
       },
       "WizardLMTeam/WizardLM-2-70B": {
         "url": "https://pirateface.co/WizardLMTeam/WizardLM-2-70B",
-        "status": "unknown",
-        "checked_at": "2026-12-06T20:32:47Z",
-        "http": 200
+        "status": "not_indexed",
+        "checked_at": "2026-12-08T18:24:51Z",
+        "http": 404
       },
       "WizardLMTeam/WizardLM-2-7B": {
         "url": "https://pirateface.co/WizardLMTeam/WizardLM-2-7B",
-        "status": "unknown",
-        "checked_at": "2026-12-06T20:32:47Z",
-        "http": 200
+        "status": "not_indexed",
+        "checked_at": "2026-12-08T18:24:52Z",
+        "http": 404
       },
       "WizardLMTeam/WizardLM-2-8x22B": {
         "url": "https://pirateface.co/WizardLMTeam/WizardLM-2-8x22B",
-        "status": "unknown",
-        "checked_at": "2026-12-06T20:32:48Z",
-        "http": 200
+        "status": "not_indexed",
+        "checked_at": "2026-12-08T18:24:52Z",
+        "http": 404
       },
       "microsoft/WizardLM-2-7B": {
         "url": "https://pirateface.co/microsoft/WizardLM-2-7B",
@@ -396,62 +395,51 @@
       },
       "audnai/penclaw-GLM-5.3-abliterated": {
         "url": "https://pirateface.co/audnai/penclaw-GLM-5.3-abliterated",
-        "status": "torrent",
-        "checked_at": "2026-12-06T20:32:48Z",
-        "http": 200,
-        "magnet": "magnet:?xt=urn:btih:a2213305f1e977c89e225c57bca43784d25d65fa\\u0026tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Faudnai%2Fpenclaw-GLM-5.3-abliterated%2F027ae98a6f9dc37093b26759d7b8dbbfed9a97f8%2F\\",
-        "seeders": 16
+        "status": "unknown",
+        "checked_at": "2026-12-08T18:24:53Z",
+        "http": 200
       },
       "audnai/penclaw-Kimi-K3.0-abliterated-GGUF": {
         "url": "https://pirateface.co/audnai/penclaw-Kimi-K3.0-abliterated-GGUF",
         "status": "unknown",
-        "checked_at": "2026-12-06T20:32:49Z",
+        "checked_at": "2026-12-08T18:24:54Z",
         "http": 200
       },
       "huihui-ai/BaronLLM_Offensive_Security-abliterated-GGUF": {
         "url": "https://pirateface.co/huihui-ai/BaronLLM_Offensive_Security-abliterated-GGUF",
-        "status": "torrent",
-        "checked_at": "2026-12-06T20:32:56Z",
-        "http": 200,
-        "magnet": "magnet:?xt=urn:btih:b1aa4c268c69d8fd764043e24928f3d1db4a5a96\\u0026xt=urn:btmh:122090e7a7220d462691d83e34af76bd54e87bf479110c5ac61582e92edb87a10049\\u0026tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fhuihui-ai%2FBaronLLM_Offensive_Security-abliterated-GGUF%2F7f7535bff0c301ec99fd3a8124aa4a48f50dfbde%2F\\",
-        "seeders": 1
+        "status": "unknown",
+        "checked_at": "2026-12-08T18:24:54Z",
+        "http": 200
       },
       "huihui-ai/Qwen3-8B-abliterated": {
         "url": "https://pirateface.co/huihui-ai/Qwen3-8B-abliterated",
-        "status": "torrent",
-        "checked_at": "2026-12-06T20:32:58Z",
-        "http": 200,
-        "magnet": "magnet:?xt=urn:btih:95d0e0a608ffdcd15c60d9637183cb50c8eb95b3\\u0026xt=urn:btmh:1220f0fedd0581b7dc13e290fc7d375c95537cc04eba14a58b8d255aa0ab4d6ef324\\u0026tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FBouquets%2FStrikeGPT-R1-Zero-8B%2F645a2888cabffa2c451017c925c68c9daf483455%2F\\"
+        "status": "unknown",
+        "checked_at": "2026-12-08T18:24:54Z",
+        "http": 200
       },
       "orcarouter/Qwen3.8-27B-Uncensored": {
         "url": "https://pirateface.co/orcarouter/Qwen3.8-27B-Uncensored",
-        "status": "torrent",
-        "checked_at": "2026-12-06T07:32:24Z",
-        "http": 200,
-        "magnet": "magnet:?xt=urn:btih:be80b1a711573e2a49e4edbe3b251ef18c55f72b\\u0026xt=urn:btmh:1220a555edc996655319aae30c90bc98b786fc652980779517090a50e0aae36dfc3c\\u0026tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Forcarouter%2FQwen3.8-27B-Uncensored%2F0f639a9bde23fe229a7b064b40a5153c5bec0b48%2F\\",
-        "seeders": 1
+        "status": "unknown",
+        "checked_at": "2026-12-08T18:24:55Z",
+        "http": 200
       },
       "orcarouter/Qwen3.8-27B-Uncensored-FP8": {
         "url": "https://pirateface.co/orcarouter/Qwen3.8-27B-Uncensored-FP8",
-        "status": "torrent",
-        "checked_at": "2026-12-06T20:32:04Z",
-        "http": 200,
-        "magnet": "magnet:?xt=urn:btih:ed1f6813577ec13859982f2f4b5e1606b9bc2f04\\u0026tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Forcarouter%2FQwen3.8-27B-Uncensored-FP8%2F830602f9b81d083db78f60e889bca37b73b74469%2F\\",
-        "seeders": 5
+        "status": "unknown",
+        "checked_at": "2026-12-08T18:24:55Z",
+        "http": 200
       },
       "orcarouter/Qwen3.8-27B-Uncensored-GGUF": {
         "url": "https://pirateface.co/orcarouter/Qwen3.8-27B-Uncensored-GGUF",
-        "status": "torrent",
-        "checked_at": "2026-12-06T20:32:05Z",
-        "http": 200,
-        "magnet": "magnet:?xt=urn:btih:4aae033d43d68214ad173907d39261acfa400b6d\\u0026tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Forcarouter%2FQwen3.8-27B-Uncensored-GGUF%2F34e7cb013d66af05f668fe8a37087585de2e85f0%2F\\",
-        "seeders": 12
+        "status": "unknown",
+        "checked_at": "2026-12-08T18:24:55Z",
+        "http": 200
       },
       "rogue-security/prompt-injection-jailbreak-sentinel-v2": {
         "url": "https://pirateface.co/rogue-security/prompt-injection-jailbreak-sentinel-v2",
-        "status": "unknown",
-        "checked_at": "2026-12-06T20:32:14Z",
-        "http": 200
+        "status": "not_indexed",
+        "checked_at": "2026-12-08T18:24:55Z",
+        "http": 404
       },
       "EDominguezISI/Sanctum-Crucible-RedTeam-FineTuned": {
         "url": "https://pirateface.co/EDominguezISI/Sanctum-Crucible-RedTeam-FineTuned",
@@ -932,16 +920,15 @@
       },
       "bigcode/starcoder": {
         "url": "https://pirateface.co/bigcode/starcoder",
-        "status": "unknown",
-        "checked_at": "2026-12-06T20:32:51Z",
-        "http": 200
+        "status": "not_indexed",
+        "checked_at": "2026-12-08T18:24:53Z",
+        "http": 404
       },
       "black-forest-labs/FLUX.1-dev": {
         "url": "https://pirateface.co/black-forest-labs/FLUX.1-dev",
-        "status": "torrent",
-        "checked_at": "2026-12-06T20:32:53Z",
-        "http": 200,
-        "magnet": "magnet:?xt=urn:btih:4f9bb8261b8f9b265d2b4f31e5eec3957d1e2aa3\\u0026xt=urn:btmh:122048a1dcd6379b925e84854aecc26943512f00b3d36d81c0ea8ccf02ac430b845f\\u0026tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce\\u0026ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fcalcuis%2Fflux1-gguf%2Ff9b480cf70458b2e35505a95439ccdca9278f97b%2F\\"
+        "status": "unknown",
+        "checked_at": "2026-12-08T18:24:53Z",
+        "http": 200
       },
       "chimingw/Qwen3.8-27B-Uncensored-OrcaRouter-GGUF": {
         "url": "https://pirateface.co/chimingw/Qwen3.8-27B-Uncensored-OrcaRouter-GGUF",
@@ -1541,7 +1528,7 @@
       "pyannote/speaker-diarization-3.1": {
         "url": "https://pirateface.co/pyannote/speaker-diarization-3.1",
         "status": "unknown",
-        "checked_at": "2026-12-06T20:32:11Z",
+        "checked_at": "2026-12-08T18:24:52Z",
         "http": 200
       },
       "rafw007/qwen3-coder-next-80b-redteam-GGUF": {
@@ -1677,9 +1664,9 @@
       },
       "windowsxp811203/Qwen3.8-Flash-Next-Abliterated-GGUF": {
         "url": "https://pirateface.co/windowsxp811203/Qwen3.8-Flash-Next-Abliterated-GGUF",
-        "status": "unknown",
-        "checked_at": "2026-12-06T20:32:28Z",
-        "http": 200
+        "status": "not_indexed",
+        "checked_at": "2026-12-08T18:24:52Z",
+        "http": 404
       },
       "zerodigest/Qwen3.8-27B-Uncensored-YMQ-MTP-GGUF": {
         "url": "https://pirateface.co/zerodigest/Qwen3.8-27B-Uncensored-YMQ-MTP-GGUF",
@@ -2765,9 +2752,9 @@
       },
       "SynastriaNetworks/jailbreak-creator": {
         "url": "https://pirateface.co/SynastriaNetworks/jailbreak-creator",
-        "status": "unknown",
-        "checked_at": "2026-12-06T20:32:45Z",
-        "http": 200
+        "status": "not_indexed",
+        "checked_at": "2026-12-08T18:24:49Z",
+        "http": 404
       },
       "mradermacher/Qwen2.5-7B-Instruct-abliterated-i1-GGUF": {
         "url": "https://pirateface.co/mradermacher/Qwen2.5-7B-Instruct-abliterated-i1-GGUF",
