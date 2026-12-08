@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-08T02:00:03Z",
+  "generated_at": "2026-12-08T17:08:41Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2868,7 +2868,7 @@
     "audio-cpp/audio.cpp-gguf": {
       "id": "audio-cpp/audio.cpp-gguf",
       "visibility": "public",
-      "revision": "680397a54fcb7164b8bbcbb6c124b15f225f0806",
+      "revision": "b2b11927cd1905a353b4ff96f6fe22e2d6b1b4d6",
       "license": "other",
       "pipeline_tag": "text-to-speech"
     },
@@ -4013,7 +4013,7 @@
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "4bcd4fe6e84c725270e24ef55865bbda0b0db246",
+      "revision": "95e7771c7eddf10c46201b6f425bf03d353b175c",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4123,7 +4123,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-Strata": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
       "visibility": "public",
-      "revision": "25335dffae6c2ea3f8bb849a7db307eb6be3a6ee",
+      "revision": "ef8bd80d8be2533c79b0103b6aa38d2d9f54961d",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4155,6 +4155,56 @@
     "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "external_to_watchset": true
+    },
+    "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt": {
+      "id": "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt",
+      "visibility": "public",
+      "revision": "bae3e0f66bc3818b028ba7d09dfa7e7f1c6754c7",
+      "license": "apache-2.0",
+      "pipeline_tag": null
+    },
+    "kitaniai/Qwen4-35B-A3B-Uncensored": {
+      "id": "kitaniai/Qwen4-35B-A3B-Uncensored",
+      "external_to_watchset": true
+    },
+    "RadixArk/Qwen4-35B-A3B-Dflash2": {
+      "id": "RadixArk/Qwen4-35B-A3B-Dflash2",
+      "external_to_watchset": true
+    },
+    "nurdich/Qwen3.8-27B-OBLITERATED22-AGENT": {
+      "id": "nurdich/Qwen3.8-27B-OBLITERATED22-AGENT",
+      "visibility": "public",
+      "revision": "f7f29316ed3d0418ee6e4cb1b51ff46d0fd1a9ac",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "nurdich/Qwen3.8-27B-OBLITERATED22": {
+      "id": "nurdich/Qwen3.8-27B-OBLITERATED22",
+      "visibility": "public",
+      "revision": "c1f34baa09faf5dbf9c66b009677ad61db25f6ab",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "robertbschuette/Qwen3.8-27B-OBLITERATED": {
+      "id": "robertbschuette/Qwen3.8-27B-OBLITERATED",
+      "visibility": "public",
+      "revision": "128f7966c55c6b88cb91ea338063b76d90605479",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "mradermacher/Qwen4-35B-A3B-OBLITERATED-GGUF": {
+      "id": "mradermacher/Qwen4-35B-A3B-OBLITERATED-GGUF",
+      "visibility": "public",
+      "revision": "e1112a2f493d366e3bca4f36dc8b9c89e4ad4187",
+      "license": "apache-2.0",
+      "pipeline_tag": null
+    },
+    "unsloth/Inkling-2-Mini-GGUF": {
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "visibility": "public",
+      "revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
     }
   },
   "edges": [
@@ -7283,6 +7333,62 @@
     {
       "from": "Qwen/Qwen4-35B-A3B",
       "to": "IceKnight/Qwen4-35B-A3B-OBLITERATED-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "kitaniai/Qwen4-35B-A3B-Uncensored",
+      "to": "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen4-35B-A3B",
+      "to": "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "RadixArk/Qwen4-35B-A3B-Dflash2",
+      "to": "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen3.8-27B",
+      "to": "nurdich/Qwen3.8-27B-OBLITERATED22-AGENT",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen3.8-27B",
+      "to": "nurdich/Qwen3.8-27B-OBLITERATED22",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen3.8-27B",
+      "to": "robertbschuette/Qwen3.8-27B-OBLITERATED",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "to": "mradermacher/Qwen4-35B-A3B-OBLITERATED-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "thinkingmachines/Inkling-2-Mini",
+      "to": "unsloth/Inkling-2-Mini-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
