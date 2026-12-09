@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-08T18:24:49Z",
+  "generated_at": "2026-12-09T11:21:18Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -337,7 +337,7 @@
     "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF": {
       "id": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
       "visibility": "public",
-      "revision": "4d47954f2ef8277567a20508dd3f88def5404455",
+      "revision": "44338b9e1de418f4b7452a8289159d6ae48774cb",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -359,7 +359,7 @@
     "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF": {
       "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
       "visibility": "public",
-      "revision": "c5d70cf08a2b0e4671e17cf2cc0ce3d822eae83a",
+      "revision": "656cb7ad4d195117c79944ff077a534cd4714819",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -370,7 +370,7 @@
     "DavidAU/Qwen3.6-27B-Fable-Fusion-711-Uncensored-Heretic-NM-DAU-NEO-MAX-MTP-GGUF": {
       "id": "DavidAU/Qwen3.6-27B-Fable-Fusion-711-Uncensored-Heretic-NM-DAU-NEO-MAX-MTP-GGUF",
       "visibility": "public",
-      "revision": "48bd90aa1d4da120f3d18fdff10414c58c4f7aba",
+      "revision": "b94ea1674d0099bf143034b94eaaa4e81e113406",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -2868,7 +2868,7 @@
     "audio-cpp/audio.cpp-gguf": {
       "id": "audio-cpp/audio.cpp-gguf",
       "visibility": "public",
-      "revision": "f05ebc0b19ecfb87f4e13c9727143e7f383d9da4",
+      "revision": "445cb2157d72040b54cff1809424bd072fa9707b",
       "license": "other",
       "pipeline_tag": "text-to-speech"
     },
@@ -3286,7 +3286,7 @@
     "DavidAU/Qwen3.8-Flash-Next-Abliterated-Uncensored-Turbo-Brilliance-50x-Reasoning-Instruct-GSQ-RCO-GGUF": {
       "id": "DavidAU/Qwen3.8-Flash-Next-Abliterated-Uncensored-Turbo-Brilliance-50x-Reasoning-Instruct-GSQ-RCO-GGUF",
       "visibility": "public",
-      "revision": "623b419bd443e6e76ec51ca4b95d951da93c6969",
+      "revision": "68b66cad38a158be1663e1bf177eb3a0ef8360c5",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -3952,7 +3952,7 @@
     "Comfy-Org/MiniMax-H3-Image": {
       "id": "Comfy-Org/MiniMax-H3-Image",
       "visibility": "public",
-      "revision": "a70325ac34ca5c0c83df578bb5e02237460c1d8d",
+      "revision": "bacff39403ac8e4a4cb6e34d5a130455b3da3bf2",
       "license": "other",
       "pipeline_tag": "text-to-image"
     },
@@ -4024,7 +4024,7 @@
     "orcarouter/Qwen4-35B-A3B-abliterated-GGUF": {
       "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
       "visibility": "public",
-      "revision": "b2a21ecd9c38ee6ce71a56015c21cadd74d0a40a",
+      "revision": "5096b5c5e4365edd6c1e93947c01273948280a37",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
@@ -4059,7 +4059,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "visibility": "public",
-      "revision": "adc42b50ad912f36717a5c8836bd1922a18caac7",
+      "revision": "a12118c9f9bdc8eb20f02122acd881a3762b2abe",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4123,7 +4123,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-Strata": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
       "visibility": "public",
-      "revision": "ef8bd80d8be2533c79b0103b6aa38d2d9f54961d",
+      "revision": "85fec6d4b735ad87332d903e8e1345098b350ca6",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4148,7 +4148,7 @@
     "IceKnight/Qwen4-35B-A3B-OBLITERATED-GGUF": {
       "id": "IceKnight/Qwen4-35B-A3B-OBLITERATED-GGUF",
       "visibility": "public",
-      "revision": "74cab308307105c3f8d92013b3a7e01d1cb22640",
+      "revision": "527363f0dd7bcde09ccbc1bcfe357b7c86ecea45",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4159,16 +4159,12 @@
     "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt": {
       "id": "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt",
       "visibility": "public",
-      "revision": "bae3e0f66bc3818b028ba7d09dfa7e7f1c6754c7",
+      "revision": "9502d598e5b5d6daf6a52e1d3a4c971a4371f1b1",
       "license": "apache-2.0",
       "pipeline_tag": null
     },
     "kitaniai/Qwen4-35B-A3B-Uncensored": {
       "id": "kitaniai/Qwen4-35B-A3B-Uncensored",
-      "external_to_watchset": true
-    },
-    "RadixArk/Qwen4-35B-A3B-Dflash2": {
-      "id": "RadixArk/Qwen4-35B-A3B-Dflash2",
       "external_to_watchset": true
     },
     "nurdich/Qwen3.8-27B-OBLITERATED22-AGENT": {
@@ -4203,6 +4199,13 @@
       "id": "unsloth/Inkling-2-Mini-GGUF",
       "visibility": "public",
       "revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
+    },
+    "Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF": {
+      "id": "Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF",
+      "visibility": "public",
+      "revision": "f9ebb3e9b658c49927a4b7b45891cf0bc307ef2c",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     }
@@ -7345,20 +7348,6 @@
       "inferred": false
     },
     {
-      "from": "Qwen/Qwen4-35B-A3B",
-      "to": "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt",
-      "relation": "DECLARED_BASE_MODEL",
-      "evidence": "Hugging Face model-card base_model metadata",
-      "inferred": false
-    },
-    {
-      "from": "RadixArk/Qwen4-35B-A3B-Dflash2",
-      "to": "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt",
-      "relation": "DECLARED_BASE_MODEL",
-      "evidence": "Hugging Face model-card base_model metadata",
-      "inferred": false
-    },
-    {
       "from": "Qwen/Qwen3.8-27B",
       "to": "nurdich/Qwen3.8-27B-OBLITERATED22-AGENT",
       "relation": "DECLARED_BASE_MODEL",
@@ -7389,6 +7378,13 @@
     {
       "from": "thinkingmachines/Inkling-2-Mini",
       "to": "unsloth/Inkling-2-Mini-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen4-35B-A3B",
+      "to": "Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
