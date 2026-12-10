@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-09T11:21:18Z",
+  "generated_at": "2026-12-10T03:01:10Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -4045,7 +4045,7 @@
     "unsloth/Qwen4-35B-A3B-GGUF": {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "visibility": "public",
-      "revision": "252c8a4e6592fd0e6e9a603f0230eb55eddcbe5c",
+      "revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4059,7 +4059,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "visibility": "public",
-      "revision": "a12118c9f9bdc8eb20f02122acd881a3762b2abe",
+      "revision": "57285de72954480f6d2a9016670fc8376ce8c4ab",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
