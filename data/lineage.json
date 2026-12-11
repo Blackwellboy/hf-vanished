@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-10T03:01:10Z",
+  "generated_at": "2026-12-11T15:05:37Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2426,7 +2426,7 @@
     "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF": {
       "id": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
       "visibility": "public",
-      "revision": "90a3350cd800ec1fe0d1660a38414ad9e985782f",
+      "revision": "04a2337d39ffd8cc9e2f1e9e4d89ee63cc33443e",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -2570,7 +2570,7 @@
     "SC117/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF": {
       "id": "SC117/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
       "visibility": "public",
-      "revision": "3db919a964b1f0ae0d1000ba7be90b3e38b1f7a3",
+      "revision": "354a255bace225632dd6a877df69e71c349b3f12",
       "license": "other",
       "pipeline_tag": "image-text-to-text"
     },
@@ -2868,7 +2868,7 @@
     "audio-cpp/audio.cpp-gguf": {
       "id": "audio-cpp/audio.cpp-gguf",
       "visibility": "public",
-      "revision": "445cb2157d72040b54cff1809424bd072fa9707b",
+      "revision": "d10b30545a7488e023baf7e34833c26a431734d7",
       "license": "other",
       "pipeline_tag": "text-to-speech"
     },
@@ -3621,7 +3621,7 @@
     "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF": {
       "id": "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF",
       "visibility": "public",
-      "revision": "4f1d2f730cff977961db81789e81bfc0d3e6dd2e",
+      "revision": "15a1bbebf3dfdd2213ea889c748c2f245e812e3c",
       "license": "mit",
       "pipeline_tag": "text-generation"
     },
@@ -3749,7 +3749,7 @@
     "AtomicChat/Inkling-2-Mini-Uncensored-GGUF": {
       "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "08c8d66f208fc48bb0d801cd5374e38fc691cfd3",
+      "revision": "30af1f5812a3230151f1cf1be93938dc1cb71478",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4013,7 +4013,7 @@
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "95e7771c7eddf10c46201b6f425bf03d353b175c",
+      "revision": "f1b1e0298dcd581a42a7c82878a447ac0750cea4",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4059,7 +4059,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "visibility": "public",
-      "revision": "57285de72954480f6d2a9016670fc8376ce8c4ab",
+      "revision": "4506910f25535c114bb2139213518677e6c1335e",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4123,7 +4123,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-Strata": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
       "visibility": "public",
-      "revision": "85fec6d4b735ad87332d903e8e1345098b350ca6",
+      "revision": "2ca7518bd9ed7999fc50737d86be3722130be6fd",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4208,6 +4208,56 @@
       "revision": "f9ebb3e9b658c49927a4b7b45891cf0bc307ef2c",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
+    },
+    "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF": {
+      "id": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF",
+      "visibility": "public",
+      "revision": "a40207a104819012c92553a190b1ea2476cd6eef",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF": {
+      "id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+      "visibility": "public",
+      "revision": "8b9d295420a253e789ab41c3f6099d06a0a492be",
+      "license": "apache-2.0",
+      "pipeline_tag": null
+    },
+    "xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic": {
+      "id": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic",
+      "external_to_watchset": true
+    },
+    "Kujirachan/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF": {
+      "id": "Kujirachan/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
+      "visibility": "public",
+      "revision": "c1d826d73831efcb819d9d64c625f0fab56ae8fc",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "SC117/Qwen4-35B-A3B-abliterated-Basalt": {
+      "id": "SC117/Qwen4-35B-A3B-abliterated-Basalt",
+      "visibility": "public",
+      "revision": "3dc21d5a46327ffbcfd1523203e78be3a3b291d3",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
+    },
+    "jesdga/Qwen4-35B-A3B-Basalt": {
+      "id": "jesdga/Qwen4-35B-A3B-Basalt",
+      "external_to_watchset": true
+    },
+    "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF": {
+      "id": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+      "visibility": "public",
+      "revision": "a2172b7ef252d1e0a0b533fe8dfb5d57c03cbc6f",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "Poisonushine/Qwen3.8-27B-OBLITERATED": {
+      "id": "Poisonushine/Qwen3.8-27B-OBLITERATED",
+      "visibility": "public",
+      "revision": "0fa68fca27d8464ff4bebaee05de364d2132be22",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
     }
   },
   "edges": [
@@ -7385,6 +7435,55 @@
     {
       "from": "Qwen/Qwen4-35B-A3B",
       "to": "Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen4-35B-A3B",
+      "to": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic",
+      "to": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Kujira/Underdog-Saluki-27B-1.0-MTP-GGUF",
+      "to": "Kujirachan/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "ConwayResearch/Underdog-Saluki-27B-1.0",
+      "to": "Kujirachan/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "jesdga/Qwen4-35B-A3B-Basalt",
+      "to": "SC117/Qwen4-35B-A3B-abliterated-Basalt",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "to": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen3.8-27B",
+      "to": "Poisonushine/Qwen3.8-27B-OBLITERATED",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
