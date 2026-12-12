@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-11T15:05:37Z",
+  "generated_at": "2026-12-12T09:34:08Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -3825,7 +3825,7 @@
     "jesdga/Qwen3.8-Flash-Next-Basalt": {
       "id": "jesdga/Qwen3.8-Flash-Next-Basalt",
       "visibility": "public",
-      "revision": "ba4f945556ceab750076bdbea8b1b3a7b8bf34a8",
+      "revision": "04e6599c57eb043058f1514ce4491f0b730601f3",
       "license": "other",
       "pipeline_tag": null
     },
@@ -4013,7 +4013,7 @@
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "f1b1e0298dcd581a42a7c82878a447ac0750cea4",
+      "revision": "dbc6fe05b1d4f517c2a7f166f092b7ff91c844fd",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4212,7 +4212,7 @@
     "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF": {
       "id": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF",
       "visibility": "public",
-      "revision": "a40207a104819012c92553a190b1ea2476cd6eef",
+      "revision": "a31d2884817f3a887bf3df014d9ac4106a287b18",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
@@ -4258,6 +4258,24 @@
       "revision": "0fa68fca27d8464ff4bebaee05de364d2132be22",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
+    },
+    "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF": {
+      "id": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+      "visibility": "public",
+      "revision": "a31d2884817f3a887bf3df014d9ac4106a287b18",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "mradermacher/JailbreakAgent-8B-GGUF": {
+      "id": "mradermacher/JailbreakAgent-8B-GGUF",
+      "visibility": "public",
+      "revision": "dcf868a4af09c11ea36a4822f48435cc0116da46",
+      "license": null,
+      "pipeline_tag": null
+    },
+    "MartinJYHuang/JA-Llama-3": {
+      "id": "MartinJYHuang/JA-Llama-3",
+      "external_to_watchset": true
     }
   },
   "edges": [
@@ -7484,6 +7502,20 @@
     {
       "from": "Qwen/Qwen3.8-27B",
       "to": "Poisonushine/Qwen3.8-27B-OBLITERATED",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen4-35B-A3B",
+      "to": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "MartinJYHuang/JA-Llama-3",
+      "to": "mradermacher/JailbreakAgent-8B-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
