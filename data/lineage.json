@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-13T04:26:20Z",
+  "generated_at": "2026-12-13T21:35:32Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -4280,7 +4280,7 @@
     "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF": {
       "id": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
       "visibility": "public",
-      "revision": "f7b1234e80a023894ee468295b74b9660edbd48e",
+      "revision": "cd4a6a66a2fa23be677e1fca1a415361aa894ecb",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
