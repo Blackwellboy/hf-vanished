@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-12T09:34:08Z",
+  "generated_at": "2026-12-13T04:26:20Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -3981,7 +3981,7 @@
     "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED": {
       "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
       "visibility": "public",
-      "revision": "f0e908ccd78b6138c1282bf95c45c3750c72a148",
+      "revision": "97480906a94b213702957732d5ddd62aa19fc510",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4276,6 +4276,27 @@
     "MartinJYHuang/JA-Llama-3": {
       "id": "MartinJYHuang/JA-Llama-3",
       "external_to_watchset": true
+    },
+    "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF": {
+      "id": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+      "visibility": "public",
+      "revision": "f7b1234e80a023894ee468295b74b9660edbd48e",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
+    },
+    "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF": {
+      "id": "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
+      "visibility": "public",
+      "revision": "a57812c4b19d366342cfa0ceab1ba5ecb71218ba",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED-GGUF": {
+      "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED-GGUF",
+      "visibility": "public",
+      "revision": "3a17b19e4d9a68de131b33bb14e1fda44ec41a34",
+      "license": "other",
+      "pipeline_tag": "text-generation"
     }
   },
   "edges": [
@@ -7516,6 +7537,27 @@
     {
       "from": "MartinJYHuang/JA-Llama-3",
       "to": "mradermacher/JailbreakAgent-8B-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen4-35B-A3B",
+      "to": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "unsloth/Qwen4-35B-A3B-GGUF",
+      "to": "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "to": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
