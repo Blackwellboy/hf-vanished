@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-13T21:35:32Z",
+  "generated_at": "2026-12-14T14:03:13Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2426,7 +2426,7 @@
     "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF": {
       "id": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
       "visibility": "public",
-      "revision": "04a2337d39ffd8cc9e2f1e9e4d89ee63cc33443e",
+      "revision": "ce215a14b122365549de2d69c5ea480ff32233d6",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -2570,7 +2570,7 @@
     "SC117/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF": {
       "id": "SC117/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
       "visibility": "public",
-      "revision": "354a255bace225632dd6a877df69e71c349b3f12",
+      "revision": "753cf5dc1fcadf97934d870a6b6bec63619c5f99",
       "license": "other",
       "pipeline_tag": "image-text-to-text"
     },
@@ -3286,7 +3286,7 @@
     "DavidAU/Qwen3.8-Flash-Next-Abliterated-Uncensored-Turbo-Brilliance-50x-Reasoning-Instruct-GSQ-RCO-GGUF": {
       "id": "DavidAU/Qwen3.8-Flash-Next-Abliterated-Uncensored-Turbo-Brilliance-50x-Reasoning-Instruct-GSQ-RCO-GGUF",
       "visibility": "public",
-      "revision": "68b66cad38a158be1663e1bf177eb3a0ef8360c5",
+      "revision": "8dd9976e507dd2071eaeb09a27c0e1febcb5dcb7",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4013,7 +4013,7 @@
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "dbc6fe05b1d4f517c2a7f166f092b7ff91c844fd",
+      "revision": "d04d40bb79dbcb9c769aec096b5c3453070dac5b",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4059,7 +4059,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "visibility": "public",
-      "revision": "4506910f25535c114bb2139213518677e6c1335e",
+      "revision": "e7171770d37f8b4a2385e5901fde8ea376769008",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4123,7 +4123,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-Strata": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
       "visibility": "public",
-      "revision": "2ca7518bd9ed7999fc50737d86be3722130be6fd",
+      "revision": "f654c465e15d74ebccabfbddb8729d0956c190d5",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4237,7 +4237,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-Basalt": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-Basalt",
       "visibility": "public",
-      "revision": "3dc21d5a46327ffbcfd1523203e78be3a3b291d3",
+      "revision": "90d9337dc1427bae1c163cca3d64572d1e9fdead",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4248,7 +4248,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
       "visibility": "public",
-      "revision": "a2172b7ef252d1e0a0b533fe8dfb5d57c03cbc6f",
+      "revision": "baad75f02a9aa0d64378882a7a9b7feb4ca19e7d",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
