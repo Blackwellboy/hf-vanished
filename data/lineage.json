@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-14T14:03:13Z",
+  "generated_at": "2026-12-15T13:56:35Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -557,7 +557,7 @@
     "AEON-7/Ornith-1.0-35B-AEON-Ultimate-Uncensored-BF16": {
       "id": "AEON-7/Ornith-1.0-35B-AEON-Ultimate-Uncensored-BF16",
       "visibility": "public",
-      "revision": "c7092b90fc2fdea497f29c38f884da0977c38966",
+      "revision": "8bb18cc6faed8f34d786aec4a537a3a1a6c4d7dc",
       "license": "mit",
       "pipeline_tag": "text-generation"
     },
@@ -1987,14 +1987,14 @@
     "audnai/penclaw-GLM-5.3-abliterated": {
       "id": "audnai/penclaw-GLM-5.3-abliterated",
       "visibility": "public",
-      "revision": "027ae98a6f9dc37093b26759d7b8dbbfed9a97f8",
+      "revision": "3a6968acf96b2fc7a149ae490d2b482d51d94213",
       "license": "other",
       "pipeline_tag": "text-generation"
     },
     "audnai/penclaw-Kimi-K3.0-abliterated-GGUF": {
       "id": "audnai/penclaw-Kimi-K3.0-abliterated-GGUF",
       "visibility": "public",
-      "revision": "a25be9b42b5e0396728c3997d56ea1dd4c608c05",
+      "revision": "fdc2202a9501e147e379af286de979bd27a2139f",
       "license": null,
       "pipeline_tag": null
     },
@@ -3621,7 +3621,7 @@
     "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF": {
       "id": "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF",
       "visibility": "public",
-      "revision": "15a1bbebf3dfdd2213ea889c748c2f245e812e3c",
+      "revision": "52a1d09e6e7846cd21214692617ede9ac3cfdc1e",
       "license": "mit",
       "pipeline_tag": "text-generation"
     },
@@ -3731,7 +3731,7 @@
     "AEON-7/supergemma4-26b-abliterated-multimodal-nvfp4": {
       "id": "AEON-7/supergemma4-26b-abliterated-multimodal-nvfp4",
       "visibility": "public",
-      "revision": "5b89b15d265a4aaef6bc2f9e474ff0601d3e342b",
+      "revision": "92136b96494b402248eeb65776190963060a09c0",
       "license": "gemma",
       "pipeline_tag": "text-generation"
     },
@@ -3749,7 +3749,7 @@
     "AtomicChat/Inkling-2-Mini-Uncensored-GGUF": {
       "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "30af1f5812a3230151f1cf1be93938dc1cb71478",
+      "revision": "2e6b4ff97f7db71b30bf472fb76d7bf66b60f9c8",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -3860,15 +3860,15 @@
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLX-8bit": {
       "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLX-8bit",
       "visibility": "public",
-      "revision": "c2f5d3754bd7baa381c5718bf770be2672249614",
-      "license": "gemma",
+      "revision": "872ed000a8e98c86f18442be7f57f93dc1704571",
+      "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16": {
       "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16",
       "visibility": "public",
-      "revision": "c0bb2501b4df6bfe0a3eda8a68ed2fbe541a258c",
-      "license": "gemma",
+      "revision": "9505b6852b5bfe1e99c05461518c9b9a15bfa6d3",
+      "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
     "OBLITERATUS/Inkling-2-Mini-OBLITERATED-prefill": {
@@ -3885,22 +3885,22 @@
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLXFP4": {
       "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLXFP4",
       "visibility": "public",
-      "revision": "d2bec0b86ece5118ea41d37cdd215c158b4412f3",
-      "license": "gemma",
+      "revision": "f67f7b72d7cd93da0c129c196e0dd33f30b61eaf",
+      "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4-FP8": {
       "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4-FP8",
       "visibility": "public",
-      "revision": "69c97d2b02ead484ccb1529d4dcdd9a6bcd14759",
-      "license": "gemma",
+      "revision": "0a686ff47ca17c53b9baf1c64246f054eb42a7a5",
+      "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4": {
       "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4",
       "visibility": "public",
-      "revision": "257453dbfb5126e213c8854dd33f020e998ce6c6",
-      "license": "gemma",
+      "revision": "102ca0940948898779845675df5eb1acb6836bc7",
+      "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
     "DevQuasar/SamsungSDS-Research.SGuard-JailbreakFilter-2B-v1-GGUF": {
@@ -3945,8 +3945,8 @@
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-FP8": {
       "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-FP8",
       "visibility": "public",
-      "revision": "22cb2b43116a4df73eeac3f59d721147551b7aa6",
-      "license": "gemma",
+      "revision": "3f4db70888c0c32cc9408ed63ecfdcb15630f7b0",
+      "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
     "Comfy-Org/MiniMax-H3-Image": {
@@ -4013,7 +4013,7 @@
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "d04d40bb79dbcb9c769aec096b5c3453070dac5b",
+      "revision": "4facfd43a2c7e86ceca5197a7a20f86cee0939b5",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4059,7 +4059,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "visibility": "public",
-      "revision": "e7171770d37f8b4a2385e5901fde8ea376769008",
+      "revision": "e5ee965b0e90036a224b01b8106a34608f6bf99c",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4123,7 +4123,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-Strata": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
       "visibility": "public",
-      "revision": "f654c465e15d74ebccabfbddb8729d0956c190d5",
+      "revision": "50dc91ece433e887b0d48a5e35bb5fe608160c7b",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4237,7 +4237,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-Basalt": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-Basalt",
       "visibility": "public",
-      "revision": "90d9337dc1427bae1c163cca3d64572d1e9fdead",
+      "revision": "29b0f82984a46548aaa2003b22908667a90f36ec",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4248,7 +4248,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
       "visibility": "public",
-      "revision": "baad75f02a9aa0d64378882a7a9b7feb4ca19e7d",
+      "revision": "ea4df0da3fbb4f177ef21ebb3c6b01e6862de016",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
@@ -4287,7 +4287,7 @@
     "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF": {
       "id": "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
       "visibility": "public",
-      "revision": "a57812c4b19d366342cfa0ceab1ba5ecb71218ba",
+      "revision": "f3137f2769ed04a32a8c895e8eafbbb18e7c350b",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
