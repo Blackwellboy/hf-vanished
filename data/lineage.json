@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-16T08:34:53Z",
+  "generated_at": "2026-12-16T21:05:59Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -4297,6 +4297,35 @@
       "revision": "3a17b19e4d9a68de131b33bb14e1fda44ec41a34",
       "license": "other",
       "pipeline_tag": "text-generation"
+    },
+    "mradermacher/Qwen3.8-9B-Distill-uncensored-heretic-GGUF": {
+      "id": "mradermacher/Qwen3.8-9B-Distill-uncensored-heretic-GGUF",
+      "visibility": "public",
+      "revision": "a5938404d09d736ce4cfcd8548f02f61209e30c4",
+      "license": "apache-2.0",
+      "pipeline_tag": null
+    },
+    "nurdich/Qwen3.8-9B-Distill-uncensored-heretic": {
+      "id": "nurdich/Qwen3.8-9B-Distill-uncensored-heretic",
+      "external_to_watchset": true
+    },
+    "reactive-security/qwen4-reactive-redteam": {
+      "id": "reactive-security/qwen4-reactive-redteam",
+      "visibility": "public",
+      "revision": "65af575dfc7e4c5c9bfbd3b2b43fe3b487c81f3d",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation"
+    },
+    "mradermacher/jailbreak-qwen-7b-sft-GGUF": {
+      "id": "mradermacher/jailbreak-qwen-7b-sft-GGUF",
+      "visibility": "public",
+      "revision": "64019a05190fe3d6e8d028e531f85d3e4d2200c2",
+      "license": null,
+      "pipeline_tag": null
+    },
+    "SlingshotLLM/jailbreak-qwen-7b-sft": {
+      "id": "SlingshotLLM/jailbreak-qwen-7b-sft",
+      "external_to_watchset": true
     }
   },
   "edges": [
@@ -7558,6 +7587,27 @@
     {
       "from": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
       "to": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "nurdich/Qwen3.8-9B-Distill-uncensored-heretic",
+      "to": "mradermacher/Qwen3.8-9B-Distill-uncensored-heretic-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen4-35B-A3B",
+      "to": "reactive-security/qwen4-reactive-redteam",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "SlingshotLLM/jailbreak-qwen-7b-sft",
+      "to": "mradermacher/jailbreak-qwen-7b-sft-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
