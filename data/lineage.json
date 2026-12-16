@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-15T13:56:35Z",
+  "generated_at": "2026-12-16T08:34:53Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2868,7 +2868,7 @@
     "audio-cpp/audio.cpp-gguf": {
       "id": "audio-cpp/audio.cpp-gguf",
       "visibility": "public",
-      "revision": "d10b30545a7488e023baf7e34833c26a431734d7",
+      "revision": "6cfb9fb92f11caa4c99665eff95f9ed44daad818",
       "license": "other",
       "pipeline_tag": "text-to-speech"
     },
@@ -3825,7 +3825,7 @@
     "jesdga/Qwen3.8-Flash-Next-Basalt": {
       "id": "jesdga/Qwen3.8-Flash-Next-Basalt",
       "visibility": "public",
-      "revision": "04e6599c57eb043058f1514ce4491f0b730601f3",
+      "revision": "ed08fecacac75c3f948067e2a608a09251cd4e7f",
       "license": "other",
       "pipeline_tag": null
     },
@@ -4059,7 +4059,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "visibility": "public",
-      "revision": "e5ee965b0e90036a224b01b8106a34608f6bf99c",
+      "revision": "f0341d188c5a9b7b1189705216afc071a94646c7",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4123,7 +4123,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-Strata": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
       "visibility": "public",
-      "revision": "50dc91ece433e887b0d48a5e35bb5fe608160c7b",
+      "revision": "3f9acd6430acda98cd9996cc2fa5e68a58acae51",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4237,7 +4237,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-Basalt": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-Basalt",
       "visibility": "public",
-      "revision": "29b0f82984a46548aaa2003b22908667a90f36ec",
+      "revision": "d058455920332244d3c82aafba8640d805dbbeef",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4248,7 +4248,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
       "visibility": "public",
-      "revision": "ea4df0da3fbb4f177ef21ebb3c6b01e6862de016",
+      "revision": "6e9fe5b00021fe8b28d062e8467598b855819dc0",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
