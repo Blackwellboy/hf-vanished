@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-16T21:05:59Z",
+  "generated_at": "2026-12-17T05:52:04Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -3884,21 +3884,21 @@
     },
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLXFP4": {
       "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLXFP4",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "f67f7b72d7cd93da0c129c196e0dd33f30b61eaf",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4-FP8": {
       "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4-FP8",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "0a686ff47ca17c53b9baf1c64246f054eb42a7a5",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4": {
       "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "102ca0940948898779845675df5eb1acb6836bc7",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
@@ -3912,7 +3912,7 @@
     },
     "laion/CLIP-ViT-B-32-laion2B-s34B-b79K": {
       "id": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "1a25a446712ba5ee05982a381eed697ef9b435cf",
       "license": "mit",
       "pipeline_tag": "zero-shot-image-classification"
@@ -3944,14 +3944,14 @@
     },
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-FP8": {
       "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-FP8",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "3f4db70888c0c32cc9408ed63ecfdcb15630f7b0",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
     "Comfy-Org/MiniMax-H3-Image": {
       "id": "Comfy-Org/MiniMax-H3-Image",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "bacff39403ac8e4a4cb6e34d5a130455b3da3bf2",
       "license": "other",
       "pipeline_tag": "text-to-image"
@@ -3987,7 +3987,7 @@
     },
     "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-GGUF": {
       "id": "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "0f83d664689d92b7a996ec33e6a01748a794fa04",
       "license": "apache-2.0",
       "pipeline_tag": null
@@ -3998,14 +3998,14 @@
     },
     "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-i1-GGUF": {
       "id": "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-i1-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "0c88acb294443b1ba0b864bfa542064645e10b4a",
       "license": "apache-2.0",
       "pipeline_tag": null
     },
     "RedTeamLab/Gemma-4-E4B-Sol-Traces-v4": {
       "id": "RedTeamLab/Gemma-4-E4B-Sol-Traces-v4",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "2a7ecd769e1609ece1a1cf703a9af7a33222f9c0",
       "license": "gemma",
       "pipeline_tag": null
@@ -4093,7 +4093,7 @@
     },
     "mradermacher/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1-i1-GGUF": {
       "id": "mradermacher/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1-i1-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "80c5eda24b14ae9a9e0ad6b9979305cdb89d59ac",
       "license": "other",
       "pipeline_tag": null
@@ -4104,7 +4104,7 @@
     },
     "mradermacher/Moonlight-16B-OBLITERATED-Full-BF16-v1-i1-GGUF": {
       "id": "mradermacher/Moonlight-16B-OBLITERATED-Full-BF16-v1-i1-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "f27bbef07264b49436337e4e0e552b8e43ce3600",
       "license": "other",
       "pipeline_tag": null
@@ -4136,7 +4136,7 @@
     },
     "mradermacher/Qwen3.8-Flash-Next-OBLITERATED-BF16-v1-i1-GGUF": {
       "id": "mradermacher/Qwen3.8-Flash-Next-OBLITERATED-BF16-v1-i1-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "d2ffa13fc1ad62f2b545e0532a95c4cf08d2d38f",
       "license": "other",
       "pipeline_tag": null
@@ -4211,7 +4211,7 @@
     },
     "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF": {
       "id": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "a31d2884817f3a887bf3df014d9ac4106a287b18",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"

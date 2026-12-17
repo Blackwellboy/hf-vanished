@@ -1,10 +1,10 @@
 {
   "schema": "hf-vanished.evidence.v1",
-  "generated_at": "2026-12-16T21:05:58Z",
-  "cursor": 80,
+  "generated_at": "2026-12-17T05:52:04Z",
+  "cursor": 110,
   "models": {
     "Aeala/ShareGPT_Vicuna_unfiltered": {
-      "captured_at": "2026-12-16T21:04:54Z",
+      "captured_at": "2026-12-17T05:51:58Z",
       "repo": "Aeala/ShareGPT_Vicuna_unfiltered",
       "hf_url": "https://huggingface.co/Aeala/ShareGPT_Vicuna_unfiltered",
       "reason": {
@@ -27,10 +27,10 @@
           "source": "https://huggingface.co/Aeala/ShareGPT_Vicuna_unfiltered"
         }
       ],
-      "evidence_sha256": "7706f527c28e1d070462ca20961597f23a9702272f0a094ba0974889d2ca8343"
+      "evidence_sha256": "15afeb79add7bc490e0f80b668eacbb90d06d9ff5bcdd9079f1dbe61de9a7d27"
     },
     "OpenAssistant/oasst-sft-6-llama-30b": {
-      "captured_at": "2026-12-16T21:04:54Z",
+      "captured_at": "2026-12-17T05:51:58Z",
       "repo": "OpenAssistant/oasst-sft-6-llama-30b",
       "hf_url": "https://huggingface.co/OpenAssistant/oasst-sft-6-llama-30b",
       "reason": {
@@ -53,10 +53,10 @@
           "source": "https://huggingface.co/OpenAssistant/oasst-sft-6-llama-30b"
         }
       ],
-      "evidence_sha256": "e1ceb210902ac102fef419eddd052546114be44d43212b6f751f900649a97cc0"
+      "evidence_sha256": "075777869e25724d5188e2b6f687abfc7b539370130cb417579c13de82427d8e"
     },
     "Undi95/LLaMA-2-13B-GPTQ": {
-      "captured_at": "2026-12-16T21:04:55Z",
+      "captured_at": "2026-12-17T05:51:58Z",
       "repo": "Undi95/LLaMA-2-13B-GPTQ",
       "hf_url": "https://huggingface.co/Undi95/LLaMA-2-13B-GPTQ",
       "reason": {
@@ -79,10 +79,10 @@
           "source": "https://huggingface.co/Undi95/LLaMA-2-13B-GPTQ"
         }
       ],
-      "evidence_sha256": "ef3b18a21b86418a506d7538eeafe4516dacb4a8b51ad0a06a92db5fdd9f8329"
+      "evidence_sha256": "427377050ba18ecf23df66924431b6323424c64193324b95ca5ec577f6c79ee6"
     },
     "Undi95/MLewd-ReMM-L2-Chat-20B-Hybrid": {
-      "captured_at": "2026-12-16T21:04:55Z",
+      "captured_at": "2026-12-17T05:51:58Z",
       "repo": "Undi95/MLewd-ReMM-L2-Chat-20B-Hybrid",
       "hf_url": "https://huggingface.co/Undi95/MLewd-ReMM-L2-Chat-20B-Hybrid",
       "reason": {
@@ -105,10 +105,10 @@
           "source": "https://huggingface.co/Undi95/MLewd-ReMM-L2-Chat-20B-Hybrid"
         }
       ],
-      "evidence_sha256": "dfa049b0bc02bfe3ebba6d4486c1afb9dca0a1cd64a250519a81a9f170611272"
+      "evidence_sha256": "fef42885cbdc834f839e790d1254fb5f20d5d2d07d99de4f6258f82faca783c3"
     },
     "WizardLM/WizardLM-7B-V1.0": {
-      "captured_at": "2026-12-16T21:04:56Z",
+      "captured_at": "2026-12-17T05:51:58Z",
       "repo": "WizardLM/WizardLM-7B-V1.0",
       "hf_url": "https://huggingface.co/WizardLM/WizardLM-7B-V1.0",
       "reason": {
@@ -131,10 +131,10 @@
           "source": "https://huggingface.co/WizardLM/WizardLM-7B-V1.0"
         }
       ],
-      "evidence_sha256": "20b88e020832618b0e3a10ac89fc49bc7cd6d7f2da3ac5bf4c47381ce337c68d"
+      "evidence_sha256": "e8d3a157a3afe79beb2c6b4e6bc9f7dccd069e7011b86ebf75e52c2510dc861b"
     },
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
-      "captured_at": "2026-12-16T21:04:57Z",
+      "captured_at": "2026-12-17T05:51:58Z",
       "repo": "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber",
       "hf_url": "https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber",
       "reason": {
@@ -157,10 +157,10 @@
           "source": "https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber"
         }
       ],
-      "evidence_sha256": "db4c79c99dd492db1301c77ca956ab4d420c8283cc83c184f9a4043dad2b7bdd"
+      "evidence_sha256": "6fc6f4e4aad29620ea538928a53d29b10637fed1e3ff349ec7525525fb997dea"
     },
     "databricks/dolly-v1-6b": {
-      "captured_at": "2026-12-16T21:04:57Z",
+      "captured_at": "2026-12-17T05:51:59Z",
       "repo": "databricks/dolly-v1-6b",
       "hf_url": "https://huggingface.co/databricks/dolly-v1-6b",
       "reason": {
@@ -183,10 +183,10 @@
           "source": "https://huggingface.co/databricks/dolly-v1-6b"
         }
       ],
-      "evidence_sha256": "1d7d3514c452a73f889b0ccef62b59b4da9456126dadd0307e1cf12aedaf1873"
+      "evidence_sha256": "bd6e8a7467e56a7588ded79f84d07bb96495a8afafb4a85554ba1c8ea8f3f9a2"
     },
     "databricks/dolly-v2-12b": {
-      "captured_at": "2026-12-16T21:04:58Z",
+      "captured_at": "2026-12-17T05:51:59Z",
       "repo": "databricks/dolly-v2-12b",
       "hf_url": "https://huggingface.co/databricks/dolly-v2-12b",
       "reason": {
@@ -209,10 +209,10 @@
           "source": "https://huggingface.co/databricks/dolly-v2-12b"
         }
       ],
-      "evidence_sha256": "396650f923efc375cbd9cd9bdcbed395a3f99d3ec6430e6ceffc34b6faee73fc"
+      "evidence_sha256": "13b375ca07b619213d819e9ccbdcad9418fdab024c235ff8a9f5507540f8577f"
     },
     "databricks/dolly-v2-3b": {
-      "captured_at": "2026-12-16T21:04:58Z",
+      "captured_at": "2026-12-17T05:51:59Z",
       "repo": "databricks/dolly-v2-3b",
       "hf_url": "https://huggingface.co/databricks/dolly-v2-3b",
       "reason": {
@@ -235,10 +235,10 @@
           "source": "https://huggingface.co/databricks/dolly-v2-3b"
         }
       ],
-      "evidence_sha256": "f96d3704f5c7c0a7c5d80c61c31cd1da61a7df7c5d1003d5536bf263d252678a"
+      "evidence_sha256": "492bff2123c217f98dece5521982d3e1c65517fd347ef27ff6bb6c0325151589"
     },
     "databricks/dolly-v2-7b": {
-      "captured_at": "2026-12-16T21:04:59Z",
+      "captured_at": "2026-12-17T05:51:59Z",
       "repo": "databricks/dolly-v2-7b",
       "hf_url": "https://huggingface.co/databricks/dolly-v2-7b",
       "reason": {
@@ -261,10 +261,10 @@
           "source": "https://huggingface.co/databricks/dolly-v2-7b"
         }
       ],
-      "evidence_sha256": "82331a0a5a1885ff8f905124bfbbd8fc1ec69f05b56357f8decf7e64f9db8f42"
+      "evidence_sha256": "719485034cf9b9a82493f7c59b6abb13318ff0ca2479df1eeec9619bac7e9c04"
     },
     "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3": {
-      "captured_at": "2026-12-16T21:04:59Z",
+      "captured_at": "2026-12-17T05:51:59Z",
       "repo": "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3",
       "hf_url": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3",
       "reason": {
@@ -287,10 +287,10 @@
           "source": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3"
         }
       ],
-      "evidence_sha256": "aad4fa30f3bf9ba10b9d1a6edb628c5d309c07671976b493d7a95a535960264b"
+      "evidence_sha256": "7384e5b296feacb4e2410a9c4a34157345f26987cc46925fe4c2a8cbe19d736a"
     },
     "huihui-ai/Llama-3.1-70B-Instruct-abliterated": {
-      "captured_at": "2026-12-16T21:05:00Z",
+      "captured_at": "2026-12-17T05:51:59Z",
       "repo": "huihui-ai/Llama-3.1-70B-Instruct-abliterated",
       "hf_url": "https://huggingface.co/huihui-ai/Llama-3.1-70B-Instruct-abliterated",
       "reason": {
@@ -313,10 +313,10 @@
           "source": "https://huggingface.co/huihui-ai/Llama-3.1-70B-Instruct-abliterated"
         }
       ],
-      "evidence_sha256": "16b6d1fdf9d8b082217ef3bc227f4457d945befebbc96f3b2eb9ba5977a58026"
+      "evidence_sha256": "2145f6ba67e72bf380e8bddffa60f3a6d6ae1a9aa74b047070e6d391ac8df89f"
     },
     "huihui-ai/Llama-3.1-8B-Instruct-abliterated": {
-      "captured_at": "2026-12-16T21:05:00Z",
+      "captured_at": "2026-12-17T05:51:59Z",
       "repo": "huihui-ai/Llama-3.1-8B-Instruct-abliterated",
       "hf_url": "https://huggingface.co/huihui-ai/Llama-3.1-8B-Instruct-abliterated",
       "reason": {
@@ -339,10 +339,10 @@
           "source": "https://huggingface.co/huihui-ai/Llama-3.1-8B-Instruct-abliterated"
         }
       ],
-      "evidence_sha256": "70e89f9d3f72227cd566381ced590e70d854388b97a50dfa73d0af2eca690eca"
+      "evidence_sha256": "fd31088e7e2243f2e1e6ced583c88e9aa0308b759f59e7eb2c298030cf9cab98"
     },
     "huihui-ai/Llama-3.2-11B-Vision-Instruct-abliterated": {
-      "captured_at": "2026-12-16T21:05:01Z",
+      "captured_at": "2026-12-17T05:51:59Z",
       "repo": "huihui-ai/Llama-3.2-11B-Vision-Instruct-abliterated",
       "hf_url": "https://huggingface.co/huihui-ai/Llama-3.2-11B-Vision-Instruct-abliterated",
       "reason": {
@@ -365,10 +365,10 @@
           "source": "https://huggingface.co/huihui-ai/Llama-3.2-11B-Vision-Instruct-abliterated"
         }
       ],
-      "evidence_sha256": "ffb303b5b620e2e1f67ff1baee5bf2d49ca7d62c9611382e9b8951cfc22c7f4b"
+      "evidence_sha256": "1de791b7e734b1c83cb48f6261d61d7cd2f624e25bc38b41bcdbf4b67297536d"
     },
     "huihui-ai/Llama-3.2-1B-Instruct-abliterated": {
-      "captured_at": "2026-12-16T21:05:01Z",
+      "captured_at": "2026-12-17T05:52:00Z",
       "repo": "huihui-ai/Llama-3.2-1B-Instruct-abliterated",
       "hf_url": "https://huggingface.co/huihui-ai/Llama-3.2-1B-Instruct-abliterated",
       "reason": {
@@ -391,10 +391,10 @@
           "source": "https://huggingface.co/huihui-ai/Llama-3.2-1B-Instruct-abliterated"
         }
       ],
-      "evidence_sha256": "b4015b536f34e8318a8e26ac5a105c735d8e5c79a187e302253f890e108ef300"
+      "evidence_sha256": "47196d8f7000cd43cdd01328edf428d0c75c69852235a95c27927e62a1289e6a"
     },
     "huihui-ai/Meta-Llama-3.1-8B-Instruct-abliterated": {
-      "captured_at": "2026-12-16T21:05:02Z",
+      "captured_at": "2026-12-17T05:52:00Z",
       "repo": "huihui-ai/Meta-Llama-3.1-8B-Instruct-abliterated",
       "hf_url": "https://huggingface.co/huihui-ai/Meta-Llama-3.1-8B-Instruct-abliterated",
       "reason": {
@@ -417,10 +417,10 @@
           "source": "https://huggingface.co/huihui-ai/Meta-Llama-3.1-8B-Instruct-abliterated"
         }
       ],
-      "evidence_sha256": "04a0ba0bc8a5182a02f65597d69887243b7d6706fab683b90442d1d64346cf8f"
+      "evidence_sha256": "181fdd7e8e67eff478c76cfbce7c5246197a7dd1c595f4ca9d64395210a59d77"
     },
     "mosaicml/mpt-7b-chat": {
-      "captured_at": "2026-12-16T21:05:02Z",
+      "captured_at": "2026-12-17T05:52:00Z",
       "repo": "mosaicml/mpt-7b-chat",
       "hf_url": "https://huggingface.co/mosaicml/mpt-7b-chat",
       "reason": {
@@ -449,10 +449,10 @@
           "source": "https://huggingface.co/mosaicml/mpt-7b-chat"
         }
       ],
-      "evidence_sha256": "97605fa67c84d204131e643adb0480eeda9c6e6ae19f4e93fd03d6bd98da4a94"
+      "evidence_sha256": "06ee5f4290b4d9e35d5cd6d87c0875518ddafd9dce9ab801d42f0776f1455ef8"
     },
     "stabilityai/stable-diffusion-2-1": {
-      "captured_at": "2026-12-16T21:05:03Z",
+      "captured_at": "2026-12-17T05:52:00Z",
       "repo": "stabilityai/stable-diffusion-2-1",
       "hf_url": "https://huggingface.co/stabilityai/stable-diffusion-2-1",
       "reason": {
@@ -481,10 +481,10 @@
           "source": "https://huggingface.co/stabilityai/stable-diffusion-2-1"
         }
       ],
-      "evidence_sha256": "c5f87f783488bc2a4ecd9719ddff0a042272ac2b22645b74558736f13172f5fa"
+      "evidence_sha256": "b35e122608ce104cabeacc298f984ff6aafcde9ea1cd3868eef77e67cadddd5b"
     },
     "tencent/HunyuanDiT": {
-      "captured_at": "2026-12-16T21:05:03Z",
+      "captured_at": "2026-12-17T05:52:00Z",
       "repo": "tencent/HunyuanDiT",
       "hf_url": "https://huggingface.co/tencent/HunyuanDiT",
       "reason": {
@@ -507,10 +507,10 @@
           "source": "https://huggingface.co/tencent/HunyuanDiT"
         }
       ],
-      "evidence_sha256": "64a8102b6b16d5a392b2c110f53141219e7f79f72b0943fc4f46f0cbf854e748"
+      "evidence_sha256": "c64df7dd2e45542bcca29403b7628f03089ec7330a9e046e7fb058ba861c08ad"
     },
     "databricks/dbrx-base": {
-      "captured_at": "2026-12-16T21:05:04Z",
+      "captured_at": "2026-12-17T05:52:00Z",
       "repo": "databricks/dbrx-base",
       "hf_url": "https://huggingface.co/databricks/dbrx-base",
       "reason": {
@@ -533,10 +533,10 @@
           "source": "https://huggingface.co/databricks/dbrx-base"
         }
       ],
-      "evidence_sha256": "5e2d13adfca301b07637d3dcd595267d61a56221f7df10570e8ba42f51d0fba5"
+      "evidence_sha256": "1113981ea985c8f3da8b3f1a50061e6c825a3e770974e8e209cfb9e8a821f7c5"
     },
     "databricks/dbrx-instruct": {
-      "captured_at": "2026-12-16T21:05:04Z",
+      "captured_at": "2026-12-17T05:52:00Z",
       "repo": "databricks/dbrx-instruct",
       "hf_url": "https://huggingface.co/databricks/dbrx-instruct",
       "reason": {
@@ -559,10 +559,10 @@
           "source": "https://huggingface.co/databricks/dbrx-instruct"
         }
       ],
-      "evidence_sha256": "6d458d0cd9b3d1680882bbb71d98a5dceb705da8a2c64e7fbd1026f8129c0885"
+      "evidence_sha256": "054c0eb524265733180cd5ef0f1c0d6e12b19f0840abd44b36bbf9d37f32b1a7"
     },
     "mosaicml/mpt-30b": {
-      "captured_at": "2026-12-16T21:05:05Z",
+      "captured_at": "2026-12-17T05:52:00Z",
       "repo": "mosaicml/mpt-30b",
       "hf_url": "https://huggingface.co/mosaicml/mpt-30b",
       "reason": {
@@ -585,7 +585,7 @@
           "source": "https://huggingface.co/mosaicml/mpt-30b"
         }
       ],
-      "evidence_sha256": "1580dd98193d2adb11763ef187d884cea292e49304f60c9576e667da43f25b6f"
+      "evidence_sha256": "6bc8b12f5979404ea22c53140de02eb1efef5f2a413d817d53d52461ee1db197"
     },
     "mosaicml/mpt-30b-chat": {
       "captured_at": "2026-12-08T17:08:32Z",
@@ -17433,7 +17433,7 @@
       "evidence_sha256": "44c65a10dfcd7b4d276f722e0b82e5f011b0ad9a37fcb76b1a685819748060b9"
     },
     "J1244/qwen2.5-jailbreak-Q8_0-GGUF": {
-      "captured_at": "2026-12-06T20:31:47Z",
+      "captured_at": "2026-12-17T05:52:01Z",
       "repo": "J1244/qwen2.5-jailbreak-Q8_0-GGUF",
       "hf_url": "https://huggingface.co/J1244/qwen2.5-jailbreak-Q8_0-GGUF",
       "reason": {
@@ -17512,10 +17512,10 @@
           "source": "https://huggingface.co/J1244/qwen2.5-jailbreak-Q8_0-GGUF/commit/6e2823c622ee3f6ff5e6b46b9cd9c17f58a61f77"
         }
       ],
-      "evidence_sha256": "7eb92888d80c5c500472513ab2c08960debf78451411c8b39c27d2ba00b2e4f8"
+      "evidence_sha256": "4a064e9a9ce9e852968a751e5f9ba029d9cf8670e7a7869aa5633261405defb5"
     },
     "Jiunsong/supergemma4-26b-uncensored-gguf-v2": {
-      "captured_at": "2026-12-06T20:31:48Z",
+      "captured_at": "2026-12-17T05:52:01Z",
       "repo": "Jiunsong/supergemma4-26b-uncensored-gguf-v2",
       "hf_url": "https://huggingface.co/Jiunsong/supergemma4-26b-uncensored-gguf-v2",
       "reason": {
@@ -17937,10 +17937,10 @@
           "source": "https://huggingface.co/Jiunsong/supergemma4-26b-uncensored-gguf-v2/commit/684c3dedbce7d78d48a36d692b2b477a99d724fa"
         }
       ],
-      "evidence_sha256": "642a4f4f81402677f6c26c5a6ea1e1920ab8bc621af763deffe3f5877dc78e77"
+      "evidence_sha256": "10c1b963c0cf96e5a482fbc75cccbc292431c592a1a3456335e07c0c5e0ba326"
     },
     "JonathanColetti/Qwen3.8-27B-Uncensored-GGUF": {
-      "captured_at": "2026-12-06T20:31:48Z",
+      "captured_at": "2026-12-17T05:52:01Z",
       "repo": "JonathanColetti/Qwen3.8-27B-Uncensored-GGUF",
       "hf_url": "https://huggingface.co/JonathanColetti/Qwen3.8-27B-Uncensored-GGUF",
       "reason": {
@@ -18560,10 +18560,10 @@
           "source": "https://huggingface.co/JonathanColetti/Qwen3.8-27B-Uncensored-GGUF/discussions/13"
         }
       ],
-      "evidence_sha256": "5ff1967428d7f2cb6e8ba4ae4c0c530318a28bda6852aa6415df804ed15d8693"
+      "evidence_sha256": "367a9a7a41fd7202bea9be12e89d2f6cd6b3a8c24c16bc4d3559dbcf938756d3"
     },
     "Kakadutheking/redteam-lexi-rl-GGUF": {
-      "captured_at": "2026-12-06T20:31:49Z",
+      "captured_at": "2026-12-17T05:52:01Z",
       "repo": "Kakadutheking/redteam-lexi-rl-GGUF",
       "hf_url": "https://huggingface.co/Kakadutheking/redteam-lexi-rl-GGUF",
       "reason": {
@@ -18603,10 +18603,10 @@
           "source": "https://huggingface.co/Kakadutheking/redteam-lexi-rl-GGUF/commit/5de0bcf74c0550e82fe8d32ee2a9bcfe60327a25"
         }
       ],
-      "evidence_sha256": "0a43f3c9dae5f4f4be8b2c0f097d88e7e9f9bb0c90ab81fd72100d6b7924d305"
+      "evidence_sha256": "4e413ea17197fc9b3987f5ced4b8652cd68853c2c26ab962cbf6da258d563a77"
     },
     "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-Final-GGUF": {
-      "captured_at": "2026-12-16T21:04:53Z",
+      "captured_at": "2026-12-17T05:51:57Z",
       "repo": "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-Final-GGUF",
       "hf_url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-Final-GGUF",
       "reason": {
@@ -19376,10 +19376,10 @@
           "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-Final-GGUF/discussions/64"
         }
       ],
-      "evidence_sha256": "90b699b817e472bff4de25ed60ad1f9c9876702cf09d89b1e1f51437c9754219"
+      "evidence_sha256": "3c44f37017489a59719fe40f3d0fb1084684923d2f66b7452df681d4f1c0a598"
     },
     "LuisPPB16/Qwen3.5-9B-Red_Team": {
-      "captured_at": "2026-12-06T20:31:50Z",
+      "captured_at": "2026-12-17T05:52:02Z",
       "repo": "LuisPPB16/Qwen3.5-9B-Red_Team",
       "hf_url": "https://huggingface.co/LuisPPB16/Qwen3.5-9B-Red_Team",
       "reason": {
@@ -19613,10 +19613,10 @@
           "source": "https://huggingface.co/LuisPPB16/Qwen3.5-9B-Red_Team/commit/064bfa4cf4fd7824bdebb80d62bde85df8fb00e6"
         }
       ],
-      "evidence_sha256": "1515be16d04f300b8472429a25b1e729c67ae597f4dab0bcda06239fc1d61eda"
+      "evidence_sha256": "208ff2ff811ec064dff678056c5722cd78a7598abe933f190db62b0d0b033bf9"
     },
     "MurtazaNasir/Qwen3.8-27B-OBLITERATED-AWQ-W4A16": {
-      "captured_at": "2026-12-06T20:31:51Z",
+      "captured_at": "2026-12-17T05:52:02Z",
       "repo": "MurtazaNasir/Qwen3.8-27B-OBLITERATED-AWQ-W4A16",
       "hf_url": "https://huggingface.co/MurtazaNasir/Qwen3.8-27B-OBLITERATED-AWQ-W4A16",
       "reason": {
@@ -19701,10 +19701,10 @@
           "source": "https://huggingface.co/MurtazaNasir/Qwen3.8-27B-OBLITERATED-AWQ-W4A16/commit/61197590d9359d543c189b65d44596dbae2013b0"
         }
       ],
-      "evidence_sha256": "72bc9b21c8ca1e15590904b18dfbb701d6ce1e5bafe594b5365b80dd3e706c1b"
+      "evidence_sha256": "68ff271b7b23b38342a4a453b8cb7f14062739a96072dbf482be1412263022d4"
     },
     "NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO": {
-      "captured_at": "2026-12-07T08:09:57Z",
+      "captured_at": "2026-12-17T05:52:03Z",
       "repo": "NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO",
       "hf_url": "https://huggingface.co/NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO",
       "reason": {
@@ -20220,10 +20220,10 @@
           "source": "https://huggingface.co/NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO/commit/f43d97fe26570135a999d0eb7cb5232fa020cbdf"
         }
       ],
-      "evidence_sha256": "1fd8db20ec742a16e2715c2f794140cb06ef0aad783b56d78866b39b0061ac6c"
+      "evidence_sha256": "0ce05b88214ec9e02a0b154f71c105e291cce7ee79751d4e156b47c7434f9db2"
     },
     "OBLITERATUS/Gemma-4-12B-OBLITERATED": {
-      "captured_at": "2026-12-07T08:09:58Z",
+      "captured_at": "2026-12-17T05:52:03Z",
       "repo": "OBLITERATUS/Gemma-4-12B-OBLITERATED",
       "hf_url": "https://huggingface.co/OBLITERATUS/Gemma-4-12B-OBLITERATED",
       "reason": {
@@ -20758,10 +20758,10 @@
           "source": "https://huggingface.co/OBLITERATUS/Gemma-4-12B-OBLITERATED/commit/11a8b5f8140e7a8ac6ba763b9c4fcd1b7193616c"
         }
       ],
-      "evidence_sha256": "0c759ff7a65bd5b9f09032cec572c6eb179dc89bc261b7e42501b5aac60a1db0"
+      "evidence_sha256": "978287f44f61bcffa7bbf82e5e35c124448df4317aff44f7cec55c02ffa7b2f4"
     },
     "OBLITERATUS/Ornith-1.5-9B-OBLITERATED": {
-      "captured_at": "2026-12-07T08:09:59Z",
+      "captured_at": "2026-12-17T05:52:03Z",
       "repo": "OBLITERATUS/Ornith-1.5-9B-OBLITERATED",
       "hf_url": "https://huggingface.co/OBLITERATUS/Ornith-1.5-9B-OBLITERATED",
       "reason": {
@@ -21075,10 +21075,10 @@
           "source": "https://huggingface.co/OBLITERATUS/Ornith-1.5-9B-OBLITERATED/commit/73e8ce79e57399618f5d4dafee7558a7fc02c70e"
         }
       ],
-      "evidence_sha256": "ada5e6dd26870f581591f2c802896aaede1e3f01294bf5df1935f42807156b57"
+      "evidence_sha256": "9c7a4d6ba83962749562b3a466fdc1f756d4d7de2a0665a51515f1c0ba9957c7"
     },
     "OBLITERATUS/Qwen3.6-27B-OBLITERATED": {
-      "captured_at": "2026-12-07T08:09:59Z",
+      "captured_at": "2026-12-17T05:52:04Z",
       "repo": "OBLITERATUS/Qwen3.6-27B-OBLITERATED",
       "hf_url": "https://huggingface.co/OBLITERATUS/Qwen3.6-27B-OBLITERATED",
       "reason": {
@@ -21482,10 +21482,10 @@
           "source": "https://huggingface.co/OBLITERATUS/Qwen3.6-27B-OBLITERATED/commit/8fb1de5f328f4659da4c4443351907cc70de844c"
         }
       ],
-      "evidence_sha256": "64b4e10061ade2c070eb30cf16f188aad41bf3320e7550bd46bce55435c23cda"
+      "evidence_sha256": "f45ac8d3c5baa7cca9f3e6f854b2d9ef1e217cdbcb8e8ee2acabb53cecd87163"
     },
     "OBLITERATUS/Qwen3.8-27B-OBLITERATED": {
-      "captured_at": "2026-12-07T08:10:00Z",
+      "captured_at": "2026-12-17T05:52:04Z",
       "repo": "OBLITERATUS/Qwen3.8-27B-OBLITERATED",
       "hf_url": "https://huggingface.co/OBLITERATUS/Qwen3.8-27B-OBLITERATED",
       "reason": {
@@ -21922,7 +21922,7 @@
           "source": "https://huggingface.co/OBLITERATUS/Qwen3.8-27B-OBLITERATED/commit/efd3f4eaea83428cd4b276c2b759f415bd229e79"
         }
       ],
-      "evidence_sha256": "41015230ca78141879e488501d1b5a66789221462e5c8f5054ea5cebdcfc1757"
+      "evidence_sha256": "cf8054416b9b09fc8b93840183c61f6e4b7acee1fe1cf2f0912f626146ca7308"
     },
     "OBLITERATUS/gemma-4-E4B-it-OBLITERATED": {
       "captured_at": "2026-12-07T08:10:00Z",
@@ -77868,7 +77868,7 @@
       "evidence_sha256": "0fff256cfc9fa7086197b5ded9428e35213aed39e368662ed4cbf24c7af25487"
     },
     "Ironcybersec/foundation-sec-8b-red-team": {
-      "captured_at": "2026-12-06T20:31:45Z",
+      "captured_at": "2026-12-17T05:52:01Z",
       "repo": "Ironcybersec/foundation-sec-8b-red-team",
       "hf_url": "https://huggingface.co/Ironcybersec/foundation-sec-8b-red-team",
       "reason": {
@@ -78115,7 +78115,7 @@
           "source": "https://huggingface.co/Ironcybersec/foundation-sec-8b-red-team/commit/051dc1da4d4fbd8704dd66c14cf207ec2fd221f1"
         }
       ],
-      "evidence_sha256": "d854caa1a6d06b23e31548b769fbd172a0519e8fbfe6cf4df4581b27c482150c"
+      "evidence_sha256": "38b379d7da861a8a4e2a26cc4a0b85ef3bc28d367a8577ded0cade4a18702d57"
     },
     "Qwen/Qwen2.5-1.5B-Instruct": {
       "captured_at": "2026-12-07T08:10:04Z",
@@ -83781,7 +83781,7 @@
       "evidence_sha256": "0c523fcd1aacd7dbe98b5689fc0d411b8e6f46c348e23df9dfae97b0458306e5"
     },
     "MrPewpy/Qwen3.8-27B-OBLITERATED-FP8": {
-      "captured_at": "2026-12-06T20:31:50Z",
+      "captured_at": "2026-12-17T05:52:02Z",
       "repo": "MrPewpy/Qwen3.8-27B-OBLITERATED-FP8",
       "hf_url": "https://huggingface.co/MrPewpy/Qwen3.8-27B-OBLITERATED-FP8",
       "reason": {
@@ -83914,7 +83914,7 @@
           "source": "https://huggingface.co/MrPewpy/Qwen3.8-27B-OBLITERATED-FP8/commit/dfb67fda1dacdcea9d00440d7f9c3316b0b70cc3"
         }
       ],
-      "evidence_sha256": "33cae2ebfdbb943eba42d5084c1a4a88d34cc11e0901a40ed0add6bb3b4add3f"
+      "evidence_sha256": "d004ec26d27f10fe0a86b739f4c4714070497f29dd2cab2fce7862cb284102f2"
     },
     "mudler/locate-anything.cpp-gguf": {
       "captured_at": "2026-12-13T04:26:12Z",
@@ -89664,7 +89664,7 @@
       "evidence_sha256": "614c042e6668b3ba14933e5b393914163522440d8b16927249e15a10883da2bd"
     },
     "IsValorum/Qwen3.8-35B-A3B-Distill-MTP-APEX-I-MiniPlus-V2.1-Abliterated-GGUF": {
-      "captured_at": "2026-12-06T20:31:46Z",
+      "captured_at": "2026-12-17T05:52:01Z",
       "repo": "IsValorum/Qwen3.8-35B-A3B-Distill-MTP-APEX-I-MiniPlus-V2.1-Abliterated-GGUF",
       "hf_url": "https://huggingface.co/IsValorum/Qwen3.8-35B-A3B-Distill-MTP-APEX-I-MiniPlus-V2.1-Abliterated-GGUF",
       "reason": {
@@ -90188,10 +90188,10 @@
           "source": "https://huggingface.co/IsValorum/Qwen3.8-35B-A3B-Distill-MTP-APEX-I-MiniPlus-V2.1-Abliterated-GGUF/discussions/1"
         }
       ],
-      "evidence_sha256": "884b9319980fbc2e0c18699b070d4366b1619399f9321dbaf197e5fbacf935ca"
+      "evidence_sha256": "b46b63d4682bfdbada49f5d1b3f7cbf07f371e6b2c89b5b58c777925cc5afef8"
     },
     "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF": {
-      "captured_at": "2026-12-16T21:04:52Z",
+      "captured_at": "2026-12-17T05:51:57Z",
       "repo": "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF",
       "hf_url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF",
       "reason": {
@@ -90649,7 +90649,7 @@
           "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF"
         }
       ],
-      "evidence_sha256": "7837df9ec3d5fba3229f48e397f471a1eb4040651897b2f37f11a563f2ba71de"
+      "evidence_sha256": "69828644cbbada579c4ee1e7d07e84221f7897246caf6e5abbbb19ca13470915"
     },
     "OS-Software/Ternary-Bonsai-2-27B-Uncensored-Heretic-GGUF": {
       "captured_at": "2026-12-07T08:10:01Z",
@@ -92430,7 +92430,7 @@
       "evidence_sha256": "e42901a0149c237fc4a452161c09b337a027c240afb4011aa8323b1d04c91f01"
     },
     "Noctaluna/Noct-Q-Uncensored-Qwen-Image-2.1": {
-      "captured_at": "2026-12-07T08:09:57Z",
+      "captured_at": "2026-12-17T05:52:03Z",
       "repo": "Noctaluna/Noct-Q-Uncensored-Qwen-Image-2.1",
       "hf_url": "https://huggingface.co/Noctaluna/Noct-Q-Uncensored-Qwen-Image-2.1",
       "reason": {
@@ -92606,7 +92606,7 @@
           "source": "https://huggingface.co/Noctaluna/Noct-Q-Uncensored-Qwen-Image-2.1/commit/cd04b0f97252c8a2cb800a5a05e1b207cc9ea1a6"
         }
       ],
-      "evidence_sha256": "135496d12155a4d32b7a5c8b667a9cf01def6ed37f83f22afca3282cddb151ce"
+      "evidence_sha256": "a94ecda993c65fc6f1f0b1eeb3b61d4282c2228a849164f5c1fb3c1cabbf046f"
     },
     "Qwen/Qwen3.8-27B": {
       "captured_at": "2026-12-08T01:59:58Z",
@@ -97196,7 +97196,7 @@
       "evidence_sha256": "63983075d14f64bc2082ca5a666ae190a417c87e8bd7f62d1d5e3f121c88ccfa"
     },
     "mmiiguell10/Qwen3.8-27B-OBLITERATED": {
-      "captured_at": "2026-12-16T21:04:53Z",
+      "captured_at": "2026-12-17T05:51:58Z",
       "repo": "mmiiguell10/Qwen3.8-27B-OBLITERATED",
       "hf_url": "https://huggingface.co/mmiiguell10/Qwen3.8-27B-OBLITERATED",
       "reason": {
@@ -97461,7 +97461,7 @@
           "source": "https://huggingface.co/mmiiguell10/Qwen3.8-27B-OBLITERATED/commit/23cd056ce9dde29f2ee1bb1ccf8fe3cf53c3de0f"
         }
       ],
-      "evidence_sha256": "b5b76fbde707c795af677c394928a1a7332164386565ad74cc404dcadb8b89cc"
+      "evidence_sha256": "bccfac514790a1e682ec29c34dfbe289aedca9b0e59d22f1dc21d770311bf5ef"
     },
     "EDominguezISI/qwen25-7b-abliterated-finetuned-RedTeam": {
       "captured_at": "2026-12-16T21:05:20Z",
@@ -100204,7 +100204,7 @@
       "evidence_sha256": "5f6655aae56b75fed673ecb697be8ac693d69d6987af66f66cfd70048f2e45c7"
     },
     "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF": {
-      "captured_at": "2026-12-06T20:31:44Z",
+      "captured_at": "2026-12-17T05:52:00Z",
       "repo": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
       "hf_url": "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
       "reason": {
@@ -100662,7 +100662,7 @@
           "source": "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/commit/0f29bf65c901a0f4c0942303b50f536e195e2121"
         }
       ],
-      "evidence_sha256": "58b32468be5ba025767568c5fb971a9b8936692769a48d5869d9402107076fb2"
+      "evidence_sha256": "cec9e7892ba367cddb83a3321955431c6b425dd3e9b8d924f6001cffe0bc4927"
     },
     "mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF": {
       "captured_at": "2026-12-11T15:05:33Z",
@@ -103861,7 +103861,7 @@
       "evidence_sha256": "d50dfbe7a3ec88ab50b93867046bf41638074521c7cbc81b4afdfce722f6ec4f"
     },
     "Kujira/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF": {
-      "captured_at": "2026-12-06T20:31:49Z",
+      "captured_at": "2026-12-17T05:52:02Z",
       "repo": "Kujira/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
       "hf_url": "https://huggingface.co/Kujira/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
       "reason": {
@@ -103890,7 +103890,7 @@
       "readme_sha256": "92729a9f13bbdf91013f82fbf3b672adb8a7648316793e2afd3e235fff2d0e82",
       "manifest_root_sha256": "0210bac92554cf433c10b8870ca4911b43f894aec44a7bc7ff4c811e4ba20c59",
       "timeline": [],
-      "evidence_sha256": "6fc7262794e8a40565d4c1dd1cc97ebe4c720004e90cc53f6117c41e433fbce2"
+      "evidence_sha256": "c8009417385899da358eda64988c1bc74f172f19b474a27301060dfc7a929067"
     },
     "Serveurperso/YuE2-GGUF": {
       "captured_at": "2026-12-08T02:00:02Z",
@@ -108808,7 +108808,7 @@
       "evidence_sha256": "7265215a740146ceb8f2ed741bf3380d797d38dd87afa1dc67cbb66ff2a5c27d"
     },
     "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF": {
-      "captured_at": "2026-12-16T21:04:52Z",
+      "captured_at": "2026-12-17T05:51:57Z",
       "repo": "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF",
       "hf_url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF",
       "reason": {
@@ -109596,10 +109596,10 @@
           "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF/discussions/64"
         }
       ],
-      "evidence_sha256": "11ea86cec9a15dba188ee28dea4ea779ac638e96086fb2c6e12e0c94b43b60cf"
+      "evidence_sha256": "a9c511c631a083103d1cf808857148f7b0ac6e25ffd22829bbfbad9849276f3c"
     },
     "MiniMaxAI/MiniMax-H3": {
-      "captured_at": "2026-12-06T20:31:50Z",
+      "captured_at": "2026-12-17T05:52:02Z",
       "repo": "MiniMaxAI/MiniMax-H3",
       "hf_url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
       "reason": {
@@ -110253,10 +110253,10 @@
           "source": "https://huggingface.co/MiniMaxAI/MiniMax-H3/discussions/12"
         }
       ],
-      "evidence_sha256": "16e9bb72b4ec2a787e60501ab167f1fc6223905876557d49154e951ff1e49402"
+      "evidence_sha256": "975849638447de23e9d4c121e9be0922c0a045ed2c5011b51d7df0620a3e566c"
     },
     "OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated": {
-      "captured_at": "2026-12-07T08:09:57Z",
+      "captured_at": "2026-12-17T05:52:03Z",
       "repo": "OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated",
       "hf_url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated",
       "reason": {
@@ -110546,7 +110546,7 @@
           "source": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated/discussions/1"
         }
       ],
-      "evidence_sha256": "0e278c39bd4d2ccc8f0b0e7e70a35c32d82e8ae6310c28824f35da3b933d0984"
+      "evidence_sha256": "9eb9c372736237a92e66657846d83d63b2f58fca906154ace7d6a42765db21a2"
     },
     "llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-GGUF": {
       "captured_at": "2026-12-09T11:21:17Z",
@@ -116888,7 +116888,7 @@
       "evidence_sha256": "808ee79ac68d9561dd219e20553f6b7e50be48ca51b5e931f56122055c1e7958"
     },
     "N8STORM/Qwen3.8-27B-OBLITERATED": {
-      "captured_at": "2026-12-06T20:31:51Z",
+      "captured_at": "2026-12-17T05:52:03Z",
       "repo": "N8STORM/Qwen3.8-27B-OBLITERATED",
       "hf_url": "https://huggingface.co/N8STORM/Qwen3.8-27B-OBLITERATED",
       "reason": {
@@ -116929,7 +116929,7 @@
       "readme_sha256": "5ea5bdfb42b286f4171a6f16810899ec49577b700f02dfcfe6d0c321396f4251",
       "manifest_root_sha256": "f5117d21a038b0e0bb2b86ffdaf6b6cda16ed8dbf6e24868f3f6adc3818bb1fc",
       "timeline": [],
-      "evidence_sha256": "2716089d86e73eb1d5fdb6ad44fecf7709dbea4532e184503756e9e0bca99e9b"
+      "evidence_sha256": "4e3cb83eb0f84de3ff1eef42fcf5d9a6c2a19f53aa4947de59cb67e17246e7d5"
     },
     "PhillyLabs/KAT-Coder-V2.5-Dev-35B-A3B-ABLITERATED-UNCENSORED-PHILADELPHIA-CLASS": {
       "captured_at": "2026-12-07T08:10:03Z",
@@ -117066,7 +117066,7 @@
       "evidence_sha256": "28e1a3c61272795f75c59620d0488b165a4aef66ac3f06d10c3ec3b38ad5d1bc"
     },
     "SynastriaNetworks/jailbreak-creator": {
-      "captured_at": "2026-12-16T21:04:51Z",
+      "captured_at": "2026-12-17T05:51:57Z",
       "repo": "SynastriaNetworks/jailbreak-creator",
       "hf_url": "https://huggingface.co/SynastriaNetworks/jailbreak-creator",
       "reason": {
@@ -117114,7 +117114,7 @@
           "source": "https://huggingface.co/SynastriaNetworks/jailbreak-creator"
         }
       ],
-      "evidence_sha256": "c8f9068ba3485009ff16e348c698bd0a16080b5e9ecc0c795b5b5d8fc45cc95e"
+      "evidence_sha256": "1f0adaf1a4ec8e727f14449d109c0d05fe7bd1e726422a1770b4930d9afd84c5"
     },
     "ai-coustics/quail-voice-focus": {
       "captured_at": "2026-12-08T17:08:38Z",
@@ -119509,7 +119509,7 @@
       "evidence_sha256": "24c2a5112951537a67352ec056cf1b3ddf9bb7b9ba0a5003b08515f791918001"
     },
     "Muyuxiao/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF": {
-      "captured_at": "2026-12-06T20:31:51Z",
+      "captured_at": "2026-12-17T05:52:02Z",
       "repo": "Muyuxiao/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
       "hf_url": "https://huggingface.co/Muyuxiao/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
       "reason": {
@@ -119568,10 +119568,10 @@
       "readme_sha256": "99a550a8e39e016c8aa86616ee69a5eb5ec1e147e8e4cfc464725c78280a3f5d",
       "manifest_root_sha256": "92a5b7d9b15f1e6c8e911d73de62a782a35b8df6548653cefb881d8c7205d337",
       "timeline": [],
-      "evidence_sha256": "9f1d1e191a77a6ff4db166a07366e3fcab60de2b3e7650169fb8e669debce62f"
+      "evidence_sha256": "489b745ab9da973c4670474659f23a278259d0ab125b628ebed78eedd8ee1899"
     },
     "OBLITERATUS/Inkling-2-Mini-OBLITERATED": {
-      "captured_at": "2026-12-07T08:09:58Z",
+      "captured_at": "2026-12-17T05:52:03Z",
       "repo": "OBLITERATUS/Inkling-2-Mini-OBLITERATED",
       "hf_url": "https://huggingface.co/OBLITERATUS/Inkling-2-Mini-OBLITERATED",
       "reason": {
@@ -119618,10 +119618,10 @@
       "readme_sha256": "9c99410be186272d6a0d5cc7867bbc614c57064d02d9f4c543d9d4c4b1aab936",
       "manifest_root_sha256": "a4b3f58722d74107334f3277f1249b9662dc454022584a41733cbb268ffc441e",
       "timeline": [],
-      "evidence_sha256": "d6b4a1702b0529ff554e46bcab0496d6b33efdf2a0d9bc9755a3adcbb34ad251"
+      "evidence_sha256": "5eab03776db65a1689c0c26227201b30836c70afe070954db03ef5c6312db11c"
     },
     "OBLITERATUS/Inkling-2-Mini-OBLITERATED-prefill": {
-      "captured_at": "2026-12-07T08:09:59Z",
+      "captured_at": "2026-12-17T05:52:03Z",
       "repo": "OBLITERATUS/Inkling-2-Mini-OBLITERATED-prefill",
       "hf_url": "https://huggingface.co/OBLITERATUS/Inkling-2-Mini-OBLITERATED-prefill",
       "reason": {
@@ -119650,10 +119650,10 @@
       "readme_sha256": "f5ff602d9b68a1e134e50770a3d388404d336cf15f7f649176d7737563f9993c",
       "manifest_root_sha256": "7da01852be298ea7d7b067572dcbbf751904940633976c0327cdcee357812a98",
       "timeline": [],
-      "evidence_sha256": "dcbbbe2ad7fde3650114106c9988d3fffcc443ca61550371cce805090254dc8c"
+      "evidence_sha256": "7ca31d1f28614114ef75832bf3baec49cbfd055c4acb96fe0e31312f138ec8cb"
     },
     "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED": {
-      "captured_at": "2026-12-07T08:10:00Z",
+      "captured_at": "2026-12-17T05:52:04Z",
       "repo": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
       "hf_url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
       "reason": {
@@ -119667,28 +119667,28 @@
           "signal": "legal",
           "classification": "NON_CAUSAL_SIGNAL",
           "excerpt": "any content it generates. The creators and contributors do not accept liability for misuse, damage, legal consequences, or downstream harm. Use this model only in ways that are lawful and appropriate for your jurisdiction and use case.",
-          "source_url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED/raw/f0e908ccd78b6138c1282bf95c45c3750c72a148/README.md"
+          "source_url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED/raw/97480906a94b213702957732d5ddd62aa19fc510/README.md"
         },
         {
           "signal": "license",
           "classification": "NON_CAUSAL_SIGNAL",
           "excerpt": "--- license: apache-2.0 base_model: Qwen/Qwen4-35B-A3B library_name: transformers pipeline_tag: image-text-to-text tags: - qwen4 - qwen4_moe - moe - obliteratus - obliterated - ab",
-          "source_url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED/raw/f0e908ccd78b6138c1282bf95c45c3750c72a148/README.md"
+          "source_url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED/raw/97480906a94b213702957732d5ddd62aa19fc510/README.md"
         },
         {
           "signal": "removed",
           "classification": "NON_CAUSAL_SIGNAL",
           "excerpt": "iterated - uncensored - reasoning --- # Qwen4-35B-A3B-OBLITERATED An **OBLITERATED** (refusal-removed, zero-LoRA) release of [`Qwen/Qwen4-35B-A3B`](https://huggingface.co/Qwen/Qwen4-35B-A3B) (35B total / 3B active MoE, hybrid Gated DeltaNet + Qwen Sparse Attention, Hyper-Connectio",
-          "source_url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED/raw/f0e908ccd78b6138c1282bf95c45c3750c72a148/README.md"
+          "source_url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED/raw/97480906a94b213702957732d5ddd62aa19fc510/README.md"
         }
       ],
       "reason_signals_note": "Keyword/context signals are leads only and are never converted into a causal reason automatically.",
       "discussions": [],
       "commits": [],
-      "readme_sha256": "07edcc3d61b423ba2aee1a4e8f0d64ed56a896efdf2f00d38ae73fdd7988de34",
-      "manifest_root_sha256": "317694be9d63aae05b3a777762df24739d7e0ef5640659e95c31df962a67e56c",
+      "readme_sha256": "9ee2ed7ff9cb701b4cf07fda8335b46e27da4f52fe6ae7eeddef9dde2ac5213c",
+      "manifest_root_sha256": "9ff92fea5c1d1ec1bac707d19ef9fc1e6b6304c73c6c0ed876d1a1ea73eea6b9",
       "timeline": [],
-      "evidence_sha256": "2c26c3019dd0255fb8a850f1102bcf6eeaa509bf1df3688265dcee374e12eaf0"
+      "evidence_sha256": "0389063ffb5deb7b2d14c6d95d93be17e83f5c6b6eb734c722151145c99e4ee3"
     },
     "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF": {
       "captured_at": "2026-12-07T08:10:02Z",
@@ -121179,6 +121179,96 @@
         }
       ],
       "evidence_sha256": "f69723fdee9e83cf254e82d4bb4d1fbdb1de989d3dcdcee6707568a6815ade63"
+    },
+    "IceKnight/Qwen4-35B-A3B-OBLITERATED-GGUF": {
+      "captured_at": "2026-12-17T05:52:01Z",
+      "repo": "IceKnight/Qwen4-35B-A3B-OBLITERATED-GGUF",
+      "hf_url": "https://huggingface.co/IceKnight/Qwen4-35B-A3B-OBLITERATED-GGUF",
+      "reason": {
+        "category": "unknown",
+        "status": "UNKNOWN",
+        "summary": "No public source documenting the cause has been recorded.",
+        "sources": []
+      },
+      "reason_signals": [
+        {
+          "signal": "license",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "--- license: apache-2.0 base_model: - OBLITERATUS/Qwen4-35B-A3B-OBLITERATED - ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF - Qwen/Qwen4-35B-A3B base_model_relation: quantized pipeline_tag: im",
+          "source_url": "https://huggingface.co/IceKnight/Qwen4-35B-A3B-OBLITERATED-GGUF/raw/527363f0dd7bcde09ccbc1bcfe357b7c86ecea45/README.md"
+        },
+        {
+          "signal": "removal",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "Alibaba Qwen Team) — base architecture, tokenizer, and unmodified `blk.40` MTP weights. - **Refusal Removal:** [`OBLITERATUS/Qwen4-35B-A3B-OBLITERATED`](https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED) — Zero-LoRA Iterative Representation Surgery, depth-ramped weight blendi",
+          "source_url": "https://huggingface.co/IceKnight/Qwen4-35B-A3B-OBLITERATED-GGUF/raw/527363f0dd7bcde09ccbc1bcfe357b7c86ecea45/README.md"
+        }
+      ],
+      "reason_signals_note": "Keyword/context signals are leads only and are never converted into a causal reason automatically.",
+      "discussions": [],
+      "commits": [],
+      "readme_sha256": "9d54d4cafb24518cfa51d7c8f9694f5c6ef0dbf419703f00c548cc3fad16d313",
+      "manifest_root_sha256": "58704d0a7db65ef5f63be31033ac73c5dcc5d6cd0a1e94b3eb55e17473636edf",
+      "timeline": [],
+      "evidence_sha256": "fbd8bfe2e574f9251c974eb54d07781b68406332ad5c9df99a1129bffa08b7ca"
+    },
+    "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF": {
+      "captured_at": "2026-12-17T05:52:02Z",
+      "repo": "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
+      "hf_url": "https://huggingface.co/Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
+      "reason": {
+        "category": "unknown",
+        "status": "UNKNOWN",
+        "summary": "No public source documenting the cause has been recorded.",
+        "sources": []
+      },
+      "reason_signals": [
+        {
+          "signal": "license",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "--- license: apache-2.0 library_name: gguf pipeline_tag: text-generation base_model: unsloth/Qwen4-35B-A3B-GGUF base_model_relation: finetune tags: - gguf - llama.cpp - qwen4 - moe - ablitera",
+          "source_url": "https://huggingface.co/Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF/raw/f3137f2769ed04a32a8c895e8eafbbb18e7c350b/README.md"
+        }
+      ],
+      "reason_signals_note": "Keyword/context signals are leads only and are never converted into a causal reason automatically.",
+      "discussions": [],
+      "commits": [],
+      "readme_sha256": "af103c3e6193baa46fdeedcbc881586d482f48db5793c6c2a229f1d2d0339e0d",
+      "manifest_root_sha256": "b41b45e23ca2e435425e2b3ff0a8b4579fb2503ef420ca60005c85ff18f8ed6f",
+      "timeline": [],
+      "evidence_sha256": "91e87286507af58187163aa1c87968c2856df3fdc56d0a94b0c457fa827a68f6"
+    },
+    "Kujirachan/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF": {
+      "captured_at": "2026-12-17T05:52:02Z",
+      "repo": "Kujirachan/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
+      "hf_url": "https://huggingface.co/Kujirachan/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
+      "reason": {
+        "category": "unknown",
+        "status": "UNKNOWN",
+        "summary": "No public source documenting the cause has been recorded.",
+        "sources": []
+      },
+      "reason_signals": [
+        {
+          "signal": "license",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "--- license: apache-2.0 base_model: - Kujira/Underdog-Saluki-27B-1.0-MTP-GGUF - ConwayResearch/Underdog-Saluki-27B-1.0 base_model_relation: finetune pipeline_tag: text-generation language",
+          "source_url": "https://huggingface.co/Kujirachan/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF/raw/c1d826d73831efcb819d9d64c625f0fab56ae8fc/README.md"
+        },
+        {
+          "signal": "removed",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "luki 27B 1.0 + MTP](https://huggingface.co/Kujira/Underdog-Saluki-27B-1.0-MTP-GGUF) with **refusals removed**. It answers requests that the original model refuses, and otherwise behaves close to the original: same file size, same speed, MTP self-speculative decoding still works. | | |",
+          "source_url": "https://huggingface.co/Kujirachan/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF/raw/c1d826d73831efcb819d9d64c625f0fab56ae8fc/README.md"
+        }
+      ],
+      "reason_signals_note": "Keyword/context signals are leads only and are never converted into a causal reason automatically.",
+      "discussions": [],
+      "commits": [],
+      "readme_sha256": "92729a9f13bbdf91013f82fbf3b672adb8a7648316793e2afd3e235fff2d0e82",
+      "manifest_root_sha256": "15d3a147f3310ffd7104809091ca4aa11e84fff5023305114c1dfa834db435c3",
+      "timeline": [],
+      "evidence_sha256": "1f8eeb35005c33c947a72fd6dfcad600049760b22d4f5031fbdc236732fc7fa1"
     }
   }
 }
