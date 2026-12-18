@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-18T05:23:20Z",
+  "generated_at": "2026-12-18T12:45:56Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -4344,6 +4344,13 @@
       "revision": "27de0b10262c6fbca5b8ea7d68f1f42742c96043",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
+    },
+    "benthecarman/Qwen4-35B-A3B-uncensored-GGUF": {
+      "id": "benthecarman/Qwen4-35B-A3B-uncensored-GGUF",
+      "visibility": "public",
+      "revision": "1ed97fb673601c5435008a3602231362153a6417",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
     }
   },
   "edges": [
@@ -7640,6 +7647,13 @@
     {
       "from": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
       "to": "geoffsym/OBLITERATUS_Qwen4-35B-A3B-OBLITERATED-basalt",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen4-35B-A3B",
+      "to": "benthecarman/Qwen4-35B-A3B-uncensored-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
