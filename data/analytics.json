@@ -1,20 +1,20 @@
 {
   "schema": "hf-vanished.analytics.v1",
-  "generated_at": "2026-12-17T22:05:29Z",
+  "generated_at": "2026-12-18T05:23:26Z",
   "summary": {
-    "events": 58,
+    "events": 62,
     "restored": 1,
     "evidence_packets": 455,
     "sourced_reasons": 0,
     "unknown_reasons": 455,
     "known_reason_rate": 0.0,
-    "incident_clusters": 7
+    "incident_clusters": 8
   },
   "event_status": {
     "AUTH_REQUIRED": 43,
     "DELETED": 1,
     "DISABLED": 1,
-    "GATED": 12,
+    "GATED": 16,
     "RESTORED": 1
   },
   "reason_status": {
@@ -31,7 +31,7 @@
     "2026-09": 32,
     "2026-10": 1,
     "2026-11": 5,
-    "2026-12": 2
+    "2026-12": 6
   },
   "top_event_owners": [
     {
@@ -44,6 +44,10 @@
     },
     {
       "owner": "databricks",
+      "events": 6
+    },
+    {
+      "owner": "orcarouter",
       "events": 6
     },
     {
@@ -60,10 +64,6 @@
     },
     {
       "owner": "WizardLMTeam",
-      "events": 3
-    },
-    {
-      "owner": "orcarouter",
       "events": 3
     },
     {
@@ -104,6 +104,10 @@
     },
     {
       "owner": "tencent",
+      "events": 1
+    },
+    {
+      "owner": "meta-llama",
       "events": 1
     },
     {

@@ -1,27 +1,27 @@
 {
   "schema": "hf-vanished.provenance.v1",
-  "generated_at": "2026-12-17T22:05:29Z",
+  "generated_at": "2026-12-18T05:23:26Z",
   "algorithm": "sha256",
   "files": [
     {
       "path": "data/events.json",
-      "size": 106458,
-      "sha256": "1d5d01da06124f8e574f09c335791611a58741993603095b3ac6bdb6064dc15b"
+      "size": 121710,
+      "sha256": "8ec9bfd8d1d250ecba17275ae430ce798e992c3fdd3d9462646b15abb4abebdc"
     },
     {
       "path": "data/state.json",
-      "size": 1590548,
-      "sha256": "bddcc27ae6cd67b35e64788e723209f915811d30d80d7860c10e5f75406a5aa2"
+      "size": 1590733,
+      "sha256": "3fd37151dbe673e24509e94d4b28ae6055aa79f6840ffaf3fe10c092a37a5c83"
     },
     {
       "path": "data/status.json",
-      "size": 995802,
-      "sha256": "cbf853c24a5f01429ed466c86b5edf53ae0bc3ab19b68d796a2ce0c827d5d8d6"
+      "size": 997713,
+      "sha256": "db407cf90dcacba62e57fcc583bd740de3b1430b69d127d58b94b62184f85e2b"
     },
     {
       "path": "data/integrations.json",
       "size": 112214,
-      "sha256": "2fc9845ea82d3f3608f9488d595adaa36c6b2d1bf3cda89278e20c20dfe97377"
+      "sha256": "a8782a4b373a483b09a211766c6cecf2700e0ab07ab96bb04e881cfba715c87c"
     },
     {
       "path": "data/reasons.json",
@@ -30,28 +30,28 @@
     },
     {
       "path": "data/evidence.json",
-      "size": 5261790,
-      "sha256": "7bbd88eafa3d06d149b0d5e52e60aee1b3c075853002208398ad933aa02b518c"
+      "size": 5282264,
+      "sha256": "5a29a0b207d5fa9596a4e5634834bc3fdc26b64e3c5040d1ebbc0351def128ae"
     },
     {
       "path": "data/manifests.json",
-      "size": 1398919,
-      "sha256": "e31c101fa2ebd3bf6e936054d9f2a725ab50c3df6d02c9c7e185206424046148"
+      "size": 1399057,
+      "sha256": "3a97878fe3babb3c6ccf46c15ad31a55b4f5adae4261f66eb84540e2e3fb7707"
     },
     {
       "path": "data/incidents.json",
-      "size": 8867,
-      "sha256": "0db8c4608bc66d12d2def05d1a047836c5110e9a50d0ab3c1f57f16815c18d37"
+      "size": 9677,
+      "sha256": "aabf8211826649ba28a3ca49469ad5bc5da1a252703eef77ef405c531c51a932"
     },
     {
       "path": "data/lineage.json",
-      "size": 279624,
-      "sha256": "1c96e2df48e411a5e2fbe646f5b6a28e4b924353bb7bf41a1312403d7a847069"
+      "size": 279486,
+      "sha256": "bae96d2ba2288de234ebae8ec53c1f3e9cd4054ccb0d86cc397ea6b9fa8fdeea"
     },
     {
       "path": "data/analytics.json",
-      "size": 2245,
-      "sha256": "529bb302e52bc177d2f17c2d15b4fb8dfc30e71a3b79bc86fa0e6870c435d946"
+      "size": 2305,
+      "sha256": "4fcd8185ba910078f6657f270be589f79d89db32e3abf303a6b4c8fab64777ea"
     },
     {
       "path": "data/mirrors.json",
@@ -59,7 +59,7 @@
       "sha256": "a0ff148ec97146a67d8dfe579e68fc5058f3c2d173e11c33250c652673c5716b"
     }
   ],
-  "root_sha256": "b25de14a3910cc77445b9ea883cec8f362924c72f72d3238cf6a1090185b3913",
+  "root_sha256": "6e98eee2f91ec20f3e35de01ed90960b77b98616ae4f25e76a9910f206dab959",
   "signature": {
     "mode": "sigstore-keyless-if-available",
     "bundle_path": "data/provenance.sigstore.json",

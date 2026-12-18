@@ -1,7 +1,32 @@
 {
   "schema": "hf-vanished.incidents.v1",
-  "generated_at": "2026-12-17T22:05:21Z",
+  "generated_at": "2026-12-18T05:23:20Z",
   "incidents": [
+    {
+      "id": "INC-C359B80665",
+      "start": "2026-12-18T05:22:24Z",
+      "end": "2026-12-18T05:22:37Z",
+      "models": [
+        "meta-llama/Llama-3.2-1B-Instruct",
+        "orcarouter/GLM-5.3-Flash-Uncensored-FP8",
+        "orcarouter/Qwen3.8-Flash-Next-Uncensored-FP8",
+        "orcarouter/DeepSeek-V4.1-Flash-1017-abliterated-GGUF"
+      ],
+      "signals": [
+        {
+          "type": "TEMPORAL_CLUSTER",
+          "count": 4,
+          "window_hours": 24
+        },
+        {
+          "type": "SAME_OWNER_CLUSTER",
+          "owner": "orcarouter",
+          "count": 3
+        }
+      ],
+      "interpretation": "CORRELATION_ONLY",
+      "note": "Signals describe timing/metadata correlation only; they do not establish coordination, motive, reporting campaigns, or government action."
+    },
     {
       "id": "INC-42383288B7",
       "start": "2026-11-18T07:28:35Z",
