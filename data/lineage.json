@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-19T05:12:05Z",
+  "generated_at": "2026-12-19T12:05:45Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -4351,6 +4351,20 @@
       "revision": "1ed97fb673601c5435008a3602231362153a6417",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
+    },
+    "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF": {
+      "id": "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF",
+      "visibility": "public",
+      "revision": "8ff2b174370d47162e89810c875af9933022c1aa",
+      "license": "other",
+      "pipeline_tag": "text-generation"
+    },
+    "Xenova/all-MiniLM-L6-v2": {
+      "id": "Xenova/all-MiniLM-L6-v2",
+      "visibility": "public",
+      "revision": "751bff37182d3f1213fa05d7196b954e230abad9",
+      "license": "apache-2.0",
+      "pipeline_tag": "feature-extraction"
     }
   },
   "edges": [
@@ -7654,6 +7668,27 @@
     {
       "from": "Qwen/Qwen4-35B-A3B",
       "to": "benthecarman/Qwen4-35B-A3B-uncensored-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen3.8-Flash-Next",
+      "to": "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+      "to": "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "sentence-transformers/all-MiniLM-L6-v2",
+      "to": "Xenova/all-MiniLM-L6-v2",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
