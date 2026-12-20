@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-20T05:00:36Z",
+  "generated_at": "2026-12-20T12:17:12Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -3832,7 +3832,7 @@
     "Shockem/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S-Q8PLE-Basalt": {
       "id": "Shockem/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S-Q8PLE-Basalt",
       "visibility": "public",
-      "revision": "d38fad9af5969c09ee85c18d5dc6e8bb9ab18ea5",
+      "revision": "9f56485e736b8e870e18080de768a59cece2dfae",
       "license": "other",
       "pipeline_tag": null
     },
@@ -4159,7 +4159,7 @@
     "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt": {
       "id": "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt",
       "visibility": "public",
-      "revision": "9502d598e5b5d6daf6a52e1d3a4c971a4371f1b1",
+      "revision": "e5c9406c20463479d440bb0c72b8504b4064bea3",
       "license": "apache-2.0",
       "pipeline_tag": null
     },
@@ -4365,6 +4365,39 @@
       "revision": "751bff37182d3f1213fa05d7196b954e230abad9",
       "license": "apache-2.0",
       "pipeline_tag": "feature-extraction"
+    },
+    "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF": {
+      "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "visibility": "public",
+      "revision": "8ef2a4b676103e8541a885c86f28203a9b0e49d4",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
+    },
+    "meta-models/Muse-Glimmer-1.5-30B": {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "external_to_watchset": true
+    },
+    "OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED-GGUF": {
+      "id": "OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED-GGUF",
+      "visibility": "public",
+      "revision": "9eabded56ae85e539cca61220dad859956e44feb",
+      "license": "other",
+      "pipeline_tag": null
+    },
+    "OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED": {
+      "id": "OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED",
+      "external_to_watchset": true
+    },
+    "mistralai/NemoChonk-Nano-95B-A7B-Preview": {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "external_to_watchset": true
+    },
+    "HumanjavaEnterprises/DeepSeek-V4.1-Flash-1017-obliterated-upstream-GGUF": {
+      "id": "HumanjavaEnterprises/DeepSeek-V4.1-Flash-1017-obliterated-upstream-GGUF",
+      "visibility": "public",
+      "revision": "b9d81f00277e2bc32938d7e0c9dcf2183a95661b",
+      "license": "mit",
+      "pipeline_tag": null
     }
   },
   "edges": [
@@ -7689,6 +7722,34 @@
     {
       "from": "sentence-transformers/all-MiniLM-L6-v2",
       "to": "Xenova/all-MiniLM-L6-v2",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "meta-models/Muse-Glimmer-1.5-30B",
+      "to": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED",
+      "to": "OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "to": "OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated",
+      "to": "HumanjavaEnterprises/DeepSeek-V4.1-Flash-1017-obliterated-upstream-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
