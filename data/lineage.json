@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-19T21:19:43Z",
+  "generated_at": "2026-12-20T05:00:36Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2729,8 +2729,8 @@
     "mradermacher/Qwen3.8-Flash-Next-Uncensored-i1-GGUF": {
       "id": "mradermacher/Qwen3.8-Flash-Next-Uncensored-i1-GGUF",
       "visibility": "public",
-      "revision": "968c2813cc6a35069a7b3bd220ae228cae9a66ab",
-      "license": "apache-2.0",
+      "revision": "a6e7bc73c8a51dcccb659d7575da76b5290c40dc",
+      "license": "other",
       "pipeline_tag": null
     },
     "orcarouter/Qwen3.8-Flash-Next-Uncensored": {
