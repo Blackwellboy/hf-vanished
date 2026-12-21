@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-20T21:37:38Z",
+  "generated_at": "2026-12-21T05:40:56Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2868,7 +2868,7 @@
     "audio-cpp/audio.cpp-gguf": {
       "id": "audio-cpp/audio.cpp-gguf",
       "visibility": "public",
-      "revision": "6fdb6705e4364a5b7cd42efeb78c44dbb5b0f844",
+      "revision": "3c1b13f7af7c29d14e312acf62679025cc67b01e",
       "license": "other",
       "pipeline_tag": "text-to-speech"
     },
@@ -4094,8 +4094,8 @@
     "mradermacher/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1-i1-GGUF": {
       "id": "mradermacher/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1-i1-GGUF",
       "visibility": "public",
-      "revision": "80c5eda24b14ae9a9e0ad6b9979305cdb89d59ac",
-      "license": "other",
+      "revision": "7100ef75e65e3042d0aef2d82c1bd2e81b7b4274",
+      "license": "mit",
       "pipeline_tag": null
     },
     "OBLITERATUS/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1": {
@@ -4105,8 +4105,8 @@
     "mradermacher/Moonlight-16B-OBLITERATED-Full-BF16-v1-i1-GGUF": {
       "id": "mradermacher/Moonlight-16B-OBLITERATED-Full-BF16-v1-i1-GGUF",
       "visibility": "public",
-      "revision": "f27bbef07264b49436337e4e0e552b8e43ce3600",
-      "license": "other",
+      "revision": "f1df01fa43d517b7f68b190dfddc33c3e7bb8b29",
+      "license": "mit",
       "pipeline_tag": null
     },
     "OBLITERATUS/Moonlight-16B-OBLITERATED-Full-BF16-v1": {
