@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-21T05:40:56Z",
+  "generated_at": "2026-12-21T15:19:15Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -3685,7 +3685,7 @@
     "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized": {
       "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "visibility": "public",
-      "revision": "79d823a994650dd1d9ba3222f2950a4cc088570a",
+      "revision": "d0d74a2c0c902631e0865fc589d8ee4a6d52231a",
       "license": "other",
       "pipeline_tag": "text-to-image"
     },
@@ -4348,7 +4348,7 @@
     "benthecarman/Qwen4-35B-A3B-uncensored-GGUF": {
       "id": "benthecarman/Qwen4-35B-A3B-uncensored-GGUF",
       "visibility": "public",
-      "revision": "1ed97fb673601c5435008a3602231362153a6417",
+      "revision": "78ee65098cb95e2d150def04d6f16ec98f467e79",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4369,7 +4369,7 @@
     "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF": {
       "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "8ef2a4b676103e8541a885c86f28203a9b0e49d4",
+      "revision": "f20fac75066605b274f66f86defa22bc4533fe5f",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4398,6 +4398,101 @@
       "revision": "b9d81f00277e2bc32938d7e0c9dcf2183a95661b",
       "license": "mit",
       "pipeline_tag": null
+    },
+    "spellbreak/Qwen4-35B-A3B-uncensored-GGUF": {
+      "id": "spellbreak/Qwen4-35B-A3B-uncensored-GGUF",
+      "visibility": "public",
+      "revision": "78ee65098cb95e2d150def04d6f16ec98f467e79",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
+    },
+    "HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced": {
+      "id": "HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced",
+      "visibility": "public",
+      "revision": "0750406588815b19857082c9c05c7ba4ba05ce21",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
+    },
+    "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF": {
+      "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "visibility": "public",
+      "revision": "e16033bb865f15aa492b7ab4a8d97c23ed5d88a3",
+      "license": "mit",
+      "pipeline_tag": "text-generation"
+    },
+    "deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "external_to_watchset": true
+    },
+    "OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED": {
+      "id": "OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED",
+      "visibility": "public",
+      "revision": "c6984a50ec99d2e5b8f0de56842b9ac90f1d4abf",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
+    },
+    "Comfy-Org/Wan-2.1": {
+      "id": "Comfy-Org/Wan-2.1",
+      "visibility": "public",
+      "revision": "d6258323e18f14c60d37899da97ca555f3118259",
+      "license": "apache-2.0",
+      "pipeline_tag": null
+    },
+    "Wan-AI/Wan2.1-FLF2V-14B-720P": {
+      "id": "Wan-AI/Wan2.1-FLF2V-14B-720P",
+      "external_to_watchset": true
+    },
+    "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control-Camera": {
+      "id": "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control-Camera",
+      "external_to_watchset": true
+    },
+    "alibaba-pai/Wan2.1-Fun-V1.1-14B-Control-Camera": {
+      "id": "alibaba-pai/Wan2.1-Fun-V1.1-14B-Control-Camera",
+      "external_to_watchset": true
+    },
+    "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control": {
+      "id": "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control",
+      "external_to_watchset": true
+    },
+    "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP": {
+      "id": "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP",
+      "external_to_watchset": true
+    },
+    "Wan-AI/Wan2.1-I2V-14B-480P": {
+      "id": "Wan-AI/Wan2.1-I2V-14B-480P",
+      "external_to_watchset": true
+    },
+    "Wan-AI/Wan2.1-I2V-14B-720P": {
+      "id": "Wan-AI/Wan2.1-I2V-14B-720P",
+      "external_to_watchset": true
+    },
+    "MAGREF-Video/MAGREF": {
+      "id": "MAGREF-Video/MAGREF",
+      "external_to_watchset": true
+    },
+    "Wan-AI/Wan2.1-T2V-1.3B": {
+      "id": "Wan-AI/Wan2.1-T2V-1.3B",
+      "external_to_watchset": true
+    },
+    "Wan-AI/Wan2.1-T2V-14B": {
+      "id": "Wan-AI/Wan2.1-T2V-14B",
+      "external_to_watchset": true
+    },
+    "Wan-AI/Wan2.1-VACE-1.3B": {
+      "id": "Wan-AI/Wan2.1-VACE-1.3B",
+      "external_to_watchset": true
+    },
+    "Wan-AI/Wan2.1-VACE-14B": {
+      "id": "Wan-AI/Wan2.1-VACE-14B",
+      "external_to_watchset": true
+    },
+    "htdong/Wan-Alpha": {
+      "id": "htdong/Wan-Alpha",
+      "external_to_watchset": true
+    },
+    "MeiGen-AI/InfiniteTalk": {
+      "id": "MeiGen-AI/InfiniteTalk",
+      "external_to_watchset": true
     }
   },
   "edges": [
@@ -7750,6 +7845,132 @@
     {
       "from": "OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated",
       "to": "HumanjavaEnterprises/DeepSeek-V4.1-Flash-1017-obliterated-upstream-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen4-35B-A3B",
+      "to": "spellbreak/Qwen4-35B-A3B-uncensored-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen4-35B-A3B",
+      "to": "HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "to": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "meta-models/Muse-Glimmer-1.5-30B",
+      "to": "OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Wan-AI/Wan2.1-FLF2V-14B-720P",
+      "to": "Comfy-Org/Wan-2.1",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control-Camera",
+      "to": "Comfy-Org/Wan-2.1",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "alibaba-pai/Wan2.1-Fun-V1.1-14B-Control-Camera",
+      "to": "Comfy-Org/Wan-2.1",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control",
+      "to": "Comfy-Org/Wan-2.1",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP",
+      "to": "Comfy-Org/Wan-2.1",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Wan-AI/Wan2.1-I2V-14B-480P",
+      "to": "Comfy-Org/Wan-2.1",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Wan-AI/Wan2.1-I2V-14B-720P",
+      "to": "Comfy-Org/Wan-2.1",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "MAGREF-Video/MAGREF",
+      "to": "Comfy-Org/Wan-2.1",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Wan-AI/Wan2.1-T2V-1.3B",
+      "to": "Comfy-Org/Wan-2.1",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Wan-AI/Wan2.1-T2V-14B",
+      "to": "Comfy-Org/Wan-2.1",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Wan-AI/Wan2.1-VACE-1.3B",
+      "to": "Comfy-Org/Wan-2.1",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Wan-AI/Wan2.1-VACE-14B",
+      "to": "Comfy-Org/Wan-2.1",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "htdong/Wan-Alpha",
+      "to": "Comfy-Org/Wan-2.1",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "MeiGen-AI/InfiniteTalk",
+      "to": "Comfy-Org/Wan-2.1",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
