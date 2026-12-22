@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-22T00:36:05Z",
+  "generated_at": "2026-12-22T14:00:25Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -1513,7 +1513,7 @@
     "Comfy-Org/MiniMax-H3": {
       "id": "Comfy-Org/MiniMax-H3",
       "visibility": "public",
-      "revision": "4b53a35191437de05370da548e59aeabe2a5a09a",
+      "revision": "7361244d1a5a44bb6d1b3e72b9b2fe3d7bba968e",
       "license": "other",
       "pipeline_tag": null
     },
@@ -2433,7 +2433,7 @@
     "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF": {
       "id": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
       "visibility": "public",
-      "revision": "ed59f92082b1e93c0e96d60a8b11aab089b52f09",
+      "revision": "c3e6af47c7b11706ce9e81bf93044468c696c2aa",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4427,14 +4427,14 @@
     "OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED": {
       "id": "OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED",
       "visibility": "public",
-      "revision": "c6984a50ec99d2e5b8f0de56842b9ac90f1d4abf",
+      "revision": "6c732bc158e2bbc2f1beb2a450114edc2eaec3a0",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
     "Comfy-Org/Wan-2.1": {
       "id": "Comfy-Org/Wan-2.1",
       "visibility": "public",
-      "revision": "d6258323e18f14c60d37899da97ca555f3118259",
+      "revision": "ddc3310a3aea914622253a6ef0f14b114ef62f3d",
       "license": "apache-2.0",
       "pipeline_tag": null
     },
@@ -4493,6 +4493,13 @@
     "MeiGen-AI/InfiniteTalk": {
       "id": "MeiGen-AI/InfiniteTalk",
       "external_to_watchset": true
+    },
+    "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF": {
+      "id": "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+      "visibility": "public",
+      "revision": "8146eb9103ec713fe1b0d34d8d3e93a90283e2ff",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
     }
   },
   "edges": [
@@ -7971,6 +7978,20 @@
     {
       "from": "MeiGen-AI/InfiniteTalk",
       "to": "Comfy-Org/Wan-2.1",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "to": "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "to": "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
