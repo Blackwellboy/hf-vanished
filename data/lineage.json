@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-22T14:00:25Z",
+  "generated_at": "2026-12-22T23:07:46Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2868,7 +2868,7 @@
     "audio-cpp/audio.cpp-gguf": {
       "id": "audio-cpp/audio.cpp-gguf",
       "visibility": "public",
-      "revision": "3992b70f14da9eea86d85097c0105619177096c2",
+      "revision": "6746e8cdff91c04c61290d52d6b115f07b61c6ff",
       "license": "other",
       "pipeline_tag": "text-to-speech"
     },
