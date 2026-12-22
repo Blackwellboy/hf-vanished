@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-21T15:19:15Z",
+  "generated_at": "2026-12-22T00:36:05Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2868,7 +2868,7 @@
     "audio-cpp/audio.cpp-gguf": {
       "id": "audio-cpp/audio.cpp-gguf",
       "visibility": "public",
-      "revision": "3c1b13f7af7c29d14e312acf62679025cc67b01e",
+      "revision": "3992b70f14da9eea86d85097c0105619177096c2",
       "license": "other",
       "pipeline_tag": "text-to-speech"
     },
@@ -3621,7 +3621,7 @@
     "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF": {
       "id": "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF",
       "visibility": "public",
-      "revision": "52a1d09e6e7846cd21214692617ede9ac3cfdc1e",
+      "revision": "4ec73d69f968bd8acba3737b2ff9149918b7c0c4",
       "license": "mit",
       "pipeline_tag": "text-generation"
     },
@@ -4013,7 +4013,7 @@
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "49f35b4c7e2180028143ce868754e005f9912439",
+      "revision": "e2b8f44da7572a0aab765d53989773b6e73eac43",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4369,7 +4369,7 @@
     "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF": {
       "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "f20fac75066605b274f66f86defa22bc4533fe5f",
+      "revision": "e7a89419e5ef0e888720dd2eca9c7e76fdbfb9a2",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4416,7 +4416,7 @@
     "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF": {
       "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
       "visibility": "public",
-      "revision": "e16033bb865f15aa492b7ab4a8d97c23ed5d88a3",
+      "revision": "53ad6e0c5b747e9e882e6855289c1d16af5b6812",
       "license": "mit",
       "pipeline_tag": "text-generation"
     },
