@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-23T22:57:30Z",
+  "generated_at": "2026-12-24T06:03:58Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -3375,7 +3375,7 @@
     "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS-GGUF": {
       "id": "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS-GGUF",
       "visibility": "public",
-      "revision": "7cd42ba35d96db00d89feef3582a6e63214a56be",
+      "revision": "6af3f25653d06e84399c5430ddbf887f99b51d8e",
       "license": "mit",
       "pipeline_tag": "text-generation"
     },
@@ -4347,7 +4347,7 @@
     },
     "benthecarman/Qwen4-35B-A3B-uncensored-GGUF": {
       "id": "benthecarman/Qwen4-35B-A3B-uncensored-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "78ee65098cb95e2d150def04d6f16ec98f467e79",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
