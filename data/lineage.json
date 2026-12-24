@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-24T13:53:12Z",
+  "generated_at": "2026-12-24T22:54:26Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2868,7 +2868,7 @@
     "audio-cpp/audio.cpp-gguf": {
       "id": "audio-cpp/audio.cpp-gguf",
       "visibility": "public",
-      "revision": "11e3c47bb075d56ca5ecce2a71efd10a912188a9",
+      "revision": "b0cc520b36ebcf0434a97184224a670677379895",
       "license": "other",
       "pipeline_tag": "text-to-speech"
     },
@@ -3906,7 +3906,7 @@
     "DevQuasar/SamsungSDS-Research.SGuard-JailbreakFilter-2B-v1-GGUF": {
       "id": "DevQuasar/SamsungSDS-Research.SGuard-JailbreakFilter-2B-v1-GGUF",
       "visibility": "public",
-      "revision": "7a4e6d46925eff87b967fbd3ff796117ee5b3aa4",
+      "revision": "33b684ae9ff8817b4ab776a121f2bac25702ac26",
       "license": null,
       "pipeline_tag": "text-generation"
     },
