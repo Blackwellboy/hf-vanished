@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-24T06:03:58Z",
+  "generated_at": "2026-12-24T13:53:12Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -546,7 +546,7 @@
     "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF": {
       "id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "f82e5142add97d7e2d6279bc73527448dc36f9d7",
+      "revision": "244da207b24da03d4401be9351a91b64994a3108",
       "license": "other",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4318,7 +4318,7 @@
     },
     "mradermacher/jailbreak-qwen-7b-sft-GGUF": {
       "id": "mradermacher/jailbreak-qwen-7b-sft-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "64019a05190fe3d6e8d028e531f85d3e4d2200c2",
       "license": null,
       "pipeline_tag": null
@@ -4433,7 +4433,7 @@
     },
     "Comfy-Org/Wan-2.1": {
       "id": "Comfy-Org/Wan-2.1",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "ddc3310a3aea914622253a6ef0f14b114ef62f3d",
       "license": "apache-2.0",
       "pipeline_tag": null
@@ -4525,6 +4525,24 @@
       "revision": "113bb68d3bc9dc6fadc7bcf242c494c3b4175613",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
+    },
+    "mradermacher/Diagnose-and-Correct-for-Jailbreak-Llama-3.2-3B-GGUF": {
+      "id": "mradermacher/Diagnose-and-Correct-for-Jailbreak-Llama-3.2-3B-GGUF",
+      "visibility": "public",
+      "revision": "e891ae16367e13403e2aee19e7c5dfe007748ae2",
+      "license": "llama3.2",
+      "pipeline_tag": null
+    },
+    "MoralMachine/Diagnose-and-Correct-for-Jailbreak-Llama-3.2-3B": {
+      "id": "MoralMachine/Diagnose-and-Correct-for-Jailbreak-Llama-3.2-3B",
+      "external_to_watchset": true
+    },
+    "timm/tf_efficientnetv2_s.in21k_ft_in1k": {
+      "id": "timm/tf_efficientnetv2_s.in21k_ft_in1k",
+      "visibility": "public",
+      "revision": "ea9abc143ea2b9d8e1ec1de277bce02149b9cf0e",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-classification"
     }
   },
   "edges": [
@@ -8038,6 +8056,13 @@
     {
       "from": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
       "to": "sunkencity/Qwen4-35B-A3B-OBLITERATED-MTP-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "MoralMachine/Diagnose-and-Correct-for-Jailbreak-Llama-3.2-3B",
+      "to": "mradermacher/Diagnose-and-Correct-for-Jailbreak-Llama-3.2-3B-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
