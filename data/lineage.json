@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-25T13:46:18Z",
+  "generated_at": "2026-12-25T22:55:47Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -4013,7 +4013,7 @@
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "dc76f72726879d19cfa5dcd5cf0fb7b66c929186",
+      "revision": "15a106ab34b68be0f4198355b9292c4d92fa9a3b",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
