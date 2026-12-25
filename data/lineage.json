@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-24T22:54:26Z",
+  "generated_at": "2026-12-25T06:00:51Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -4318,7 +4318,7 @@
     },
     "mradermacher/jailbreak-qwen-7b-sft-GGUF": {
       "id": "mradermacher/jailbreak-qwen-7b-sft-GGUF",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "64019a05190fe3d6e8d028e531f85d3e4d2200c2",
       "license": null,
       "pipeline_tag": null
@@ -4347,7 +4347,7 @@
     },
     "benthecarman/Qwen4-35B-A3B-uncensored-GGUF": {
       "id": "benthecarman/Qwen4-35B-A3B-uncensored-GGUF",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "78ee65098cb95e2d150def04d6f16ec98f467e79",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
@@ -4394,7 +4394,7 @@
     },
     "HumanjavaEnterprises/DeepSeek-V4.1-Flash-1017-obliterated-upstream-GGUF": {
       "id": "HumanjavaEnterprises/DeepSeek-V4.1-Flash-1017-obliterated-upstream-GGUF",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "b9d81f00277e2bc32938d7e0c9dcf2183a95661b",
       "license": "mit",
       "pipeline_tag": null
