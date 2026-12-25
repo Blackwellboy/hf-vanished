@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-25T06:00:51Z",
+  "generated_at": "2026-12-25T13:46:18Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -3621,7 +3621,7 @@
     "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF": {
       "id": "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF",
       "visibility": "public",
-      "revision": "4ec73d69f968bd8acba3737b2ff9149918b7c0c4",
+      "revision": "97f06db2253ca8e0cba009d772709e468c093889",
       "license": "mit",
       "pipeline_tag": "text-generation"
     },
@@ -3749,7 +3749,7 @@
     "AtomicChat/Inkling-2-Mini-Uncensored-GGUF": {
       "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "2e6b4ff97f7db71b30bf472fb76d7bf66b60f9c8",
+      "revision": "84855a7747bf49911a06f27a81c275270bfaa2cb",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4013,7 +4013,7 @@
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "e2b8f44da7572a0aab765d53989773b6e73eac43",
+      "revision": "dc76f72726879d19cfa5dcd5cf0fb7b66c929186",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4211,7 +4211,7 @@
     },
     "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF": {
       "id": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "a31d2884817f3a887bf3df014d9ac4106a287b18",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
@@ -4254,7 +4254,7 @@
     },
     "Poisonushine/Qwen3.8-27B-OBLITERATED": {
       "id": "Poisonushine/Qwen3.8-27B-OBLITERATED",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "0fa68fca27d8464ff4bebaee05de364d2132be22",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
@@ -4318,7 +4318,7 @@
     },
     "mradermacher/jailbreak-qwen-7b-sft-GGUF": {
       "id": "mradermacher/jailbreak-qwen-7b-sft-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "64019a05190fe3d6e8d028e531f85d3e4d2200c2",
       "license": null,
       "pipeline_tag": null
@@ -4347,7 +4347,7 @@
     },
     "benthecarman/Qwen4-35B-A3B-uncensored-GGUF": {
       "id": "benthecarman/Qwen4-35B-A3B-uncensored-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "78ee65098cb95e2d150def04d6f16ec98f467e79",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
@@ -4394,7 +4394,7 @@
     },
     "HumanjavaEnterprises/DeepSeek-V4.1-Flash-1017-obliterated-upstream-GGUF": {
       "id": "HumanjavaEnterprises/DeepSeek-V4.1-Flash-1017-obliterated-upstream-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "b9d81f00277e2bc32938d7e0c9dcf2183a95661b",
       "license": "mit",
       "pipeline_tag": null
@@ -4416,7 +4416,7 @@
     "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF": {
       "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
       "visibility": "public",
-      "revision": "53ad6e0c5b747e9e882e6855289c1d16af5b6812",
+      "revision": "53e778ae999a352cb352fb1fc05d72d4a47d4abe",
       "license": "mit",
       "pipeline_tag": "text-generation"
     },
@@ -4543,6 +4543,24 @@
       "revision": "ea9abc143ea2b9d8e1ec1de277bce02149b9cf0e",
       "license": "apache-2.0",
       "pipeline_tag": "image-classification"
+    },
+    "aimlapi/Muse-Glimmer-1.5-30B-Uncensored-Abliterated": {
+      "id": "aimlapi/Muse-Glimmer-1.5-30B-Uncensored-Abliterated",
+      "visibility": "public",
+      "revision": "32cf733540d37ad32d046345303b7131437783b9",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
+    },
+    "Gydeai/jailbreak-prompt-injection-detector-GGUF": {
+      "id": "Gydeai/jailbreak-prompt-injection-detector-GGUF",
+      "visibility": "public",
+      "revision": "6ca0b1a920466c9781cace4c5f023b7c4992f97e",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-classification"
+    },
+    "Gydeai/jailbreak-prompt-injection-detector": {
+      "id": "Gydeai/jailbreak-prompt-injection-detector",
+      "external_to_watchset": true
     }
   },
   "edges": [
@@ -8063,6 +8081,20 @@
     {
       "from": "MoralMachine/Diagnose-and-Correct-for-Jailbreak-Llama-3.2-3B",
       "to": "mradermacher/Diagnose-and-Correct-for-Jailbreak-Llama-3.2-3B-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "meta-models/Muse-Glimmer-1.5-30B",
+      "to": "aimlapi/Muse-Glimmer-1.5-30B-Uncensored-Abliterated",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Gydeai/jailbreak-prompt-injection-detector",
+      "to": "Gydeai/jailbreak-prompt-injection-detector-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
