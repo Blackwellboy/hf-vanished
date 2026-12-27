@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-27T05:45:44Z",
+  "generated_at": "2026-12-27T13:16:30Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2544,8 +2544,8 @@
     },
     "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF": {
       "id": "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF",
-      "visibility": "private",
-      "revision": "a2bd630859b23538f7d84b0bf28c2d8f881937c3",
+      "visibility": "public",
+      "revision": "267777d516c3395146d2070ee90bc3ab7641a7c5",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4154,7 +4154,10 @@
     },
     "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "external_to_watchset": true
+      "visibility": "public",
+      "revision": "5b8788d17dd22efd7ba0b78c05ac2d02ce35a121",
+      "license": "apache-2.0",
+      "pipeline_tag": "image-text-to-text"
     },
     "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt": {
       "id": "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt",
@@ -4211,7 +4214,7 @@
     },
     "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF": {
       "id": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "a31d2884817f3a887bf3df014d9ac4106a287b18",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
@@ -4254,7 +4257,7 @@
     },
     "Poisonushine/Qwen3.8-27B-OBLITERATED": {
       "id": "Poisonushine/Qwen3.8-27B-OBLITERATED",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "0fa68fca27d8464ff4bebaee05de364d2132be22",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
@@ -4318,7 +4321,7 @@
     },
     "mradermacher/jailbreak-qwen-7b-sft-GGUF": {
       "id": "mradermacher/jailbreak-qwen-7b-sft-GGUF",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "64019a05190fe3d6e8d028e531f85d3e4d2200c2",
       "license": null,
       "pipeline_tag": null
@@ -4347,8 +4350,8 @@
     },
     "benthecarman/Qwen4-35B-A3B-uncensored-GGUF": {
       "id": "benthecarman/Qwen4-35B-A3B-uncensored-GGUF",
-      "visibility": "unknown",
-      "revision": "78ee65098cb95e2d150def04d6f16ec98f467e79",
+      "visibility": "public",
+      "revision": "d6390936efae5ef8ee5be2971acafc7a07239ecb",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4394,15 +4397,15 @@
     },
     "HumanjavaEnterprises/DeepSeek-V4.1-Flash-1017-obliterated-upstream-GGUF": {
       "id": "HumanjavaEnterprises/DeepSeek-V4.1-Flash-1017-obliterated-upstream-GGUF",
-      "visibility": "unknown",
-      "revision": "b9d81f00277e2bc32938d7e0c9dcf2183a95661b",
+      "visibility": "public",
+      "revision": "4ce188d8315e2dff5436f781164fd88110a05a8d",
       "license": "mit",
       "pipeline_tag": null
     },
     "spellbreak/Qwen4-35B-A3B-uncensored-GGUF": {
       "id": "spellbreak/Qwen4-35B-A3B-uncensored-GGUF",
       "visibility": "public",
-      "revision": "78ee65098cb95e2d150def04d6f16ec98f467e79",
+      "revision": "d6390936efae5ef8ee5be2971acafc7a07239ecb",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -5909,7 +5912,7 @@
       "inferred": false
     },
     {
-      "from": "HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive",
+      "from": "Qwen/Qwen3.6-35B-A3B",
       "to": "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
@@ -8095,6 +8098,13 @@
     {
       "from": "Gydeai/jailbreak-prompt-injection-detector",
       "to": "Gydeai/jailbreak-prompt-injection-detector-GGUF",
+      "relation": "DECLARED_BASE_MODEL",
+      "evidence": "Hugging Face model-card base_model metadata",
+      "inferred": false
+    },
+    {
+      "from": "Qwen/Qwen4-35B-A3B",
+      "to": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "relation": "DECLARED_BASE_MODEL",
       "evidence": "Hugging Face model-card base_model metadata",
       "inferred": false
