@@ -1,9 +1,9 @@
 {
   "schema": "hf-vanished.analytics.v1",
-  "generated_at": "2026-12-29T07:07:03Z",
+  "generated_at": "2026-12-29T19:59:08Z",
   "summary": {
-    "events": 62,
-    "restored": 1,
+    "events": 63,
+    "restored": 2,
     "evidence_packets": 481,
     "sourced_reasons": 0,
     "unknown_reasons": 481,
@@ -15,7 +15,7 @@
     "DELETED": 1,
     "DISABLED": 1,
     "GATED": 16,
-    "RESTORED": 1
+    "RESTORED": 2
   },
   "reason_status": {
     "UNKNOWN": 481
@@ -31,7 +31,7 @@
     "2026-09": 32,
     "2026-10": 1,
     "2026-11": 5,
-    "2026-12": 6
+    "2026-12": 7
   },
   "top_event_owners": [
     {
@@ -43,16 +43,16 @@
       "events": 7
     },
     {
+      "owner": "LuffyTheFox",
+      "events": 6
+    },
+    {
       "owner": "databricks",
       "events": 6
     },
     {
       "owner": "orcarouter",
       "events": 6
-    },
-    {
-      "owner": "LuffyTheFox",
-      "events": 5
     },
     {
       "owner": "stabilityai",
