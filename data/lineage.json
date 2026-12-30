@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-30T06:25:05Z",
+  "generated_at": "2026-12-30T19:32:23Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -2616,7 +2616,7 @@
     "AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF": {
       "id": "AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "881a778e306c44920e42536def3e52c3a3ecc7cd",
+      "revision": "33a70c26c77d6ef798b941fb5cad62de0c2d2533",
       "license": "apache-2.0",
       "pipeline_tag": "text-to-image"
     },
@@ -3300,7 +3300,7 @@
     "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF": {
       "id": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "b0f357bb729bcf03269e7f138cd4d30060515dee",
+      "revision": "01ccd4d98e25cc65a0d426b3681e13f513799d05",
       "license": "other",
       "pipeline_tag": "text-generation"
     },
@@ -3444,7 +3444,7 @@
     "AtomicChat/MiniCPM-V-4.7-35B-A3B-Uncensored-GGUF": {
       "id": "AtomicChat/MiniCPM-V-4.7-35B-A3B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "e9a10697334708b3bec654bbf42429917c16271b",
+      "revision": "5fe412efe3a0fe0e10199fea209c4ea6c380f115",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -3621,7 +3621,7 @@
     "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF": {
       "id": "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF",
       "visibility": "public",
-      "revision": "97f06db2253ca8e0cba009d772709e468c093889",
+      "revision": "9b1a4eed2e6d713300f814f489e8343965374f59",
       "license": "mit",
       "pipeline_tag": "text-generation"
     },
@@ -3685,7 +3685,7 @@
     "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized": {
       "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "visibility": "public",
-      "revision": "d0d74a2c0c902631e0865fc589d8ee4a6d52231a",
+      "revision": "6d245fa6e52a44501a3ed14c4f8ea50dc11157eb",
       "license": "other",
       "pipeline_tag": "text-to-image"
     },
@@ -3749,7 +3749,7 @@
     "AtomicChat/Inkling-2-Mini-Uncensored-GGUF": {
       "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "84855a7747bf49911a06f27a81c275270bfaa2cb",
+      "revision": "4b457daad93cca8209d082d2fd50b6e09849460a",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4013,7 +4013,7 @@
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "15a106ab34b68be0f4198355b9292c4d92fa9a3b",
+      "revision": "0977e82240672727eaeb3e35ea4986292b7cee53",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4372,7 +4372,7 @@
     "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF": {
       "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "e7a89419e5ef0e888720dd2eca9c7e76fdbfb9a2",
+      "revision": "c4b679d3abdb77d18bfb3c8bab7cf8848471c458",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4419,7 +4419,7 @@
     "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF": {
       "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
       "visibility": "public",
-      "revision": "53e778ae999a352cb352fb1fc05d72d4a47d4abe",
+      "revision": "4ff4947a1568860a05d36695aba925751c61086a",
       "license": "mit",
       "pipeline_tag": "text-generation"
     },
@@ -4507,7 +4507,7 @@
     "AtomicChat/NemoChonk-Nano-95B-A7B-Uncensored-GGUF": {
       "id": "AtomicChat/NemoChonk-Nano-95B-A7B-Uncensored-GGUF",
       "visibility": "public",
-      "revision": "2d97c7fa3125be8cd9be881d815518bfcdbe8d71",
+      "revision": "a555b4189329056fbea802d0b8c955195a0cbe6b",
       "license": "other",
       "pipeline_tag": "image-text-to-text"
     },
