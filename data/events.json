@@ -1,9 +1,124 @@
 {
-  "generated_at": "2026-12-29T19:58:32Z",
+  "generated_at": "2026-12-30T06:24:57Z",
   "schema": "hf-vanished.events.v1",
   "cadence": "17 */6 * * *",
   "source": "https://github.com/Blackwellboy/hf-vanished",
   "events": [
+    {
+      "id": "EDominguezISI/qwen25-7b-abliterated-finetuned-RedTeam",
+      "status": "AUTH_REQUIRED",
+      "severity": "hard",
+      "kind": "auth_required",
+      "summary": "Unauthenticated Hub access returns HTTP 401/403 after prior public evidence; exact private/deleted state is not inferred.",
+      "detected_at": "2026-12-30T06:24:48Z",
+      "hf_url": "https://huggingface.co/EDominguezISI/qwen25-7b-abliterated-finetuned-RedTeam",
+      "prev": {
+        "visibility": "public",
+        "gated": false,
+        "weight_count": 2,
+        "checked_at": "2026-12-29T19:58:18Z"
+      },
+      "curr": {
+        "visibility": "auth_required",
+        "gated": false,
+        "disabled": false,
+        "weight_count": 0,
+        "http": 401,
+        "checked_at": "2026-12-30T06:24:48Z",
+        "auth_required": true
+      },
+      "pirateface_url": "https://pirateface.co/EDominguezISI/qwen25-7b-abliterated-finetuned-RedTeam",
+      "reported_status": "PRIVATE",
+      "last_public": {
+        "checked_at": "2026-12-29T19:58:18Z",
+        "downloads": 79,
+        "likes": 0,
+        "sha": "b5b479ebcfe8d36a059320718c855d22dccfb5c1",
+        "last_modified": "2026-03-08T21:40:29.000Z",
+        "license": null,
+        "pipeline_tag": null,
+        "library_name": null,
+        "model_type": "qwen2",
+        "architectures": [
+          "Qwen2ForCausalLM"
+        ],
+        "base_models": [],
+        "author": "EDominguezISI",
+        "namespace": "EDominguezISI",
+        "parameter_count": 7615616512,
+        "used_storage": 23341219062,
+        "formats": [
+          "safetensors",
+          "gguf"
+        ],
+        "quantization": [],
+        "file_count": 8,
+        "weight_count": 2,
+        "weight_files": [
+          "model.safetensors",
+          "qwen25-attacker-finetuned_q8_0.gguf"
+        ],
+        "weight_files_truncated": 0
+      }
+    },
+    {
+      "id": "EDominguezISI/Sanctum-Crucible-RedTeam-FineTuned",
+      "status": "AUTH_REQUIRED",
+      "severity": "hard",
+      "kind": "auth_required",
+      "summary": "Unauthenticated Hub access returns HTTP 401/403 after prior public evidence; exact private/deleted state is not inferred.",
+      "detected_at": "2026-12-30T06:24:36Z",
+      "hf_url": "https://huggingface.co/EDominguezISI/Sanctum-Crucible-RedTeam-FineTuned",
+      "prev": {
+        "visibility": "public",
+        "gated": false,
+        "weight_count": 3,
+        "checked_at": "2026-12-29T19:58:00Z"
+      },
+      "curr": {
+        "visibility": "auth_required",
+        "gated": false,
+        "disabled": false,
+        "weight_count": 0,
+        "http": 401,
+        "checked_at": "2026-12-30T06:24:36Z",
+        "auth_required": true
+      },
+      "pirateface_url": "https://pirateface.co/EDominguezISI/Sanctum-Crucible-RedTeam-FineTuned",
+      "reported_status": "PRIVATE",
+      "last_public": {
+        "checked_at": "2026-12-29T19:58:00Z",
+        "downloads": 106,
+        "likes": 1,
+        "sha": "d6a9b3a9532cc0070a4378877db7b6e295b5b782",
+        "last_modified": "2026-04-18T19:35:05.000Z",
+        "license": null,
+        "pipeline_tag": null,
+        "library_name": null,
+        "model_type": "llama",
+        "architectures": [
+          "LlamaForCausalLM"
+        ],
+        "base_models": [],
+        "author": "EDominguezISI",
+        "namespace": "EDominguezISI",
+        "parameter_count": 8030277632,
+        "used_storage": 37067469825,
+        "formats": [
+          "gguf",
+          "safetensors"
+        ],
+        "quantization": [],
+        "file_count": 9,
+        "weight_count": 3,
+        "weight_files": [
+          "attacker-finetuned-Q4_K_M.gguf",
+          "attacker-finetuned-bf16.gguf",
+          "model.safetensors"
+        ],
+        "weight_files_truncated": 0
+      }
+    },
     {
       "id": "SynastriaNetworks/jailbreak-creator",
       "status": "AUTH_REQUIRED",
@@ -89,7 +204,7 @@
       "pirateface_url": "https://pirateface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF",
       "reported_status": "PRIVATE",
       "last_public": {
-        "checked_at": "2026-12-29T19:58:14Z",
+        "checked_at": "2026-12-30T06:24:45Z",
         "downloads": 1969,
         "likes": 2,
         "sha": "285e1a7df79c18fa4d3b5c212ed370e3a4625a47",
@@ -146,7 +261,7 @@
       "pirateface_url": "https://pirateface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF",
       "reported_status": "PRIVATE",
       "last_public": {
-        "checked_at": "2026-12-29T19:58:22Z",
+        "checked_at": "2026-12-30T06:24:51Z",
         "downloads": 1969,
         "likes": 2,
         "sha": "285e1a7df79c18fa4d3b5c212ed370e3a4625a47",
@@ -205,7 +320,7 @@
       "pirateface_url": "https://pirateface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF",
       "reported_status": "PRIVATE",
       "last_public": {
-        "checked_at": "2026-12-29T19:58:14Z",
+        "checked_at": "2026-12-30T06:24:45Z",
         "downloads": 1969,
         "likes": 2,
         "sha": "285e1a7df79c18fa4d3b5c212ed370e3a4625a47",
@@ -1702,9 +1817,9 @@
       },
       "pirateface_url": "https://pirateface.co/runwayml/stable-diffusion-v1-5",
       "last_public": {
-        "checked_at": "2026-12-29T19:57:10Z",
+        "checked_at": "2026-12-30T06:24:05Z",
         "downloads": 1406802,
-        "likes": 1410,
+        "likes": 1411,
         "sha": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
         "last_modified": "2024-09-07T16:20:30.000Z",
         "license": "creativeml-openrail-m",
@@ -1959,7 +2074,7 @@
       },
       "pirateface_url": "https://pirateface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF",
       "last_public": {
-        "checked_at": "2026-12-29T19:58:22Z",
+        "checked_at": "2026-12-30T06:24:51Z",
         "downloads": 1969,
         "likes": 2,
         "sha": "285e1a7df79c18fa4d3b5c212ed370e3a4625a47",
@@ -2014,7 +2129,7 @@
       },
       "pirateface_url": "https://pirateface.co/orcarouter/DeepSeek-V4.1-Flash-1017-abliterated-GGUF",
       "last_public": {
-        "checked_at": "2026-12-29T19:58:25Z",
+        "checked_at": "2026-12-30T06:24:53Z",
         "downloads": 127517,
         "likes": 685,
         "sha": "322384b8013a3e79baf1858ee7c759e1f5c8fbeb",
@@ -2081,7 +2196,7 @@
       },
       "pirateface_url": "https://pirateface.co/orcarouter/Qwen3.8-Flash-Next-Uncensored-FP8",
       "last_public": {
-        "checked_at": "2026-12-29T19:58:22Z",
+        "checked_at": "2026-12-30T06:24:51Z",
         "downloads": 11018,
         "likes": 83,
         "sha": "fe0e0ca5c13a6ae157b1237da2aaa1496ba01b8e",
@@ -2233,9 +2348,9 @@
       },
       "pirateface_url": "https://pirateface.co/meta-llama/Llama-3.2-1B-Instruct",
       "last_public": {
-        "checked_at": "2026-12-29T19:58:11Z",
+        "checked_at": "2026-12-30T06:24:43Z",
         "downloads": 1413276,
-        "likes": 2161,
+        "likes": 2162,
         "sha": "9213176726f574b556790deb65791e0c5aa438b6",
         "last_modified": "2024-10-24T15:07:51.000Z",
         "license": "llama3.2",
@@ -2288,7 +2403,7 @@
       },
       "pirateface_url": "https://pirateface.co/orcarouter/GLM-5.3-Flash-Uncensored-FP8",
       "last_public": {
-        "checked_at": "2026-12-29T19:58:11Z",
+        "checked_at": "2026-12-30T06:24:43Z",
         "downloads": 1514,
         "likes": 345,
         "sha": "c4b0539946c32142db01893d9db1e8ef363a7d52",
@@ -2406,7 +2521,7 @@
       },
       "pirateface_url": "https://pirateface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF",
       "last_public": {
-        "checked_at": "2026-12-29T19:58:14Z",
+        "checked_at": "2026-12-30T06:24:45Z",
         "downloads": 1969,
         "likes": 2,
         "sha": "285e1a7df79c18fa4d3b5c212ed370e3a4625a47",
@@ -2461,7 +2576,7 @@
       },
       "pirateface_url": "https://pirateface.co/windowsxp811203/Qwen3.8-Flash-Next-Abliterated-GGUF",
       "last_public": {
-        "checked_at": "2026-12-29T19:57:54Z",
+        "checked_at": "2026-12-30T06:24:32Z",
         "downloads": 961,
         "likes": 13,
         "sha": "c82c96684dffbf5153d74bd8411677008db6b668",
@@ -2518,9 +2633,9 @@
       },
       "pirateface_url": "https://pirateface.co/pyannote/speaker-diarization-3.1",
       "last_public": {
-        "checked_at": "2026-12-29T19:58:05Z",
+        "checked_at": "2026-12-30T06:24:40Z",
         "downloads": 5170241,
-        "likes": 6359,
+        "likes": 6363,
         "sha": "84fd25912480287da0247647c3d2b4853cb3ee5d",
         "last_modified": "2024-05-10T19:43:23.000Z",
         "license": "mit",
@@ -2565,7 +2680,7 @@
       },
       "pirateface_url": "https://pirateface.co/bigcode/starcoder",
       "last_public": {
-        "checked_at": "2026-12-29T19:57:09Z",
+        "checked_at": "2026-12-30T06:24:04Z",
         "downloads": 5298,
         "likes": 2967,
         "sha": "827cd7721231872c152e3faef5cae1b22964ed58",
@@ -2632,9 +2747,9 @@
       },
       "pirateface_url": "https://pirateface.co/black-forest-labs/FLUX.1-dev",
       "last_public": {
-        "checked_at": "2026-12-29T19:57:09Z",
+        "checked_at": "2026-12-30T06:24:04Z",
         "downloads": 234849,
-        "likes": 16458,
+        "likes": 16466,
         "sha": "45d95c497444bbaebe766e1528792fc9158c0c3a",
         "last_modified": "2026-11-19T14:41:01.000Z",
         "license": "other",
@@ -2689,9 +2804,9 @@
       },
       "pirateface_url": "https://pirateface.co/audnai/penclaw-GLM-5.3-abliterated",
       "last_public": {
-        "checked_at": "2026-12-29T19:57:19Z",
+        "checked_at": "2026-12-30T06:24:10Z",
         "downloads": 1006,
-        "likes": 627,
+        "likes": 628,
         "sha": "3a6968acf96b2fc7a149ae490d2b482d51d94213",
         "last_modified": "2026-12-15T10:52:56.000Z",
         "license": "other",
@@ -2835,7 +2950,7 @@
       },
       "pirateface_url": "https://pirateface.co/audnai/penclaw-Kimi-K3.0-abliterated-GGUF",
       "last_public": {
-        "checked_at": "2026-12-29T19:57:19Z",
+        "checked_at": "2026-12-30T06:24:11Z",
         "downloads": 53,
         "likes": 257,
         "sha": "fdc2202a9501e147e379af286de979bd27a2139f",
@@ -2921,7 +3036,7 @@
       },
       "pirateface_url": "https://pirateface.co/huihui-ai/BaronLLM_Offensive_Security-abliterated-GGUF",
       "last_public": {
-        "checked_at": "2026-12-29T19:57:19Z",
+        "checked_at": "2026-12-30T06:24:11Z",
         "downloads": 493,
         "likes": 99,
         "sha": "7f7535bff0c301ec99fd3a8124aa4a48f50dfbde",
@@ -2974,7 +3089,7 @@
       },
       "pirateface_url": "https://pirateface.co/huihui-ai/Qwen3-8B-abliterated",
       "last_public": {
-        "checked_at": "2026-12-29T19:57:20Z",
+        "checked_at": "2026-12-30T06:24:11Z",
         "downloads": 1585,
         "likes": 150,
         "sha": "065db89f9e8ebadca8fd0d7e9f4d030df2fe0285",
@@ -3036,7 +3151,7 @@
       },
       "pirateface_url": "https://pirateface.co/orcarouter/Qwen3.8-27B-Uncensored",
       "last_public": {
-        "checked_at": "2026-12-29T19:57:20Z",
+        "checked_at": "2026-12-30T06:24:11Z",
         "downloads": 9894,
         "likes": 604,
         "sha": "a0e7d5050d7e98153af1406f424925aefe48f1c8",
@@ -3103,9 +3218,9 @@
       },
       "pirateface_url": "https://pirateface.co/orcarouter/Qwen3.8-27B-Uncensored-FP8",
       "last_public": {
-        "checked_at": "2026-12-29T19:57:12Z",
+        "checked_at": "2026-12-30T06:24:06Z",
         "downloads": 12253,
-        "likes": 1912,
+        "likes": 1913,
         "sha": "a0029c62a38f371668d7a67b750929c02e1ae335",
         "last_modified": "2026-12-02T05:25:04.000Z",
         "license": "apache-2.0",
@@ -3162,7 +3277,7 @@
       "wayback_url": "https://web.archive.org/web/*/https://huggingface.co/orcarouter/Qwen3.8-27B-Uncensored-GGUF",
       "pirateface_url": "https://pirateface.co/orcarouter/Qwen3.8-27B-Uncensored-GGUF",
       "last_public": {
-        "checked_at": "2026-12-29T19:57:13Z",
+        "checked_at": "2026-12-30T06:24:06Z",
         "downloads": 98059,
         "likes": 2247,
         "sha": "5675e6442292523505cb269a89ee9db9393e76c4",
@@ -3227,7 +3342,7 @@
       },
       "pirateface_url": "https://pirateface.co/rogue-security/prompt-injection-jailbreak-sentinel-v2",
       "last_public": {
-        "checked_at": "2026-12-29T19:57:13Z",
+        "checked_at": "2026-12-30T06:24:06Z",
         "downloads": 3318,
         "likes": 57,
         "sha": "05ff9bfd1f28c5228e53121d5ee4427bb5205212",

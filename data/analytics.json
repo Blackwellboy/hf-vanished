@@ -1,17 +1,17 @@
 {
   "schema": "hf-vanished.analytics.v1",
-  "generated_at": "2026-12-29T19:59:08Z",
+  "generated_at": "2026-12-30T06:25:11Z",
   "summary": {
-    "events": 63,
+    "events": 65,
     "restored": 2,
     "evidence_packets": 481,
     "sourced_reasons": 0,
     "unknown_reasons": 481,
     "known_reason_rate": 0.0,
-    "incident_clusters": 8
+    "incident_clusters": 9
   },
   "event_status": {
-    "AUTH_REQUIRED": 43,
+    "AUTH_REQUIRED": 45,
     "DELETED": 1,
     "DISABLED": 1,
     "GATED": 16,
@@ -31,7 +31,7 @@
     "2026-09": 32,
     "2026-10": 1,
     "2026-11": 5,
-    "2026-12": 7
+    "2026-12": 9
   },
   "top_event_owners": [
     {
@@ -65,6 +65,10 @@
     {
       "owner": "WizardLMTeam",
       "events": 3
+    },
+    {
+      "owner": "EDominguezISI",
+      "events": 2
     },
     {
       "owner": "Undi95",

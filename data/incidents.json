@@ -1,7 +1,31 @@
 {
   "schema": "hf-vanished.incidents.v1",
-  "generated_at": "2026-12-29T19:58:52Z",
+  "generated_at": "2026-12-30T06:25:05Z",
   "incidents": [
+    {
+      "id": "INC-729E290E34",
+      "start": "2026-12-29T19:58:22Z",
+      "end": "2026-12-30T06:24:48Z",
+      "models": [
+        "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF",
+        "EDominguezISI/Sanctum-Crucible-RedTeam-FineTuned",
+        "EDominguezISI/qwen25-7b-abliterated-finetuned-RedTeam"
+      ],
+      "signals": [
+        {
+          "type": "TEMPORAL_CLUSTER",
+          "count": 3,
+          "window_hours": 24
+        },
+        {
+          "type": "SAME_OWNER_CLUSTER",
+          "owner": "EDominguezISI",
+          "count": 2
+        }
+      ],
+      "interpretation": "CORRELATION_ONLY",
+      "note": "Signals describe timing/metadata correlation only; they do not establish coordination, motive, reporting campaigns, or government action."
+    },
     {
       "id": "INC-C359B80665",
       "start": "2026-12-18T05:22:24Z",
