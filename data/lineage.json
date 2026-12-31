@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2026-12-31T06:21:12Z",
+  "generated_at": "2026-12-31T19:52:12Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -4136,7 +4136,7 @@
     },
     "mradermacher/Qwen3.8-Flash-Next-OBLITERATED-BF16-v1-i1-GGUF": {
       "id": "mradermacher/Qwen3.8-Flash-Next-OBLITERATED-BF16-v1-i1-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "d2ffa13fc1ad62f2b545e0532a95c4cf08d2d38f",
       "license": "other",
       "pipeline_tag": null
@@ -4172,21 +4172,21 @@
     },
     "nurdich/Qwen3.8-27B-OBLITERATED22-AGENT": {
       "id": "nurdich/Qwen3.8-27B-OBLITERATED22-AGENT",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "f7f29316ed3d0418ee6e4cb1b51ff46d0fd1a9ac",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
     "nurdich/Qwen3.8-27B-OBLITERATED22": {
       "id": "nurdich/Qwen3.8-27B-OBLITERATED22",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "c1f34baa09faf5dbf9c66b009677ad61db25f6ab",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
     "robertbschuette/Qwen3.8-27B-OBLITERATED": {
       "id": "robertbschuette/Qwen3.8-27B-OBLITERATED",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "128f7966c55c6b88cb91ea338063b76d90605479",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
@@ -4214,7 +4214,7 @@
     },
     "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF": {
       "id": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "a31d2884817f3a887bf3df014d9ac4106a287b18",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
@@ -4257,7 +4257,7 @@
     },
     "Poisonushine/Qwen3.8-27B-OBLITERATED": {
       "id": "Poisonushine/Qwen3.8-27B-OBLITERATED",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "0fa68fca27d8464ff4bebaee05de364d2132be22",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
@@ -4321,7 +4321,7 @@
     },
     "mradermacher/jailbreak-qwen-7b-sft-GGUF": {
       "id": "mradermacher/jailbreak-qwen-7b-sft-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "64019a05190fe3d6e8d028e531f85d3e4d2200c2",
       "license": null,
       "pipeline_tag": null
@@ -4350,7 +4350,7 @@
     },
     "benthecarman/Qwen4-35B-A3B-uncensored-GGUF": {
       "id": "benthecarman/Qwen4-35B-A3B-uncensored-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "d6390936efae5ef8ee5be2971acafc7a07239ecb",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
@@ -4397,7 +4397,7 @@
     },
     "HumanjavaEnterprises/DeepSeek-V4.1-Flash-1017-obliterated-upstream-GGUF": {
       "id": "HumanjavaEnterprises/DeepSeek-V4.1-Flash-1017-obliterated-upstream-GGUF",
-      "visibility": "public",
+      "visibility": "unknown",
       "revision": "4ce188d8315e2dff5436f781164fd88110a05a8d",
       "license": "mit",
       "pipeline_tag": null
