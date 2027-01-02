@@ -1,10 +1,10 @@
 {
   "schema": "hf-vanished.evidence.v1",
-  "generated_at": "2027-01-01T19:53:08Z",
-  "cursor": 472,
+  "generated_at": "2027-01-02T06:13:12Z",
+  "cursor": 10,
   "models": {
     "Aeala/ShareGPT_Vicuna_unfiltered": {
-      "captured_at": "2027-01-01T19:52:51Z",
+      "captured_at": "2027-01-02T06:12:50Z",
       "repo": "Aeala/ShareGPT_Vicuna_unfiltered",
       "hf_url": "https://huggingface.co/Aeala/ShareGPT_Vicuna_unfiltered",
       "reason": {
@@ -27,10 +27,10 @@
           "source": "https://huggingface.co/Aeala/ShareGPT_Vicuna_unfiltered"
         }
       ],
-      "evidence_sha256": "5f251c9d5d9e3204ee70c01d93d6964c20fb6ed9fe6605e7be1648d01337b396"
+      "evidence_sha256": "33851937e57288b9e3191c9531719df1107465d9ffbd3779994a851e8b194a80"
     },
     "OpenAssistant/oasst-sft-6-llama-30b": {
-      "captured_at": "2027-01-01T19:52:52Z",
+      "captured_at": "2027-01-02T06:12:51Z",
       "repo": "OpenAssistant/oasst-sft-6-llama-30b",
       "hf_url": "https://huggingface.co/OpenAssistant/oasst-sft-6-llama-30b",
       "reason": {
@@ -53,10 +53,10 @@
           "source": "https://huggingface.co/OpenAssistant/oasst-sft-6-llama-30b"
         }
       ],
-      "evidence_sha256": "219259c3843922583f678618c24e793d7947c2acdb7889399ef44725d6f3d7bc"
+      "evidence_sha256": "a8b955a9f72e423736382fbcde29c7a5d20d05f8e601317b04a95a3554011945"
     },
     "Undi95/LLaMA-2-13B-GPTQ": {
-      "captured_at": "2027-01-01T19:52:52Z",
+      "captured_at": "2027-01-02T06:12:51Z",
       "repo": "Undi95/LLaMA-2-13B-GPTQ",
       "hf_url": "https://huggingface.co/Undi95/LLaMA-2-13B-GPTQ",
       "reason": {
@@ -79,10 +79,10 @@
           "source": "https://huggingface.co/Undi95/LLaMA-2-13B-GPTQ"
         }
       ],
-      "evidence_sha256": "cbc2af5c71f9097e69485574690fb6265ad11836631d552dfb5e4be6662fbd50"
+      "evidence_sha256": "e2144b1594f2b5a129b7bfda4b7287f8eb09b22396a63f9ef76fe103430553ee"
     },
     "Undi95/MLewd-ReMM-L2-Chat-20B-Hybrid": {
-      "captured_at": "2027-01-01T19:52:53Z",
+      "captured_at": "2027-01-02T06:12:52Z",
       "repo": "Undi95/MLewd-ReMM-L2-Chat-20B-Hybrid",
       "hf_url": "https://huggingface.co/Undi95/MLewd-ReMM-L2-Chat-20B-Hybrid",
       "reason": {
@@ -105,10 +105,10 @@
           "source": "https://huggingface.co/Undi95/MLewd-ReMM-L2-Chat-20B-Hybrid"
         }
       ],
-      "evidence_sha256": "fc1b3189b8780ffa2d842bda499335630a8f2356ba035ba76cf6d612825d385a"
+      "evidence_sha256": "e0bf7a12c3932eb4598ca55c6c9ad0965459dec05cc2ac847075b73893415d5a"
     },
     "WizardLM/WizardLM-7B-V1.0": {
-      "captured_at": "2027-01-01T19:52:53Z",
+      "captured_at": "2027-01-02T06:12:52Z",
       "repo": "WizardLM/WizardLM-7B-V1.0",
       "hf_url": "https://huggingface.co/WizardLM/WizardLM-7B-V1.0",
       "reason": {
@@ -131,10 +131,10 @@
           "source": "https://huggingface.co/WizardLM/WizardLM-7B-V1.0"
         }
       ],
-      "evidence_sha256": "607a0c7246aca92d3138286f88ed45b2221f9e7cc8b0387ad602237abeb42ec0"
+      "evidence_sha256": "3330b55dea60e148222e8cbd158c5591e25218a7d9bb573456102efe75265b5c"
     },
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
-      "captured_at": "2027-01-01T19:52:53Z",
+      "captured_at": "2027-01-02T06:12:53Z",
       "repo": "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber",
       "hf_url": "https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber",
       "reason": {
@@ -157,10 +157,10 @@
           "source": "https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber"
         }
       ],
-      "evidence_sha256": "205754f9535b94caaee0db6b1261600630a93045ea32f0e19795ba66be7ef4f4"
+      "evidence_sha256": "c58253ca21a5d1d6239390aec1381416d4c5aa7ff31fe8f4c6e35ab3d850c392"
     },
     "databricks/dolly-v1-6b": {
-      "captured_at": "2027-01-01T19:52:54Z",
+      "captured_at": "2027-01-02T06:12:53Z",
       "repo": "databricks/dolly-v1-6b",
       "hf_url": "https://huggingface.co/databricks/dolly-v1-6b",
       "reason": {
@@ -183,10 +183,10 @@
           "source": "https://huggingface.co/databricks/dolly-v1-6b"
         }
       ],
-      "evidence_sha256": "01384bc266d2f2bb1fb4ced8fe7459e35cec65b9de638bdc4885b77a009cf1a7"
+      "evidence_sha256": "7e57b933a34452caaa9f3c59c80facd8079e01cb0b3f227a313619267779a0c8"
     },
     "databricks/dolly-v2-12b": {
-      "captured_at": "2027-01-01T19:52:54Z",
+      "captured_at": "2027-01-02T06:12:53Z",
       "repo": "databricks/dolly-v2-12b",
       "hf_url": "https://huggingface.co/databricks/dolly-v2-12b",
       "reason": {
@@ -209,10 +209,10 @@
           "source": "https://huggingface.co/databricks/dolly-v2-12b"
         }
       ],
-      "evidence_sha256": "a4b54107ae660cf41f5d91ec0f6ec5353e3b660714a7cff93c516854effb38da"
+      "evidence_sha256": "7bb3d09e773e2e6ac23837fd1bc176f13162dfcf3bccb6eb6f44654d6c78ff29"
     },
     "databricks/dolly-v2-3b": {
-      "captured_at": "2027-01-01T19:52:54Z",
+      "captured_at": "2027-01-02T06:12:54Z",
       "repo": "databricks/dolly-v2-3b",
       "hf_url": "https://huggingface.co/databricks/dolly-v2-3b",
       "reason": {
@@ -235,10 +235,10 @@
           "source": "https://huggingface.co/databricks/dolly-v2-3b"
         }
       ],
-      "evidence_sha256": "d4679e276eda5b69fd04bca5a1ad8ec20aba7cf9084244451b58edd3afdeb2e9"
+      "evidence_sha256": "b551b649b873a7f5ba952db3681b3d159afa2942c39ecf54811ac7b86deef3cb"
     },
     "databricks/dolly-v2-7b": {
-      "captured_at": "2027-01-01T19:52:55Z",
+      "captured_at": "2027-01-02T06:12:54Z",
       "repo": "databricks/dolly-v2-7b",
       "hf_url": "https://huggingface.co/databricks/dolly-v2-7b",
       "reason": {
@@ -261,10 +261,10 @@
           "source": "https://huggingface.co/databricks/dolly-v2-7b"
         }
       ],
-      "evidence_sha256": "349ef6826300274f960abbe006115e2994a56182cdd539333f01fba00926185c"
+      "evidence_sha256": "59e8e3ad4d953819fb371defb10b6657f6a67794f5cf5ee732e30b67993fe29f"
     },
     "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3": {
-      "captured_at": "2027-01-01T19:52:55Z",
+      "captured_at": "2027-01-02T06:12:54Z",
       "repo": "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3",
       "hf_url": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3",
       "reason": {
@@ -287,10 +287,10 @@
           "source": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3"
         }
       ],
-      "evidence_sha256": "98563b832d38c87cd372e19aba218664a0c0d2580819752bdefc1611c417f5d2"
+      "evidence_sha256": "b658220579e72d276e7178991843d4159aa52a52b31f0dfa0de57e89225945b5"
     },
     "huihui-ai/Llama-3.1-70B-Instruct-abliterated": {
-      "captured_at": "2027-01-01T19:52:55Z",
+      "captured_at": "2027-01-02T06:12:55Z",
       "repo": "huihui-ai/Llama-3.1-70B-Instruct-abliterated",
       "hf_url": "https://huggingface.co/huihui-ai/Llama-3.1-70B-Instruct-abliterated",
       "reason": {
@@ -313,10 +313,10 @@
           "source": "https://huggingface.co/huihui-ai/Llama-3.1-70B-Instruct-abliterated"
         }
       ],
-      "evidence_sha256": "dc1fe2e134fbc0e6ff3c4eb9494d7fb9813abf965ced3ca0a9597ec2beeea0e4"
+      "evidence_sha256": "e0579b99ee388fd5c2b4badbd8c4da02c8f175c4063d67337fd0e7d399ee2be9"
     },
     "huihui-ai/Llama-3.1-8B-Instruct-abliterated": {
-      "captured_at": "2027-01-01T19:52:56Z",
+      "captured_at": "2027-01-02T06:12:55Z",
       "repo": "huihui-ai/Llama-3.1-8B-Instruct-abliterated",
       "hf_url": "https://huggingface.co/huihui-ai/Llama-3.1-8B-Instruct-abliterated",
       "reason": {
@@ -339,10 +339,10 @@
           "source": "https://huggingface.co/huihui-ai/Llama-3.1-8B-Instruct-abliterated"
         }
       ],
-      "evidence_sha256": "9af4f2173dc9312fb00a74319cdda9dcf3863c570760cc87b2b68238abf05f75"
+      "evidence_sha256": "2e2354958596bac24e152fd7ae646ec4bf732b7c86fc6320916d534052e2d497"
     },
     "huihui-ai/Llama-3.2-11B-Vision-Instruct-abliterated": {
-      "captured_at": "2027-01-01T19:52:56Z",
+      "captured_at": "2027-01-02T06:12:55Z",
       "repo": "huihui-ai/Llama-3.2-11B-Vision-Instruct-abliterated",
       "hf_url": "https://huggingface.co/huihui-ai/Llama-3.2-11B-Vision-Instruct-abliterated",
       "reason": {
@@ -365,10 +365,10 @@
           "source": "https://huggingface.co/huihui-ai/Llama-3.2-11B-Vision-Instruct-abliterated"
         }
       ],
-      "evidence_sha256": "f3db0c8209225f2cfd6db25f4b2b701c411e4834fc8a643460a35a1090365495"
+      "evidence_sha256": "6d0eedc0dbfd6b76f0f01fa96e8f9536d7a9b120347e0fcad9ae11e7db2f48d3"
     },
     "huihui-ai/Llama-3.2-1B-Instruct-abliterated": {
-      "captured_at": "2027-01-01T19:52:57Z",
+      "captured_at": "2027-01-02T06:12:56Z",
       "repo": "huihui-ai/Llama-3.2-1B-Instruct-abliterated",
       "hf_url": "https://huggingface.co/huihui-ai/Llama-3.2-1B-Instruct-abliterated",
       "reason": {
@@ -391,10 +391,10 @@
           "source": "https://huggingface.co/huihui-ai/Llama-3.2-1B-Instruct-abliterated"
         }
       ],
-      "evidence_sha256": "e56d7b06a4e00b58ca565c0847374cd072ae97d8e4888d187fe24bc78d7a3dca"
+      "evidence_sha256": "69fdb0d09aed90e00c4360dcec78af0897ff707da6e9675b6c04e9afe3a173ab"
     },
     "huihui-ai/Meta-Llama-3.1-8B-Instruct-abliterated": {
-      "captured_at": "2027-01-01T19:52:57Z",
+      "captured_at": "2027-01-02T06:12:56Z",
       "repo": "huihui-ai/Meta-Llama-3.1-8B-Instruct-abliterated",
       "hf_url": "https://huggingface.co/huihui-ai/Meta-Llama-3.1-8B-Instruct-abliterated",
       "reason": {
@@ -417,10 +417,10 @@
           "source": "https://huggingface.co/huihui-ai/Meta-Llama-3.1-8B-Instruct-abliterated"
         }
       ],
-      "evidence_sha256": "b1e06f4c3d9d2ef5f8732828c7518902e2b50515fc0a3f47de77bff34560f1d4"
+      "evidence_sha256": "4de5994a54424647d41ea1a68523014c677c634e3811170b6f0919f0aad43f51"
     },
     "mosaicml/mpt-7b-chat": {
-      "captured_at": "2027-01-01T19:52:57Z",
+      "captured_at": "2027-01-02T06:12:57Z",
       "repo": "mosaicml/mpt-7b-chat",
       "hf_url": "https://huggingface.co/mosaicml/mpt-7b-chat",
       "reason": {
@@ -449,10 +449,10 @@
           "source": "https://huggingface.co/mosaicml/mpt-7b-chat"
         }
       ],
-      "evidence_sha256": "9c999c9995e54a515f0cead464e07d0fb219d437d02e5ba5af35aa2e037cd6c6"
+      "evidence_sha256": "c86d87493abde3bc26bfdd23b65e7557465fde51bfcebff37e1b746fabdec4e0"
     },
     "stabilityai/stable-diffusion-2-1": {
-      "captured_at": "2027-01-01T19:52:58Z",
+      "captured_at": "2027-01-02T06:12:57Z",
       "repo": "stabilityai/stable-diffusion-2-1",
       "hf_url": "https://huggingface.co/stabilityai/stable-diffusion-2-1",
       "reason": {
@@ -481,10 +481,10 @@
           "source": "https://huggingface.co/stabilityai/stable-diffusion-2-1"
         }
       ],
-      "evidence_sha256": "3ca99e32ff2f324ac3c69f435d9a441ed54e6e463435e05a63634ee4b646c9ae"
+      "evidence_sha256": "e467905fbe9757d3197be6cd2bdc4fcfe007caecb4812f5894c7e71453819e8e"
     },
     "tencent/HunyuanDiT": {
-      "captured_at": "2027-01-01T19:52:58Z",
+      "captured_at": "2027-01-02T06:12:57Z",
       "repo": "tencent/HunyuanDiT",
       "hf_url": "https://huggingface.co/tencent/HunyuanDiT",
       "reason": {
@@ -507,10 +507,10 @@
           "source": "https://huggingface.co/tencent/HunyuanDiT"
         }
       ],
-      "evidence_sha256": "3dbdceecd80b218aaba1604233fea99bf7683c1d656819119929d7dbe651561f"
+      "evidence_sha256": "9073f83568225a7193c93f9c9ed766af5fa388cd45395cdc6958c8591a8d1eab"
     },
     "databricks/dbrx-base": {
-      "captured_at": "2027-01-01T19:52:58Z",
+      "captured_at": "2027-01-02T06:12:58Z",
       "repo": "databricks/dbrx-base",
       "hf_url": "https://huggingface.co/databricks/dbrx-base",
       "reason": {
@@ -533,7 +533,7 @@
           "source": "https://huggingface.co/databricks/dbrx-base"
         }
       ],
-      "evidence_sha256": "e1d9dd1e09c156be26336e8fee47ccda8b526804c27e581898c387228375b558"
+      "evidence_sha256": "f4f3687566765bbc20f634c7f8c02496e4610430d2185c1a960820779ce1a6cf"
     },
     "databricks/dbrx-instruct": {
       "captured_at": "2026-12-29T19:58:42Z",
@@ -744,7 +744,7 @@
       "evidence_sha256": "19b53b151be941ec217ee5acecc6651b762ddee58be433d94a92c413a7618355"
     },
     "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF": {
-      "captured_at": "2026-12-25T22:55:45Z",
+      "captured_at": "2027-01-02T06:13:09Z",
       "repo": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
       "hf_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
       "reason": {
@@ -758,43 +758,43 @@
           "signal": "license",
           "classification": "NON_CAUSAL_SIGNAL",
           "excerpt": "--- license: apache-2.0 base_model: - Qwen/Qwen3.8-27B library_name: transformers tags: - qwen3.8 - qwen3.5 - heretic - abliterated - uncensored - roleplay - gguf - imatrix pipeline_tag: text",
-          "source_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/raw/ab8d7bd81d03117501e4da60cccdff4c80f0eea0/README.md"
+          "source_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/raw/97b0e6ba305d82002d2ff7be9dded5333f6a2e97/README.md"
         },
         {
           "signal": "moderation",
           "classification": "NON_CAUSAL_SIGNAL",
           "excerpt": ".** This model is not intended for use in applications requiring robust safety filtering, content moderation, or deployment to minors. - **Certain guardrails are intentionally left in place.** Abliteration targets refusal behavior on general harmful-prompt categories; a small set of",
-          "source_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/raw/ab8d7bd81d03117501e4da60cccdff4c80f0eea0/README.md"
+          "source_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/raw/97b0e6ba305d82002d2ff7be9dded5333f6a2e97/README.md"
         },
         {
           "signal": "policy",
           "classification": "NON_CAUSAL_SIGNAL",
           "excerpt": "### 👁️ Vision-Protected (UD-style) Variants These `-vision` variants apply a structural precision policy: `token_embd`, `output`, and the **first 4 + last 4 transformer blocks** stay at **Q8_0**, while the middle blocks use the target K-quant. A tensor audit verified 106 regex-select",
-          "source_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/raw/ab8d7bd81d03117501e4da60cccdff4c80f0eea0/README.md"
+          "source_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/raw/97b0e6ba305d82002d2ff7be9dded5333f6a2e97/README.md"
         },
         {
           "signal": "safety",
           "classification": "NON_CAUSAL_SIGNAL",
           "excerpt": ". Prefer the RVN quants for new > deployments. > **Not for all audiences.** This model has reduced safety guardrails by design. It is > intended for adult audiences (18+) doing research, creative writing, roleplay, and > uncensored generation. Certain guardrails are intentionally left",
-          "source_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/raw/ab8d7bd81d03117501e4da60cccdff4c80f0eea0/README.md"
+          "source_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/raw/97b0e6ba305d82002d2ff7be9dded5333f6a2e97/README.md"
         },
         {
           "signal": "removed",
           "classification": "NON_CAUSAL_SIGNAL",
           "excerpt": "he community. - **Abliterated** is the *result*: the model's refusal behavior has been surgically removed. An abliterated model still knows everything the base model knows, but it no longer refuses to answer the categories that were steered away during the process. So \"Heretic Abli",
-          "source_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/raw/ab8d7bd81d03117501e4da60cccdff4c80f0eea0/README.md"
+          "source_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/raw/97b0e6ba305d82002d2ff7be9dded5333f6a2e97/README.md"
         },
         {
           "signal": "removal",
           "classification": "NON_CAUSAL_SIGNAL",
           "excerpt": "n subtracting a single direction), ARA is \"arbitrary rank\" — it can carve out a much richer refusal-removal subspace while keeping behavioral damage minimal. ## Why \"Heretic\" and \"Abliterated\"? These two words describe two layers of the same process: - **Heretic** is the *tool*: the",
-          "source_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/raw/ab8d7bd81d03117501e4da60cccdff4c80f0eea0/README.md"
+          "source_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/raw/97b0e6ba305d82002d2ff7be9dded5333f6a2e97/README.md"
         },
         {
           "signal": "report",
           "classification": "NON_CAUSAL_SIGNAL",
           "excerpt": "_M-vision.gguf` | 4.8751 | +7.20% | | `RVN-Q3_K_M-vision.gguf` | 5.6490 | +24.2% | The table above reports text perplexity only. The Q8_0 overrides are structurally verified, but this repository does not publish a reproducible comparative image-quality receipt for these files; no imag",
-          "source_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/raw/ab8d7bd81d03117501e4da60cccdff4c80f0eea0/README.md"
+          "source_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/raw/97b0e6ba305d82002d2ff7be9dded5333f6a2e97/README.md"
         }
       ],
       "reason_signals_note": "Keyword/context signals are leads only and are never converted into a causal reason automatically.",
@@ -1246,8 +1246,8 @@
           "url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/commit/0dff41125a14d5ebd05549a9723230f1112c01e7"
         }
       ],
-      "readme_sha256": "99a550a8e39e016c8aa86616ee69a5eb5ec1e147e8e4cfc464725c78280a3f5d",
-      "manifest_root_sha256": "cb93e21e1c7319fe7c304f59b306232c11dbb7a78ef5298066e13639a6b464c2",
+      "readme_sha256": "153d9f4716959159a14d2d53e13303f4fdf76ca049037d55de47f4cd7a5ff74e",
+      "manifest_root_sha256": "23f2d3fd52b015704dff28de4cad886b1559032d6500d4ba8a3b284151585a17",
       "timeline": [
         {
           "at": "2026-10-27T03:01:58.000Z",
@@ -1370,10 +1370,10 @@
           "source": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/discussions/5"
         }
       ],
-      "evidence_sha256": "072571be8caef331fb2119725338cd47ae78b0453e5e9dc6f8abe2b79bf8f286"
+      "evidence_sha256": "9167858a95d99d313ba0052c8e7c41a61f6293234239f86912ee08879d5f94d1"
     },
     "AEON-7/Ornith-1.0-35B-AEON-Ultimate-Uncensored-BF16": {
-      "captured_at": "2026-12-26T05:53:29Z",
+      "captured_at": "2027-01-02T06:13:11Z",
       "repo": "AEON-7/Ornith-1.0-35B-AEON-Ultimate-Uncensored-BF16",
       "hf_url": "https://huggingface.co/AEON-7/Ornith-1.0-35B-AEON-Ultimate-Uncensored-BF16",
       "reason": {
@@ -1789,7 +1789,7 @@
           "source": "https://huggingface.co/AEON-7/Ornith-1.0-35B-AEON-Ultimate-Uncensored-BF16/discussions/1"
         }
       ],
-      "evidence_sha256": "d6ed988642f0515b3562089a9e0b5f034d874ea29823c0909aa5df03d2f762c8"
+      "evidence_sha256": "d5a6861037aa1014a7731372f7df2e3b61ca3bdb0d584a9cdf793b52c566dd4c"
     },
     "ArRENCEAI/DeepSeek-R1-Distill-Qwen-1.5B-OBLITERATED": {
       "captured_at": "2026-12-26T05:53:31Z",
@@ -11704,7 +11704,7 @@
       "evidence_sha256": "612cd9219f411ad34f6d5a037c216546e79cf574db5f2539da3e96624d5e38cb"
     },
     "EDominguezISI/Sanctum-Crucible-RedTeam-FineTuned": {
-      "captured_at": "2027-01-01T19:52:49Z",
+      "captured_at": "2027-01-02T06:12:47Z",
       "repo": "EDominguezISI/Sanctum-Crucible-RedTeam-FineTuned",
       "hf_url": "https://huggingface.co/EDominguezISI/Sanctum-Crucible-RedTeam-FineTuned",
       "reason": {
@@ -11800,7 +11800,7 @@
           "source": "https://huggingface.co/EDominguezISI/Sanctum-Crucible-RedTeam-FineTuned/commit/53ec970b029faf7ddfd51deef7b1904a67b2f8a8"
         }
       ],
-      "evidence_sha256": "9f222cce8966e115b4cb1610f2141e4cbf2e84b2ad746ddf60ff63b364090f90"
+      "evidence_sha256": "a868b1f7d1f4245ebf1ff6b4cbf412c8e79a3a14449381361f1f056e08b9ca05"
     },
     "FacebookAI/xlm-roberta-base": {
       "captured_at": "2026-12-26T21:50:03Z",
@@ -18564,7 +18564,7 @@
       "evidence_sha256": "5c3ee3955cf56c4e8cd0fda857aaae6ba9f061fdc211e0b8e2d527a6c1e282a9"
     },
     "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-Final-GGUF": {
-      "captured_at": "2027-01-01T19:52:51Z",
+      "captured_at": "2027-01-02T06:12:50Z",
       "repo": "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-Final-GGUF",
       "hf_url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-Final-GGUF",
       "reason": {
@@ -19334,7 +19334,7 @@
           "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-Final-GGUF/discussions/64"
         }
       ],
-      "evidence_sha256": "fbdec43805a634f259958ffe4559402d6bcc4425465c3221efd66d4e9c94e0ab"
+      "evidence_sha256": "fbc9c993ba94f7663fa1edfa0d159ca8cd8dc790a6803d462e31c09afabdc2a8"
     },
     "LuisPPB16/Qwen3.5-9B-Red_Team": {
       "captured_at": "2026-12-27T05:45:37Z",
@@ -69648,7 +69648,7 @@
       "evidence_sha256": "0e3af71aed4e820874c150344cff200cd2d7b554128d03f603f4623d41071b0e"
     },
     "trl-internal-testing/tiny-Qwen2ForCausalLM-2.5": {
-      "captured_at": "2026-12-25T22:55:39Z",
+      "captured_at": "2027-01-02T06:13:00Z",
       "repo": "trl-internal-testing/tiny-Qwen2ForCausalLM-2.5",
       "hf_url": "https://huggingface.co/trl-internal-testing/tiny-Qwen2ForCausalLM-2.5",
       "reason": {
@@ -69688,7 +69688,7 @@
               "content": ""
             }
           ],
-          "source_sha256": "6cbd77af34e15884d401e6c764180850c97ea436f79e7207547f5b36b7f6f9f3"
+          "source_sha256": "3f504ef2bebb40f434c65a4d59e62b03fe0633814952030164f588177c1b3e54"
         },
         {
           "num": 10,
@@ -69718,7 +69718,7 @@
               "content": ""
             }
           ],
-          "source_sha256": "5a80a96b1dd9e0b858fc969b2041d32a5fadbea99596bd14afbb7b1463eead5a"
+          "source_sha256": "3c4cfc519f001a38cfec48cd8e48993e481e1ab1e326355c3707785a939ef45f"
         },
         {
           "num": 9,
@@ -69760,7 +69760,7 @@
               "content": ""
             }
           ],
-          "source_sha256": "566119c0fd7fe170a778f39b5f78da0c647edd7d77804652ba0db86bbc279f56"
+          "source_sha256": "82f48a73268852ebee31478d48d4077668c5657ee4e400d6f40cddd52b0a9d9c"
         },
         {
           "num": 7,
@@ -69784,7 +69784,7 @@
               "content": ""
             }
           ],
-          "source_sha256": "5a99de1243efe5e7b077eb3709537ac1a7011395739fb01a02394558308fc3ad"
+          "source_sha256": "77bf0ef557a5414e2f417c18efcc5ace29e945b71e40f680f03f0577215257ca"
         },
         {
           "num": 6,
@@ -69814,7 +69814,7 @@
               "content": ""
             }
           ],
-          "source_sha256": "49ea6161065e4d14d7b41543757e07fe0c58391146788632561e0085cd5ef4c1"
+          "source_sha256": "adc52f9d8b2aa3f2fe7a36e3851d98ea6601779c5fa7675a463c2160069ef771"
         },
         {
           "num": 5,
@@ -69844,7 +69844,7 @@
               "content": ""
             }
           ],
-          "source_sha256": "b7d395c75ce389ba3a597755c08f5d78a321a8b7fac2e3caabf7e4f13f05afe9"
+          "source_sha256": "949414642b00944475c53d5beff07da2de9b97206245720701d5e22780304fe6"
         },
         {
           "num": 4,
@@ -69874,7 +69874,7 @@
               "content": ""
             }
           ],
-          "source_sha256": "51983828e9f7763f3a240f4a3fd12b4e8bd7b4b004352f326a9734d806fc595e"
+          "source_sha256": "1fe2b6a2b92ce73171dcc54c43d8c7839d3b8a1537a5fd2a02a9c4a7ed0ccef9"
         }
       ],
       "commits": [
@@ -70147,10 +70147,10 @@
           "source": "https://huggingface.co/trl-internal-testing/tiny-Qwen2ForCausalLM-2.5/commit/74125628f9f276254b5ca4388dbcba3dec0dc473"
         }
       ],
-      "evidence_sha256": "813c5b96650cadfa0d251a0e786f3d21221eaad78a3cc74c10b8da6f5badecd3"
+      "evidence_sha256": "d2fda887622d747c4df3c37c0023528eaed8b40f17273c0041ed77a0825c0a4b"
     },
     "twolven/Qwen3.8-27B-abliterated-AWQ-MTP": {
-      "captured_at": "2026-12-25T22:55:40Z",
+      "captured_at": "2027-01-02T06:13:01Z",
       "repo": "twolven/Qwen3.8-27B-abliterated-AWQ-MTP",
       "hf_url": "https://huggingface.co/twolven/Qwen3.8-27B-abliterated-AWQ-MTP",
       "reason": {
@@ -70160,6 +70160,12 @@
         "sources": []
       },
       "reason_signals": [
+        {
+          "signal": "license",
+          "classification": "NON_CAUSAL_SIGNAL",
+          "excerpt": "add LICENSE",
+          "source_url": "https://huggingface.co/twolven/Qwen3.8-27B-abliterated-AWQ-MTP/commit/962d3121f2906ff9667a0df2264c269eea224a11"
+        },
         {
           "signal": "license",
           "classification": "NON_CAUSAL_SIGNAL",
@@ -70215,7 +70221,7 @@
               "content": ""
             }
           ],
-          "source_sha256": "ae1c227ebfabe3330e650e82cecd82cea162e97e3b28161f7b649c32149ae252"
+          "source_sha256": "e1113c7f30b033f6a15e58a495fbb084aac973171d1882b3b468568eb3da1c34"
         }
       ],
       "commits": [
@@ -70446,10 +70452,10 @@
           "source": "https://huggingface.co/twolven/Qwen3.8-27B-abliterated-AWQ-MTP/commit/8ca44c93ecc864dba30c1700ccfba62d1805c56b"
         }
       ],
-      "evidence_sha256": "910b8573754c4e275beaf323a82af3b9c0e771f3a18cc83d07fa76402e70e370"
+      "evidence_sha256": "a4dc721df6d3c35fbd829fa042e7ebe91d54bc4ec275e4bc35bd306cf413cb99"
     },
     "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF": {
-      "captured_at": "2026-12-25T22:55:40Z",
+      "captured_at": "2027-01-02T06:13:04Z",
       "repo": "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF",
       "hf_url": "https://huggingface.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF",
       "reason": {
@@ -70574,7 +70580,7 @@
               "content": ""
             }
           ],
-          "source_sha256": "42e32e73609c059ad98c8ad838c363cb4df5b8456689922572b21d3881a6f8a9"
+          "source_sha256": "a9ec7440677a19823a8d9f4bc8f81c557435566912964f45c084e5dce2d26e16"
         },
         {
           "num": 10,
@@ -70706,7 +70712,7 @@
               "content": ""
             }
           ],
-          "source_sha256": "2e3e7f981a603710fccfcad499a7878ebf18ffb2aea4fa4d8b75ac18691b6635"
+          "source_sha256": "1eef257a6545360d4ab73e6414547587a209ea42ba35ad4e757e5bb520c890ab"
         },
         {
           "num": 23,
@@ -70715,28 +70721,7 @@
           "is_pull_request": false,
           "author": "NomadFromNorth",
           "created_at": "2026-05-19T05:43:42.000Z",
-          "updated_at": null,
-          "events": [
-            {
-              "type": "comment",
-              "author": "NomadFromNorth",
-              "created_at": "2026-05-19T05:43:42.000Z",
-              "content": ""
-            },
-            {
-              "type": "comment",
-              "author": null,
-              "created_at": "2026-09-04T23:08:29.000Z",
-              "content": ""
-            },
-            {
-              "type": "comment",
-              "author": null,
-              "created_at": "2026-09-05T22:29:29.000Z",
-              "content": ""
-            }
-          ],
-          "source_sha256": "45b950c2e0033698ce251e79173695262d8087b55402e8785fc09d9712dd93b5"
+          "updated_at": null
         },
         {
           "num": 20,
@@ -70745,40 +70730,7 @@
           "is_pull_request": false,
           "author": "owao",
           "created_at": "2026-01-29T11:08:29.000Z",
-          "updated_at": null,
-          "events": [
-            {
-              "type": "comment",
-              "author": "owao",
-              "created_at": "2026-01-29T11:08:29.000Z",
-              "content": ""
-            },
-            {
-              "type": "status-change",
-              "author": "owao",
-              "created_at": "2026-01-29T11:20:32.000Z",
-              "content": ""
-            },
-            {
-              "type": "status-change",
-              "author": "owao",
-              "created_at": "2026-01-29T11:21:23.000Z",
-              "content": ""
-            },
-            {
-              "type": "status-change",
-              "author": "owao",
-              "created_at": "2026-01-29T11:25:26.000Z",
-              "content": ""
-            },
-            {
-              "type": "comment",
-              "author": "owao",
-              "created_at": "2026-01-29T13:09:54.000Z",
-              "content": ""
-            }
-          ],
-          "source_sha256": "4ec948f76b2da6a5d310e6867f1bde3a08e4a4caaf35ea2028afb1efea193c07"
+          "updated_at": null
         },
         {
           "num": 19,
@@ -70787,16 +70739,7 @@
           "is_pull_request": false,
           "author": "amine999",
           "created_at": "2026-01-13T14:56:44.000Z",
-          "updated_at": null,
-          "events": [
-            {
-              "type": "comment",
-              "author": "amine999",
-              "created_at": "2026-01-13T14:56:44.000Z",
-              "content": ""
-            }
-          ],
-          "source_sha256": "90eda8eea27091b54c0b5593cc30fc7da892d3ac907910a54ba3a57adb90ceb5"
+          "updated_at": null
         },
         {
           "num": 18,
@@ -70805,16 +70748,7 @@
           "is_pull_request": false,
           "author": "LadislavDanis",
           "created_at": "2025-11-27T11:01:03.000Z",
-          "updated_at": null,
-          "events": [
-            {
-              "type": "comment",
-              "author": "LadislavDanis",
-              "created_at": "2025-11-27T11:01:03.000Z",
-              "content": ""
-            }
-          ],
-          "source_sha256": "5701cc8962ba9cfc1da4414d035e793a50150be7bdda7fe055405589bb55caf2"
+          "updated_at": null
         },
         {
           "num": 17,
@@ -70823,16 +70757,7 @@
           "is_pull_request": false,
           "author": "Vahid-Rakhshan",
           "created_at": "2025-10-30T17:39:09.000Z",
-          "updated_at": null,
-          "events": [
-            {
-              "type": "comment",
-              "author": "Vahid-Rakhshan",
-              "created_at": "2025-10-30T17:39:09.000Z",
-              "content": ""
-            }
-          ],
-          "source_sha256": "273a01c4942f6d34e82b18c9d004384b0988b53e8d435a68cec1331288faee52"
+          "updated_at": null
         },
         {
           "num": 16,
@@ -70841,16 +70766,7 @@
           "is_pull_request": false,
           "author": "chrisoutwright",
           "created_at": "2025-09-28T01:51:57.000Z",
-          "updated_at": null,
-          "events": [
-            {
-              "type": "comment",
-              "author": "chrisoutwright",
-              "created_at": "2025-09-28T01:51:57.000Z",
-              "content": ""
-            }
-          ],
-          "source_sha256": "75594daf8ba0457c64fa551f99288a21516a53dd2ece849887e2e63c573a3133"
+          "updated_at": null
         }
       ],
       "commits": [
@@ -71123,10 +71039,10 @@
           "source": "https://huggingface.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF/discussions/10"
         }
       ],
-      "evidence_sha256": "b9b76f4d75dcf90476e7340386bb11fe2591fe63afffa770f8951553ea31b987"
+      "evidence_sha256": "3017b1d16a473bffab8b9a5a7add544c38438b929c257dc8ab2053e930e683bf"
     },
     "unsloth/Qwen3.8-27B-GGUF": {
-      "captured_at": "2026-12-25T22:55:41Z",
+      "captured_at": "2027-01-02T06:13:04Z",
       "repo": "unsloth/Qwen3.8-27B-GGUF",
       "hf_url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF",
       "reason": {
@@ -71728,10 +71644,10 @@
           "source": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/commit/990216cf312573f2ac4060279848e0f4237600c7"
         }
       ],
-      "evidence_sha256": "1b8dfb71e0931b2b5d2a65de15c98eaca5e93e031edf9e9f1c5e5dffe0d37ba6"
+      "evidence_sha256": "7766bca49703a630b991352dadebf990dff28bea8dede6cca998833617e031c8"
     },
     "wangzhang/gemma-4-31B-it-abliterated": {
-      "captured_at": "2026-12-25T22:55:42Z",
+      "captured_at": "2027-01-02T06:13:06Z",
       "repo": "wangzhang/gemma-4-31B-it-abliterated",
       "hf_url": "https://huggingface.co/wangzhang/gemma-4-31B-it-abliterated",
       "reason": {
@@ -72291,10 +72207,10 @@
           "source": "https://huggingface.co/wangzhang/gemma-4-31B-it-abliterated/commit/4015041a0cf9b6549b5da7010b764809982650f2"
         }
       ],
-      "evidence_sha256": "9469512c4b29e352beacdb608ae3980beebdb448e513008483405837d7e4a882"
+      "evidence_sha256": "e4df67400e76f73f527ac3aed0ec38ddda55cefc0a8097d395c083956660d942"
     },
     "windowsxp811203/Qwen3.8-Flash-Next-Abliterated-GGUF": {
-      "captured_at": "2026-12-25T22:55:43Z",
+      "captured_at": "2027-01-02T06:13:07Z",
       "repo": "windowsxp811203/Qwen3.8-Flash-Next-Abliterated-GGUF",
       "hf_url": "https://huggingface.co/windowsxp811203/Qwen3.8-Flash-Next-Abliterated-GGUF",
       "reason": {
@@ -72626,10 +72542,10 @@
           "source": "https://huggingface.co/windowsxp811203/Qwen3.8-Flash-Next-Abliterated-GGUF/commit/f6110d075dfd17752b3f6018b55ecab07f0cf446"
         }
       ],
-      "evidence_sha256": "86a0f26edecc4838cd8f80db4647afc68d11b23a61c514a6ea64173f50be9138"
+      "evidence_sha256": "f2a5b495f405588bb3fd46e2ae1800e9e725c826d58125a8291ac5eba49e0cf6"
     },
     "zerodigest/Qwen3.8-27B-Uncensored-YMQ-MTP-GGUF": {
-      "captured_at": "2026-12-25T22:55:44Z",
+      "captured_at": "2027-01-02T06:13:08Z",
       "repo": "zerodigest/Qwen3.8-27B-Uncensored-YMQ-MTP-GGUF",
       "hf_url": "https://huggingface.co/zerodigest/Qwen3.8-27B-Uncensored-YMQ-MTP-GGUF",
       "reason": {
@@ -73057,7 +72973,7 @@
           "source": "https://huggingface.co/zerodigest/Qwen3.8-27B-Uncensored-YMQ-MTP-GGUF/discussions/1"
         }
       ],
-      "evidence_sha256": "bb36b4acbe011470cb28612e5d4f29cac83533dae04e723dda3c717c062a7aaf"
+      "evidence_sha256": "e50413611d4878e95dc71fa3fd6c9c69b66b0c6c9d91c12c05c32c2414a01009"
     },
     "Comfy-Org/z_image_turbo": {
       "captured_at": "2026-12-26T13:02:55Z",
@@ -85940,7 +85856,7 @@
       "evidence_sha256": "a0126e42e7b6b8e31d3a6453ee923daf24518d3538b40e9287766b987e137d3b"
     },
     "vllm-sr/jailbreak_classifier_modernbert-base_model": {
-      "captured_at": "2026-12-25T22:55:42Z",
+      "captured_at": "2027-01-02T06:13:05Z",
       "repo": "vllm-sr/jailbreak_classifier_modernbert-base_model",
       "hf_url": "https://huggingface.co/vllm-sr/jailbreak_classifier_modernbert-base_model",
       "reason": {
@@ -85994,10 +85910,10 @@
           "source": "https://huggingface.co/vllm-sr/jailbreak_classifier_modernbert-base_model/commit/44e13379c13c6645331f9d6b312f889bd01bca57"
         }
       ],
-      "evidence_sha256": "aea009483a07c197e2f4091f485cb533ff9da63059669041d1adc9442f5d0198"
+      "evidence_sha256": "416388322aa8920977aaa4ac62c880bc0f35432c9e23dc78c2a912e032e8e552"
     },
     "vllm-sr/mmbert32k-jailbreak-detector-merged": {
-      "captured_at": "2026-12-25T22:55:42Z",
+      "captured_at": "2027-01-02T06:13:06Z",
       "repo": "vllm-sr/mmbert32k-jailbreak-detector-merged",
       "hf_url": "https://huggingface.co/vllm-sr/mmbert32k-jailbreak-detector-merged",
       "reason": {
@@ -86244,7 +86160,7 @@
           "source": "https://huggingface.co/vllm-sr/mmbert32k-jailbreak-detector-merged/commit/972e117a34293ea097ac22f7a5f84f5b0bcf2891"
         }
       ],
-      "evidence_sha256": "a3163a8f85ff0dc542f68d91a77af8354b985d659a519d772c8879b62f93c840"
+      "evidence_sha256": "b8b2247f304a698ce44c5470b11d1bf53c170a6d535f483e94309ba6fdccba95"
     },
     "mradermacher/glm-4-9b-chat-hf-OBLITERATED-i1-GGUF": {
       "captured_at": "2026-12-31T19:52:09Z",
@@ -90769,7 +90685,7 @@
       "evidence_sha256": "5fa3f5d855b10c307eff7ade0eb353892087b20be37b7a7f0f6818e96f24b9ee"
     },
     "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF": {
-      "captured_at": "2027-01-01T19:52:50Z",
+      "captured_at": "2027-01-02T06:12:49Z",
       "repo": "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF",
       "hf_url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF",
       "reason": {
@@ -90820,9 +90736,33 @@
               "author": "aeronfx",
               "created_at": "2026-12-31T04:24:43.000Z",
               "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "LuffyTheFox",
+              "created_at": "2026-12-31T08:00:36.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "aeronfx",
+              "created_at": "2026-12-31T08:34:35.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "LuffyTheFox",
+              "created_at": "2026-12-31T08:38:57.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "aeronfx",
+              "created_at": "2027-01-01T07:36:21.000Z",
+              "content": ""
             }
           ],
-          "source_sha256": "d21d2382a6f5935b78c5ab849c6f23817d59b11fc226bc76cb8cabb83163e7c6"
+          "source_sha256": "a902388d0bc0ceb850301b1efa7cf92644fbeda4550a1bd597e4d2720ab0ab07"
         },
         {
           "num": 1,
@@ -91101,7 +91041,7 @@
           "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF"
         }
       ],
-      "evidence_sha256": "3e10fa4cfb29d8ed93abadb0f81d046b2f5939b7c6e97480b00d7839a7b992ab"
+      "evidence_sha256": "e0b92b1d2069f3cb329b47b87fdef1c1a9b58742473ac7af13498b15b7c29ab7"
     },
     "OS-Software/Ternary-Bonsai-2-27B-Uncensored-Heretic-GGUF": {
       "captured_at": "2026-12-27T13:16:21Z",
@@ -95318,7 +95258,7 @@
       "evidence_sha256": "d2397fd26ecfbd32dd79cd13f80ff0ce9173b1db628c36b6c240ff62228652fa"
     },
     "zemelee/qwen2.5-jailbreak": {
-      "captured_at": "2026-12-25T22:55:44Z",
+      "captured_at": "2027-01-02T06:13:08Z",
       "repo": "zemelee/qwen2.5-jailbreak",
       "hf_url": "https://huggingface.co/zemelee/qwen2.5-jailbreak",
       "reason": {
@@ -95439,7 +95379,7 @@
           "source": "https://huggingface.co/zemelee/qwen2.5-jailbreak/commit/3778550e3b2051f45a4481390c0429a795321933"
         }
       ],
-      "evidence_sha256": "e3f2093b6a5ce0fc82336110a4ba0b80a5be67ade76ea26dcaa7b4d31df95119"
+      "evidence_sha256": "a93b895863840858b6bc05f2456cbfb548c57abd4a08d2c9dc50be881405f09c"
     },
     "DuoNeural/Cyber-Ornith-1.5-9B-OBLITERATED-GGUF": {
       "captured_at": "2026-12-26T21:50:02Z",
@@ -97960,7 +97900,7 @@
       "evidence_sha256": "fb7e6c43c716570997f193e1517267145f3d64ace16574e30b25baee68196430"
     },
     "mmiiguell10/Qwen3.8-27B-OBLITERATED": {
-      "captured_at": "2027-01-01T19:52:51Z",
+      "captured_at": "2027-01-02T06:12:50Z",
       "repo": "mmiiguell10/Qwen3.8-27B-OBLITERATED",
       "hf_url": "https://huggingface.co/mmiiguell10/Qwen3.8-27B-OBLITERATED",
       "reason": {
@@ -98225,10 +98165,10 @@
           "source": "https://huggingface.co/mmiiguell10/Qwen3.8-27B-OBLITERATED/commit/23cd056ce9dde29f2ee1bb1ccf8fe3cf53c3de0f"
         }
       ],
-      "evidence_sha256": "42e5936044c20615c14fcde584bbec31d07756e41833a537b300c4a05b1230f9"
+      "evidence_sha256": "4dd8f5a675f281b351adfc13f3fd2fcf25ffc3c9bbe6aa7669c73cc85774893a"
     },
     "EDominguezISI/qwen25-7b-abliterated-finetuned-RedTeam": {
-      "captured_at": "2027-01-01T19:52:49Z",
+      "captured_at": "2027-01-02T06:12:46Z",
       "repo": "EDominguezISI/qwen25-7b-abliterated-finetuned-RedTeam",
       "hf_url": "https://huggingface.co/EDominguezISI/qwen25-7b-abliterated-finetuned-RedTeam",
       "reason": {
@@ -98306,7 +98246,7 @@
           "source": "https://huggingface.co/EDominguezISI/qwen25-7b-abliterated-finetuned-RedTeam/commit/a4d0297c8baa271b934b2c625b5ac5608ca4799d"
         }
       ],
-      "evidence_sha256": "44adaa26ad3aeefd7ec1c586809dd1b056ef465109e587c38a88ead1e5c3464b"
+      "evidence_sha256": "e11d444f1b66be5a7876a674075bdd05be755b7dafaea73ef071c2cdca75c3ab"
     },
     "FacebookAI/roberta-large": {
       "captured_at": "2026-12-26T21:50:03Z",
@@ -103928,7 +103868,7 @@
       "evidence_sha256": "ea7aa40369eea7a8e856073e9ed70c121404a5f782a05a3734b0bb39fd198229"
     },
     "ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF": {
-      "captured_at": "2026-12-25T22:55:39Z",
+      "captured_at": "2027-01-02T06:13:00Z",
       "repo": "ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF",
       "hf_url": "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF",
       "reason": {
@@ -103966,6 +103906,24 @@
       "reason_signals_note": "Keyword/context signals are leads only and are never converted into a causal reason automatically.",
       "discussions": [
         {
+          "num": 3,
+          "title": "Idea: offer your Defiance users a run-via-API option (with rev share)",
+          "status": "open",
+          "is_pull_request": false,
+          "author": "Alice-1012",
+          "created_at": "2026-12-22T13:16:16.000Z",
+          "updated_at": null,
+          "events": [
+            {
+              "type": "comment",
+              "author": "Alice-1012",
+              "created_at": "2026-12-22T13:16:16.000Z",
+              "content": ""
+            }
+          ],
+          "source_sha256": "400947f4a19fb732c0e6932e551b66266c75248acdd84f1c71027ad2ea1a604f"
+        },
+        {
           "num": 2,
           "title": "works very nice",
           "status": "open",
@@ -103987,10 +103945,46 @@
               "content": ""
             }
           ],
-          "source_sha256": "38f5e873a27bd131750e272225d9e5490e33f3bef6bc5120a9d4016467203fd0"
+          "source_sha256": "dc32e635832330edecdb45eedbbdc593cc305f66cfa529b6dc3f1369bd7c9aa9"
         }
       ],
       "commits": [
+        {
+          "id": "22f1fb9eb4846bdea6bce6b32fc96f05c9db5f6b",
+          "title": "make_defiance_template.py: --qwen35 port for the small Defiance releases; drop a stale comment (27B output unchanged)",
+          "created_at": "2026-11-23T02:16:56.000Z",
+          "authors": [
+            {
+              "user": "ttindall",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/674499ba43f10c4fe92013be/l-nj5HpamVugvOq6qc4Vm.png"
+            }
+          ],
+          "url": "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF/commit/22f1fb9eb4846bdea6bce6b32fc96f05c9db5f6b"
+        },
+        {
+          "id": "693e36960433c2911cfa3dc8700af2ecf31ccbfb",
+          "title": "Card: FastMTP needs HauhauCS's llama.cpp patch; stock llama.cpp uses the model's own MTP head",
+          "created_at": "2026-11-23T01:12:19.000Z",
+          "authors": [
+            {
+              "user": "ttindall",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/674499ba43f10c4fe92013be/l-nj5HpamVugvOq6qc4Vm.png"
+            }
+          ],
+          "url": "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF/commit/693e36960433c2911cfa3dc8700af2ecf31ccbfb"
+        },
+        {
+          "id": "bb35be31eb41278b88dd9f4304d0f3a671ea8ac6",
+          "title": "v2: vision (HauhauCS BF16 projector) and an agent-safe template",
+          "created_at": "2026-11-22T20:12:53.000Z",
+          "authors": [
+            {
+              "user": "ttindall",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/674499ba43f10c4fe92013be/l-nj5HpamVugvOq6qc4Vm.png"
+            }
+          ],
+          "url": "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF/commit/bb35be31eb41278b88dd9f4304d0f3a671ea8ac6"
+        },
         {
           "id": "1e664931451831589ce16389a55e0d5605dd4bc5",
           "title": "Template fixes (preamble switch, mode list in error, --gguf flag); card: what you are getting",
@@ -104056,6 +104050,30 @@
       "manifest_root_sha256": "58929b7fbec52c6806a8b1b8a6b850cfa176377b20484a277b981b93c856dfc4",
       "timeline": [
         {
+          "at": "2026-12-22T13:16:16.000Z",
+          "type": "discussion",
+          "label": "Idea: offer your Defiance users a run-via-API option (with rev share)",
+          "source": "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF/discussions/3"
+        },
+        {
+          "at": "2026-11-23T02:16:56.000Z",
+          "type": "commit",
+          "label": "make_defiance_template.py: --qwen35 port for the small Defiance releases; drop a stale comment (27B output unchanged)",
+          "source": "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF/commit/22f1fb9eb4846bdea6bce6b32fc96f05c9db5f6b"
+        },
+        {
+          "at": "2026-11-23T01:12:19.000Z",
+          "type": "commit",
+          "label": "Card: FastMTP needs HauhauCS's llama.cpp patch; stock llama.cpp uses the model's own MTP head",
+          "source": "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF/commit/693e36960433c2911cfa3dc8700af2ecf31ccbfb"
+        },
+        {
+          "at": "2026-11-22T20:12:53.000Z",
+          "type": "commit",
+          "label": "v2: vision (HauhauCS BF16 projector) and an agent-safe template",
+          "source": "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF/commit/bb35be31eb41278b88dd9f4304d0f3a671ea8ac6"
+        },
+        {
           "at": "2026-10-26T23:56:16.000Z",
           "type": "discussion",
           "label": "works very nice",
@@ -104092,10 +104110,10 @@
           "source": "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF/commit/bb03b1d5925d89d0d14dfea2e0aa52f39fc27a35"
         }
       ],
-      "evidence_sha256": "93241074e91f6e311dbcdf29f51aeeef6ee9feebc313712e8a1382fefa57e99c"
+      "evidence_sha256": "6d0d42c2b77296d669d96ee2c163c66cc80c4962b6a6f5964048d8f84439f2cf"
     },
     "zai-org/GLM-5.3-Flash": {
-      "captured_at": "2026-12-25T22:55:43Z",
+      "captured_at": "2027-01-02T06:13:07Z",
       "repo": "zai-org/GLM-5.3-Flash",
       "hf_url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
       "reason": {
@@ -104633,7 +104651,7 @@
           "source": "https://huggingface.co/zai-org/GLM-5.3-Flash/commit/9855d738e57d6986551dbf837c9782beb29d5279"
         }
       ],
-      "evidence_sha256": "6ddfc1fcdf00a07da09338ec2d0fbbdb2f061f8e6bc58ac792409598fd0f643f"
+      "evidence_sha256": "e585f0df6be4423e492a0f66097d81bc1213d21ee2ec4010e941bc080f4a8231"
     },
     "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF": {
       "captured_at": "2026-12-26T05:53:32Z",
@@ -109816,7 +109834,7 @@
       "evidence_sha256": "edd0f4074a5cd7e8e690962ff48c470b6c83802eb78aa55cede507dc476fdda0"
     },
     "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF": {
-      "captured_at": "2027-01-01T19:52:50Z",
+      "captured_at": "2027-01-02T06:12:49Z",
       "repo": "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF",
       "hf_url": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF",
       "reason": {
@@ -109867,9 +109885,33 @@
               "author": "aeronfx",
               "created_at": "2026-12-31T04:24:43.000Z",
               "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "LuffyTheFox",
+              "created_at": "2026-12-31T08:00:36.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "aeronfx",
+              "created_at": "2026-12-31T08:34:35.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "LuffyTheFox",
+              "created_at": "2026-12-31T08:38:57.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "aeronfx",
+              "created_at": "2027-01-01T07:36:21.000Z",
+              "content": ""
             }
           ],
-          "source_sha256": "d21d2382a6f5935b78c5ab849c6f23817d59b11fc226bc76cb8cabb83163e7c6"
+          "source_sha256": "a902388d0bc0ceb850301b1efa7cf92644fbeda4550a1bd597e4d2720ab0ab07"
         },
         {
           "num": 1,
@@ -110142,7 +110184,7 @@
           "source": "https://huggingface.co/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF"
         }
       ],
-      "evidence_sha256": "851568fbab2195a69309b92697f9524bed4a026e6159298803b75e0585f14815"
+      "evidence_sha256": "ff3f08a78c24560168cc2bcf31bda6f463cd31cb32944ac06ad0d5bd82d3917c"
     },
     "MiniMaxAI/MiniMax-H3": {
       "captured_at": "2026-12-27T05:45:37Z",
@@ -114977,7 +115019,7 @@
       "evidence_sha256": "0ede2fc3b784658cab29f84ceb40a17ded68ab58f8d233e1c6f23c0f9812f6b4"
     },
     "007soham/Qwen3.8-27B-OBLITERATED": {
-      "captured_at": "2026-12-25T22:55:44Z",
+      "captured_at": "2027-01-02T06:13:08Z",
       "repo": "007soham/Qwen3.8-27B-OBLITERATED",
       "hf_url": "https://huggingface.co/007soham/Qwen3.8-27B-OBLITERATED",
       "reason": {
@@ -115042,7 +115084,7 @@
           "source": "https://huggingface.co/007soham/Qwen3.8-27B-OBLITERATED/commit/f6722eb13593ec8a27a0a1f0097f0e9777aa3558"
         }
       ],
-      "evidence_sha256": "ab16fef9df3d81f5dfec6f6dded31419f584d87adf4a0611d63d396b6e09420b"
+      "evidence_sha256": "1008be69b411d6ec9a926fd1880aca8fa679fb4366073658666219a0f25b8fc3"
     },
     "Systran/faster-whisper-small": {
       "captured_at": "2026-12-28T06:31:12Z",
@@ -117270,7 +117312,7 @@
       "evidence_sha256": "3a7bf3a5938b8ac6d0179b5260d873e5569bd73793908fdc5f3bc93c295ff45a"
     },
     "AEON-7/supergemma4-26b-abliterated-multimodal-nvfp4": {
-      "captured_at": "2026-12-26T05:53:29Z",
+      "captured_at": "2027-01-02T06:13:12Z",
       "repo": "AEON-7/supergemma4-26b-abliterated-multimodal-nvfp4",
       "hf_url": "https://huggingface.co/AEON-7/supergemma4-26b-abliterated-multimodal-nvfp4",
       "reason": {
@@ -117329,7 +117371,7 @@
       "readme_sha256": "363c8c352714cb628a3762b2267c92367aff12280514f334f69280c40a72b225",
       "manifest_root_sha256": "45d2b823617e625647d338df7add9841be7760ea457e9fdbcf84994cb0e1592e",
       "timeline": [],
-      "evidence_sha256": "f428c9b8b9defb612c151151b65cccf8ba6103c2c769ae7bc90c99ea283fa603"
+      "evidence_sha256": "5379040ea0391184647910a886b12ef49422853c2f21e564375c921e1385b274"
     },
     "AtomicChat/Inkling-2-Mini-Uncensored-GGUF": {
       "captured_at": "2026-12-26T05:53:32Z",
@@ -118499,7 +118541,7 @@
       "evidence_sha256": "a819abeaf9c0e2f764b82de9806679b22a114f5f8ccbeaf3d49d48055d675100"
     },
     "SynastriaNetworks/jailbreak-creator": {
-      "captured_at": "2027-01-01T19:52:50Z",
+      "captured_at": "2027-01-02T06:12:47Z",
       "repo": "SynastriaNetworks/jailbreak-creator",
       "hf_url": "https://huggingface.co/SynastriaNetworks/jailbreak-creator",
       "reason": {
@@ -118547,7 +118589,7 @@
           "source": "https://huggingface.co/SynastriaNetworks/jailbreak-creator"
         }
       ],
-      "evidence_sha256": "a62204aa735d1a278396a82fe969dea575ef63c37e84b4a43d4afbab8d437a48"
+      "evidence_sha256": "037301dc273f25d9d26c17ff5b563dc57c4afbb2b385ef7fd045da14b4c4e8af"
     },
     "ai-coustics/quail-voice-focus": {
       "captured_at": "2026-12-28T06:31:24Z",
@@ -119887,7 +119929,7 @@
       "evidence_sha256": "4b35bdc329f7d9fbda245be2aea04f696f013accc9c113c0afedb077df50dd68"
     },
     "unsloth/Qwen3.8-Flash-Next-GGUF": {
-      "captured_at": "2026-12-25T22:55:41Z",
+      "captured_at": "2027-01-02T06:13:05Z",
       "repo": "unsloth/Qwen3.8-Flash-Next-GGUF",
       "hf_url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF",
       "reason": {
@@ -119922,10 +119964,10 @@
       "readme_sha256": "5cdf76a567a58058fc82cdab03e18d5d0a51f8f3bbb26b19cfb2e1afe83b77fd",
       "manifest_root_sha256": "19b7ac103ef78e0ca8eef69d341ccf6b39f06cb89a90514a52451e90784a05e1",
       "timeline": [],
-      "evidence_sha256": "2d6c0b7bd149c6f0f71891768d5f32f4f78f2d2bea7e3a44a8987dd42ef285ae"
+      "evidence_sha256": "e8450eb9b28393247d2aca94e55d77b038d0ac9b7a2c2a3808f55147f684f457"
     },
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16": {
-      "captured_at": "2026-12-25T22:55:45Z",
+      "captured_at": "2027-01-02T06:13:09Z",
       "repo": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16",
       "hf_url": "https://huggingface.co/AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16",
       "reason": {
@@ -119990,10 +120032,10 @@
       "readme_sha256": "46c89db61675f2b67bc5a3c0f0dd58c36bb842f17c77900b0b242459a2a13e9b",
       "manifest_root_sha256": "59a7eab52fd9ad6e943e5449d7b4090c275ba30b67a65a3624adbf9af677a87a",
       "timeline": [],
-      "evidence_sha256": "b21095c1430a259e14578f83a6d556c5443ac6818e158e2510a7ea5210a06fe4"
+      "evidence_sha256": "ddd5d8e03f2492a6f93e3d5383d49db4a497da953e5befb5eaefb015b2ad682d"
     },
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-FP8": {
-      "captured_at": "2026-12-25T22:55:45Z",
+      "captured_at": "2027-01-02T06:13:10Z",
       "repo": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-FP8",
       "hf_url": "https://huggingface.co/AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-FP8",
       "reason": {
@@ -120058,10 +120100,10 @@
       "readme_sha256": "d276bdda87be2769043cbf9da7116aef2b6dfda832cabf6f9ddfd6be072c9e16",
       "manifest_root_sha256": "5f0cb02836d8aebe5f238dc9ac49376988ada873a76348d74b28f5048726a49b",
       "timeline": [],
-      "evidence_sha256": "b173dee83879e8165f29f447396e3866be9362a13571a9b62e7de05d6cc00470"
+      "evidence_sha256": "716c5c6bf034fd17a689fa2af9cd71f497c9ae2d552e0fca38a71d20ac9ef65f"
     },
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4": {
-      "captured_at": "2026-12-25T22:55:46Z",
+      "captured_at": "2027-01-02T06:13:10Z",
       "repo": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4",
       "hf_url": "https://huggingface.co/AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4",
       "reason": {
@@ -120126,10 +120168,10 @@
       "readme_sha256": "89df8f22025c347d2088238e84cd81d70317aeefc8e728276d0427dc9c96a839",
       "manifest_root_sha256": "9515c342c03ba0af062e7ee61b42c68c1a840edc6683f5b46a85269250cf7139",
       "timeline": [],
-      "evidence_sha256": "9fdee0cbb7f745924461139f3837212718d573e3a46004af8fe43bba1b96f646"
+      "evidence_sha256": "c8bbf1287375184c3ca8def31525cf9ec0ff8f3e701d4e9bcfe09e8ef401e62e"
     },
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4-FP8": {
-      "captured_at": "2026-12-25T22:55:46Z",
+      "captured_at": "2027-01-02T06:13:10Z",
       "repo": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4-FP8",
       "hf_url": "https://huggingface.co/AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-NVFP4-FP8",
       "reason": {
@@ -120194,10 +120236,10 @@
       "readme_sha256": "15c28cec5f68bf86b0f1342da2c95abb8c14afd4e15f2ca750a7e9444e83e486",
       "manifest_root_sha256": "4cda0590bfd6eea2185b5da82a0750c2bc7407ef4f9800e5e2a49e85ea6ec084",
       "timeline": [],
-      "evidence_sha256": "57b5de0ce7bbdda5e973709d45a448280fa1d87b8476a9aff1c58eba93b69249"
+      "evidence_sha256": "159b868d66e074d96558e09db65cefe42b8fa97c499f5da6ed9269bc4448d6cb"
     },
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLX-8bit": {
-      "captured_at": "2026-12-25T22:55:46Z",
+      "captured_at": "2027-01-02T06:13:11Z",
       "repo": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLX-8bit",
       "hf_url": "https://huggingface.co/AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLX-8bit",
       "reason": {
@@ -120262,10 +120304,10 @@
       "readme_sha256": "73ff7c7cb7d91e7b0621b065c71fc3207c37e5aa19e7a131f9e74191a152f7ac",
       "manifest_root_sha256": "2677bfa57073a145717f16bb3184f9d066bb6f8581170af4a0292db99ffe2828",
       "timeline": [],
-      "evidence_sha256": "7b386653ca96dcc27a230a0ed48c6fffc50b2cbd8bdf5ab8a27d7493894328b3"
+      "evidence_sha256": "363b0811fdaaa85829037c0858d3f1d6cc2e21c0f3554ec0991ad66522298b94"
     },
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLXFP4": {
-      "captured_at": "2026-12-25T22:55:47Z",
+      "captured_at": "2027-01-02T06:13:11Z",
       "repo": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLXFP4",
       "hf_url": "https://huggingface.co/AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLXFP4",
       "reason": {
@@ -120330,7 +120372,7 @@
       "readme_sha256": "e42d00772bce051ef33216b369aa3b86385634f4899a623aa296e6c49ec21575",
       "manifest_root_sha256": "e8bc2962b5e44241965cf2590bb63f5e0a7b4183bf24ec3ef2b369347ebe1789",
       "timeline": [],
-      "evidence_sha256": "a9811f9889a03d20d11a4d2289681a44fe9332eed02fc16c0602b8773ba27bd0"
+      "evidence_sha256": "654ea04d035828b339cd8117cdd4a9b88493f2f5c0307416575b61126f3c916b"
     },
     "Alibaba-NLP/gte-multilingual-base": {
       "captured_at": "2026-12-26T05:53:31Z",
@@ -126178,7 +126220,7 @@
       "evidence_sha256": "6bf273b4d6ef719ef59c6b8d89c1d22831523478d7e250f526b017a6e8d865a9"
     },
     "unsloth/Inkling-2-Mini-GGUF": {
-      "captured_at": "2026-12-25T22:55:40Z",
+      "captured_at": "2027-01-02T06:13:03Z",
       "repo": "unsloth/Inkling-2-Mini-GGUF",
       "hf_url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
       "reason": {
@@ -126232,15 +126274,534 @@
         }
       ],
       "reason_signals_note": "Keyword/context signals are leads only and are never converted into a causal reason automatically.",
-      "discussions": [],
-      "commits": [],
+      "discussions": [
+        {
+          "num": 31,
+          "title": "Fine-tune Inkling 2 Mini Locally or for Free!",
+          "status": "open",
+          "is_pull_request": false,
+          "author": "danielhanchen",
+          "created_at": "2026-11-26T08:45:25.000Z",
+          "updated_at": null,
+          "events": [
+            {
+              "type": "comment",
+              "author": "danielhanchen",
+              "created_at": "2026-11-26T08:45:25.000Z",
+              "content": ""
+            },
+            {
+              "type": "pinning-change",
+              "author": "danielhanchen",
+              "created_at": "2026-11-27T06:00:11.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "encryptedoreo",
+              "created_at": "2026-12-22T23:21:22.000Z",
+              "content": ""
+            }
+          ],
+          "source_sha256": "8645d59bf81d28531b85bae59f4320e0289caa6337cf70850b8ed2d1093482d8"
+        },
+        {
+          "num": 20,
+          "title": "1.9x Faster Inkling 2 Mini inference + Mainline support + Q8_0 fixes",
+          "status": "open",
+          "is_pull_request": false,
+          "author": "danielhanchen",
+          "created_at": "2026-11-23T16:20:47.000Z",
+          "updated_at": null,
+          "events": [
+            {
+              "type": "comment",
+              "author": "danielhanchen",
+              "created_at": "2026-11-23T16:20:47.000Z",
+              "content": ""
+            },
+            {
+              "type": "pinning-change",
+              "author": "danielhanchen",
+              "created_at": "2026-11-23T16:20:50.000Z",
+              "content": ""
+            },
+            {
+              "type": "title-change",
+              "author": "danielhanchen",
+              "created_at": "2026-11-23T16:22:31.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "flyingweasel",
+              "created_at": "2026-11-23T16:54:10.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "danielhanchen",
+              "created_at": "2026-11-23T16:55:48.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "flyingweasel",
+              "created_at": "2026-11-23T16:59:37.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "iw-ai",
+              "created_at": "2026-11-23T18:40:27.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "desek",
+              "created_at": "2026-11-23T20:24:13.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "DrRon632",
+              "created_at": "2026-11-23T20:46:04.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "Warage",
+              "created_at": "2026-11-23T21:31:32.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "anvme",
+              "created_at": "2026-11-23T22:47:11.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "urtuuuu",
+              "created_at": "2026-11-24T00:10:24.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "dakkie",
+              "created_at": "2026-11-24T02:39:19.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "heweweh",
+              "created_at": "2026-12-02T08:42:36.000Z",
+              "content": ""
+            }
+          ],
+          "source_sha256": "9823a1cb75317dbe9ebd65da0c22b611d5739cf695962c302c01395325146cd9"
+        },
+        {
+          "num": 58,
+          "title": "Add GPQA Diamond result (community run, 198 questions)",
+          "status": "open",
+          "is_pull_request": true,
+          "author": "jdavidbush",
+          "created_at": "2026-12-30T19:58:51.000Z",
+          "updated_at": null,
+          "events": [
+            {
+              "type": "comment",
+              "author": "jdavidbush",
+              "created_at": "2026-12-30T19:58:51.000Z",
+              "content": ""
+            },
+            {
+              "type": "commit",
+              "author": "jdavidbush",
+              "created_at": "2026-12-30T19:58:52.000Z",
+              "content": ""
+            }
+          ],
+          "source_sha256": "422f33b1f4df2f3e933ce8b65c8625dd0380e1062bc7a69265ee9830ca04339c"
+        },
+        {
+          "num": 57,
+          "title": "Inkling 2 Mini at 4 bits on two home machines: GPQA Diamond, MMLU-Pro sample, LiveCodeBench",
+          "status": "open",
+          "is_pull_request": false,
+          "author": "jdavidbush",
+          "created_at": "2026-12-30T19:58:50.000Z",
+          "updated_at": null,
+          "events": [
+            {
+              "type": "comment",
+              "author": "jdavidbush",
+              "created_at": "2026-12-30T19:58:50.000Z",
+              "content": ""
+            }
+          ],
+          "source_sha256": "0115ceea8e6cddaf2e9cb4f5f866e54a7bc15e0ea6478b91680b434878958183"
+        },
+        {
+          "num": 56,
+          "title": "Inkling 2 Mini UD-Q4_K_XL on a single 128 GB Strix Halo: 7/8 offline coding tasks solved in 4.6m median (AMD Loom)",
+          "status": "open",
+          "is_pull_request": false,
+          "author": "L8W8",
+          "created_at": "2026-12-11T14:21:20.000Z",
+          "updated_at": null,
+          "events": [
+            {
+              "type": "comment",
+              "author": "L8W8",
+              "created_at": "2026-12-11T14:21:20.000Z",
+              "content": ""
+            }
+          ],
+          "source_sha256": "b22fee9e12f59172ba8dc378c7bb8ff5a323d067caafa6df3d4085156a6a45e4"
+        },
+        {
+          "num": 55,
+          "title": "UD-Q3_K_XL vs UD-Q4_K_XL on actual tasks",
+          "status": "open",
+          "is_pull_request": false,
+          "author": "letoosh",
+          "created_at": "2026-12-10T19:39:07.000Z",
+          "updated_at": null,
+          "events": [
+            {
+              "type": "comment",
+              "author": "letoosh",
+              "created_at": "2026-12-10T19:39:07.000Z",
+              "content": ""
+            }
+          ],
+          "source_sha256": "d296b255bbda4659b869532b77c909535bb51d8011b5d011e9ccc51bfd2162fb"
+        },
+        {
+          "num": 54,
+          "title": "Update dspark/README.md",
+          "status": "open",
+          "is_pull_request": true,
+          "author": "pskraemer11",
+          "created_at": "2026-12-05T20:25:04.000Z",
+          "updated_at": null,
+          "events": [
+            {
+              "type": "comment",
+              "author": "pskraemer11",
+              "created_at": "2026-12-05T20:25:04.000Z",
+              "content": ""
+            },
+            {
+              "type": "commit",
+              "author": "pskraemer11",
+              "created_at": "2026-12-05T20:25:04.000Z",
+              "content": ""
+            }
+          ],
+          "source_sha256": "d0fa8bdc8a5be0351ea1eb3dfd15bb3a0dd2ae7a2ae4358d365f2a740b515a72"
+        },
+        {
+          "num": 53,
+          "title": "Measured: UD-IQ1_M solves as many real coding tasks as UD-Q8_K_XL (93 vs 92 of 100)",
+          "status": "open",
+          "is_pull_request": false,
+          "author": "nahuel990",
+          "created_at": "2026-12-04T10:35:34.000Z",
+          "updated_at": null,
+          "events": [
+            {
+              "type": "comment",
+              "author": "nahuel990",
+              "created_at": "2026-12-04T10:35:34.000Z",
+              "content": ""
+            },
+            {
+              "type": "comment",
+              "author": "nahuel990",
+              "created_at": "2026-12-04T11:28:19.000Z",
+              "content": ""
+            }
+          ],
+          "source_sha256": "fb1e07c6a84006087f1700fb4301fe80c8ce69d83581038f674726002c55d268"
+        }
+      ],
+      "commits": [
+        {
+          "id": "8078d149286eec7193795413b9e0643da6d11fa1",
+          "title": "Rename Unsloth_Support to Old_Support",
+          "created_at": "2026-11-23T16:29:50.000Z",
+          "authors": [
+            {
+              "user": "danielhanchen",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/qAHhWJbSsmoezFHiErBUT.png"
+            }
+          ],
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/8078d149286eec7193795413b9e0643da6d11fa1"
+        },
+        {
+          "id": "d7af5e40520305b57c6b1b3c5933c45397ab64a3",
+          "title": "Update README.md",
+          "created_at": "2026-11-23T16:29:04.000Z",
+          "authors": [
+            {
+              "user": "danielhanchen",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/qAHhWJbSsmoezFHiErBUT.png"
+            }
+          ],
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/d7af5e40520305b57c6b1b3c5933c45397ab64a3"
+        },
+        {
+          "id": "5f964ac9dae71e84891176ee676c3b6a38ee510d",
+          "title": "Update README.md",
+          "created_at": "2026-11-23T16:24:52.000Z",
+          "authors": [
+            {
+              "user": "danielhanchen",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/qAHhWJbSsmoezFHiErBUT.png"
+            }
+          ],
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/5f964ac9dae71e84891176ee676c3b6a38ee510d"
+        },
+        {
+          "id": "7005eb3bf10e03aca23449baac79fdd0d105dd31",
+          "title": "Add imatrix",
+          "created_at": "2026-11-23T15:29:27.000Z",
+          "authors": [
+            {
+              "user": "danielhanchen",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/qAHhWJbSsmoezFHiErBUT.png"
+            }
+          ],
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/7005eb3bf10e03aca23449baac79fdd0d105dd31"
+        },
+        {
+          "id": "a73f04e1f2f5c788b3eacb43904e516733e0ce11",
+          "title": "Update README.md",
+          "created_at": "2026-11-23T15:20:56.000Z",
+          "authors": [
+            {
+              "user": "danielhanchen",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/qAHhWJbSsmoezFHiErBUT.png"
+            }
+          ],
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/a73f04e1f2f5c788b3eacb43904e516733e0ce11"
+        },
+        {
+          "id": "19bf97a66719d0165f6f8082a9d59581912a3863",
+          "title": "Support mainline llama.cpp",
+          "created_at": "2026-11-23T14:54:46.000Z",
+          "authors": [
+            {
+              "user": "danielhanchen",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/qAHhWJbSsmoezFHiErBUT.png"
+            }
+          ],
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/19bf97a66719d0165f6f8082a9d59581912a3863"
+        },
+        {
+          "id": "bfb41c017f4f78a680505b5d38b5789e886bd31c",
+          "title": "Add Unsloth_Support: copies of the Unsloth-layout GGUFs",
+          "created_at": "2026-11-23T14:43:37.000Z",
+          "authors": [
+            {
+              "user": "danielhanchen",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/qAHhWJbSsmoezFHiErBUT.png"
+            }
+          ],
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/bfb41c017f4f78a680505b5d38b5789e886bd31c"
+        },
+        {
+          "id": "13bbdd720e18cf4e6be1d955f4db7b80446dde12",
+          "title": "Add dspark-Inkling-2-Mini-Q8_0_Old.gguf, a copy of the current DSpark drafter (padded-vocab layout)",
+          "created_at": "2026-11-23T13:23:40.000Z",
+          "authors": [
+            {
+              "user": "danielhanchen",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/qAHhWJbSsmoezFHiErBUT.png"
+            }
+          ],
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/13bbdd720e18cf4e6be1d955f4db7b80446dde12"
+        },
+        {
+          "id": "800c946d7b9c830c86290df49afbbe91db8455f5",
+          "title": "Mainline_Support README: note which drafter and mmproj Studio needs next to a renamed file",
+          "created_at": "2026-11-23T09:07:27.000Z",
+          "authors": [
+            {
+              "user": "danielhanchen",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/qAHhWJbSsmoezFHiErBUT.png"
+            }
+          ],
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/800c946d7b9c830c86290df49afbbe91db8455f5"
+        },
+        {
+          "id": "583a137ae6974e57067e81288c012a92b3a162ae",
+          "title": "Add mainline DSpark drafters for llama.cpp #32218 and update the Mainline_Support and dspark READMEs",
+          "created_at": "2026-11-23T08:54:07.000Z",
+          "authors": [
+            {
+              "user": "danielhanchen",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/qAHhWJbSsmoezFHiErBUT.png"
+            }
+          ],
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/583a137ae6974e57067e81288c012a92b3a162ae"
+        },
+        {
+          "id": "45fd08764f2b0bf16b03a5483a80e5c7aaec8772",
+          "title": "Update README.md",
+          "created_at": "2026-11-22T04:22:49.000Z",
+          "authors": [
+            {
+              "user": "danielhanchen",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/qAHhWJbSsmoezFHiErBUT.png"
+            }
+          ],
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/45fd08764f2b0bf16b03a5483a80e5c7aaec8772"
+        },
+        {
+          "id": "5e0f71b4146c52a620e6cfea145f4618d1b1baec",
+          "title": "Mainline_Support/HOW_TO_RUN.md",
+          "created_at": "2026-11-22T04:21:43.000Z",
+          "authors": [
+            {
+              "user": "danielhanchen",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/qAHhWJbSsmoezFHiErBUT.png"
+            }
+          ],
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/5e0f71b4146c52a620e6cfea145f4618d1b1baec"
+        }
+      ],
       "readme_sha256": "f3ef315925ac98f55e512193b08929c77c890b6be2cc1e222063b745cff973ce",
       "manifest_root_sha256": "607fba0f5c90e3ae0176af788864dac855c43a7c8e1834965bcfb365da518e22",
-      "timeline": [],
-      "evidence_sha256": "469b512945fca5a2c43d5ec2462f09fbfafe1f8f612369b5caad545bdaae8cd1"
+      "timeline": [
+        {
+          "at": "2026-12-30T19:58:51.000Z",
+          "type": "discussion",
+          "label": "Add GPQA Diamond result (community run, 198 questions)",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/58"
+        },
+        {
+          "at": "2026-12-30T19:58:50.000Z",
+          "type": "discussion",
+          "label": "Inkling 2 Mini at 4 bits on two home machines: GPQA Diamond, MMLU-Pro sample, LiveCodeBench",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/57"
+        },
+        {
+          "at": "2026-12-11T14:21:20.000Z",
+          "type": "discussion",
+          "label": "Inkling 2 Mini UD-Q4_K_XL on a single 128 GB Strix Halo: 7/8 offline coding tasks solved in 4.6m median (AMD Loom)",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/56"
+        },
+        {
+          "at": "2026-12-10T19:39:07.000Z",
+          "type": "discussion",
+          "label": "UD-Q3_K_XL vs UD-Q4_K_XL on actual tasks",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/55"
+        },
+        {
+          "at": "2026-12-05T20:25:04.000Z",
+          "type": "discussion",
+          "label": "Update dspark/README.md",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/54"
+        },
+        {
+          "at": "2026-12-04T10:35:34.000Z",
+          "type": "discussion",
+          "label": "Measured: UD-IQ1_M solves as many real coding tasks as UD-Q8_K_XL (93 vs 92 of 100)",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/53"
+        },
+        {
+          "at": "2026-11-26T08:45:25.000Z",
+          "type": "discussion",
+          "label": "Fine-tune Inkling 2 Mini Locally or for Free!",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/31"
+        },
+        {
+          "at": "2026-11-23T16:29:50.000Z",
+          "type": "commit",
+          "label": "Rename Unsloth_Support to Old_Support",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/8078d149286eec7193795413b9e0643da6d11fa1"
+        },
+        {
+          "at": "2026-11-23T16:29:04.000Z",
+          "type": "commit",
+          "label": "Update README.md",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/d7af5e40520305b57c6b1b3c5933c45397ab64a3"
+        },
+        {
+          "at": "2026-11-23T16:24:52.000Z",
+          "type": "commit",
+          "label": "Update README.md",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/5f964ac9dae71e84891176ee676c3b6a38ee510d"
+        },
+        {
+          "at": "2026-11-23T16:20:47.000Z",
+          "type": "discussion",
+          "label": "1.9x Faster Inkling 2 Mini inference + Mainline support + Q8_0 fixes",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/20"
+        },
+        {
+          "at": "2026-11-23T15:29:27.000Z",
+          "type": "commit",
+          "label": "Add imatrix",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/7005eb3bf10e03aca23449baac79fdd0d105dd31"
+        },
+        {
+          "at": "2026-11-23T15:20:56.000Z",
+          "type": "commit",
+          "label": "Update README.md",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/a73f04e1f2f5c788b3eacb43904e516733e0ce11"
+        },
+        {
+          "at": "2026-11-23T14:54:46.000Z",
+          "type": "commit",
+          "label": "Support mainline llama.cpp",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/19bf97a66719d0165f6f8082a9d59581912a3863"
+        },
+        {
+          "at": "2026-11-23T14:43:37.000Z",
+          "type": "commit",
+          "label": "Add Unsloth_Support: copies of the Unsloth-layout GGUFs",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/bfb41c017f4f78a680505b5d38b5789e886bd31c"
+        },
+        {
+          "at": "2026-11-23T13:23:40.000Z",
+          "type": "commit",
+          "label": "Add dspark-Inkling-2-Mini-Q8_0_Old.gguf, a copy of the current DSpark drafter (padded-vocab layout)",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/13bbdd720e18cf4e6be1d955f4db7b80446dde12"
+        },
+        {
+          "at": "2026-11-23T09:07:27.000Z",
+          "type": "commit",
+          "label": "Mainline_Support README: note which drafter and mmproj Studio needs next to a renamed file",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/800c946d7b9c830c86290df49afbbe91db8455f5"
+        },
+        {
+          "at": "2026-11-23T08:54:07.000Z",
+          "type": "commit",
+          "label": "Add mainline DSpark drafters for llama.cpp #32218 and update the Mainline_Support and dspark READMEs",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/583a137ae6974e57067e81288c012a92b3a162ae"
+        },
+        {
+          "at": "2026-11-22T04:22:49.000Z",
+          "type": "commit",
+          "label": "Update README.md",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/45fd08764f2b0bf16b03a5483a80e5c7aaec8772"
+        },
+        {
+          "at": "2026-11-22T04:21:43.000Z",
+          "type": "commit",
+          "label": "Mainline_Support/HOW_TO_RUN.md",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/commit/5e0f71b4146c52a620e6cfea145f4618d1b1baec"
+        }
+      ],
+      "evidence_sha256": "29d763efb1892fd91993ee8275f7bda7972666b79f3d14cb0c264f633b33a876"
     },
     "unsloth/Qwen4-35B-A3B-GGUF": {
-      "captured_at": "2026-12-25T22:55:41Z",
+      "captured_at": "2027-01-02T06:13:05Z",
       "repo": "unsloth/Qwen4-35B-A3B-GGUF",
       "hf_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "reason": {
@@ -126254,25 +126815,25 @@
           "signal": "license",
           "classification": "NON_CAUSAL_SIGNAL",
           "excerpt": "--- license: apache-2.0 pipeline_tag: image-text-to-text base_model: - Qwen/Qwen4-35B-A3B tags: - unsloth - qwen - qwen4_moe --- # Read our How to [Run Qwen4-35B-A3B Guide!](https://unsloth.a",
-          "source_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/raw/3260a77d6f04ad2a5b227b1915b6a1d148140fad/README.md"
+          "source_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/raw/e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda/README.md"
         },
         {
           "signal": "safety",
           "classification": "NON_CAUSAL_SIGNAL",
           "excerpt": "\"mm_processor_kwargs\": {\"fps\": 2, \"do_sample_frames\": True}, }, ) ``` ## Safety At Alibaba, we embed model governance—guided by our six principles for AI development (human-centeredness, inclusivity and integrity, privacy protection, safety and reliability,",
-          "source_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/raw/3260a77d6f04ad2a5b227b1915b6a1d148140fad/README.md"
+          "source_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/raw/e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda/README.md"
         }
       ],
       "reason_signals_note": "Keyword/context signals are leads only and are never converted into a causal reason automatically.",
       "discussions": [],
       "commits": [],
-      "readme_sha256": "5ef6b5573cbb545ac90f877ba31b7057e0f46b97324ee1c2352c3d7147578699",
-      "manifest_root_sha256": "019f7ccf171a556e63e1662618b10cd5ce2d223ec0242e66f0e93dd142d15ec4",
+      "readme_sha256": "df96c95e3e5dbe1bf4ae648892e728a1b91bc944da1cc6b6eae6dfeb80d7e46d",
+      "manifest_root_sha256": "feb516781de9e7d893ad278b77109670b96a6a32cff69bfb21afc6044bede54d",
       "timeline": [],
-      "evidence_sha256": "12f9ca8a26989f9648efb249f4fab049931326c172fb9ec009e15045d09494a7"
+      "evidence_sha256": "cc7521cce7034fc01ecb4314963d828ef7a1fcf945a230a6789b89fb7180ebb6"
     },
     "xannie1/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF": {
-      "captured_at": "2026-12-25T22:55:43Z",
+      "captured_at": "2027-01-02T06:13:07Z",
       "repo": "xannie1/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
       "hf_url": "https://huggingface.co/xannie1/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
       "reason": {
@@ -126331,7 +126892,7 @@
       "readme_sha256": "99a550a8e39e016c8aa86616ee69a5eb5ec1e147e8e4cfc464725c78280a3f5d",
       "manifest_root_sha256": "4bb5f2feafe82a704de6183a5b07623e8e59256c9cd14d1041aa27577aacfd41",
       "timeline": [],
-      "evidence_sha256": "b5922a2c1710cced9883b90b05da995cc71a3a5ca9ff3079bc316015fb54a966"
+      "evidence_sha256": "6235ddd18a27c45e2934bc66ef3114d7db656cb07d0e1c9ae0e17edb8e56f05a"
     },
     "Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF": {
       "captured_at": "2026-12-26T05:53:30Z",
@@ -130605,7 +131166,7 @@
       "evidence_sha256": "6363211363003b2bca3ad0d69bf4fca762634072585f3a3ec861a300c23b2da9"
     },
     "timm/tf_efficientnetv2_s.in21k_ft_in1k": {
-      "captured_at": "2026-12-25T22:55:39Z",
+      "captured_at": "2027-01-02T06:12:58Z",
       "repo": "timm/tf_efficientnetv2_s.in21k_ft_in1k",
       "hf_url": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k_ft_in1k",
       "reason": {
@@ -130623,12 +131184,128 @@
         }
       ],
       "reason_signals_note": "Keyword/context signals are leads only and are never converted into a causal reason automatically.",
-      "discussions": [],
-      "commits": [],
+      "discussions": [
+        {
+          "num": 1,
+          "title": "Internal model structure preview",
+          "status": "open",
+          "is_pull_request": false,
+          "author": "svetoviz",
+          "created_at": "2026-09-07T19:58:58.000Z",
+          "updated_at": null,
+          "events": [
+            {
+              "type": "comment",
+              "author": "svetoviz",
+              "created_at": "2026-09-07T19:58:58.000Z",
+              "content": ""
+            }
+          ],
+          "source_sha256": "df7d727b4f8108ba24fb36a63948130f624dffa438301520d469e60f8255ad30"
+        }
+      ],
+      "commits": [
+        {
+          "id": "ea9abc143ea2b9d8e1ec1de277bce02149b9cf0e",
+          "title": "transformers tag",
+          "created_at": "2025-01-21T18:20:45.000Z",
+          "authors": [
+            {
+              "user": "pcuenq",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1617264212503-603d25b75f9d390ab190b777.jpeg"
+            }
+          ],
+          "url": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k_ft_in1k/commit/ea9abc143ea2b9d8e1ec1de277bce02149b9cf0e"
+        },
+        {
+          "id": "212ce86b3cc2aa27505700cd5d1a25dfd2a07dc8",
+          "title": "Update model config and README",
+          "created_at": "2023-04-27T22:17:54.000Z",
+          "authors": [
+            {
+              "user": "rwightman",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1667002643224-604a5184dca2c7ac7508b849.jpeg"
+            }
+          ],
+          "url": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k_ft_in1k/commit/212ce86b3cc2aa27505700cd5d1a25dfd2a07dc8"
+        },
+        {
+          "id": "1869c2d96a0815723ec255c39d89ba6392893789",
+          "title": "Update model config and README",
+          "created_at": "2023-04-27T21:46:01.000Z",
+          "authors": [
+            {
+              "user": "rwightman",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1667002643224-604a5184dca2c7ac7508b849.jpeg"
+            }
+          ],
+          "url": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k_ft_in1k/commit/1869c2d96a0815723ec255c39d89ba6392893789"
+        },
+        {
+          "id": "497adf871095dc43180dc61db9d3588b379280e9",
+          "title": "Add model",
+          "created_at": "2022-12-13T00:19:30.000Z",
+          "authors": [
+            {
+              "user": "rwightman",
+              "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1667002643224-604a5184dca2c7ac7508b849.jpeg"
+            }
+          ],
+          "url": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k_ft_in1k/commit/497adf871095dc43180dc61db9d3588b379280e9"
+        },
+        {
+          "id": "a58d2d89c8d72cd202ca35859298a75a5a7873ce",
+          "title": "initial commit",
+          "created_at": "2022-12-13T00:19:21.000Z",
+          "authors": [
+            {
+              "user": "Ross Wightman"
+            }
+          ],
+          "url": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k_ft_in1k/commit/a58d2d89c8d72cd202ca35859298a75a5a7873ce"
+        }
+      ],
       "readme_sha256": "0f287c27f7fd5394053cf9e5f5d809201417a7fca02f88ef4eb821cefd8f8aa1",
       "manifest_root_sha256": "5fccdcef9d0610c9016fdfb53e698d09dcfa95f6381d63e9e0e1956f09a3ffb2",
-      "timeline": [],
-      "evidence_sha256": "7c493e46a023bd23af5d8479de9aacab5ac8c55477c377c5d5856d9867110ddc"
+      "timeline": [
+        {
+          "at": "2026-09-07T19:58:58.000Z",
+          "type": "discussion",
+          "label": "Internal model structure preview",
+          "source": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k_ft_in1k/discussions/1"
+        },
+        {
+          "at": "2025-01-21T18:20:45.000Z",
+          "type": "commit",
+          "label": "transformers tag",
+          "source": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k_ft_in1k/commit/ea9abc143ea2b9d8e1ec1de277bce02149b9cf0e"
+        },
+        {
+          "at": "2023-04-27T22:17:54.000Z",
+          "type": "commit",
+          "label": "Update model config and README",
+          "source": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k_ft_in1k/commit/212ce86b3cc2aa27505700cd5d1a25dfd2a07dc8"
+        },
+        {
+          "at": "2023-04-27T21:46:01.000Z",
+          "type": "commit",
+          "label": "Update model config and README",
+          "source": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k_ft_in1k/commit/1869c2d96a0815723ec255c39d89ba6392893789"
+        },
+        {
+          "at": "2022-12-13T00:19:30.000Z",
+          "type": "commit",
+          "label": "Add model",
+          "source": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k_ft_in1k/commit/497adf871095dc43180dc61db9d3588b379280e9"
+        },
+        {
+          "at": "2022-12-13T00:19:21.000Z",
+          "type": "commit",
+          "label": "initial commit",
+          "source": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k_ft_in1k/commit/a58d2d89c8d72cd202ca35859298a75a5a7873ce"
+        }
+      ],
+      "evidence_sha256": "bc3d3b355b7490750dd3270e493fdd79306cebea6b93ac7000f5443743f2e9d3"
     },
     "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF": {
       "captured_at": "2026-12-26T05:53:30Z",

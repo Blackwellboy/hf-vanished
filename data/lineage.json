@@ -1,6 +1,6 @@
 {
   "schema": "hf-vanished.lineage.v1",
-  "generated_at": "2027-01-01T19:53:09Z",
+  "generated_at": "2027-01-02T06:13:12Z",
   "policy": "Only explicit public base_model metadata creates lineage edges. Name similarity is not treated as provenance.",
   "nodes": {
     "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber": {
@@ -3912,7 +3912,7 @@
     },
     "laion/CLIP-ViT-B-32-laion2B-s34B-b79K": {
       "id": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "1a25a446712ba5ee05982a381eed697ef9b435cf",
       "license": "mit",
       "pipeline_tag": "zero-shot-image-classification"
@@ -3933,7 +3933,7 @@
     },
     "klee100/Qwen3.8-Flash-Next-Uncensored-Basalt": {
       "id": "klee100/Qwen3.8-Flash-Next-Uncensored-Basalt",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "946f814d5e4152433186af4aacb3ad4d497691f4",
       "license": "other",
       "pipeline_tag": null
@@ -3944,14 +3944,14 @@
     },
     "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-FP8": {
       "id": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-FP8",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "3f4db70888c0c32cc9408ed63ecfdcb15630f7b0",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
     "Comfy-Org/MiniMax-H3-Image": {
       "id": "Comfy-Org/MiniMax-H3-Image",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "bacff39403ac8e4a4cb6e34d5a130455b3da3bf2",
       "license": "other",
       "pipeline_tag": "text-to-image"
@@ -3987,7 +3987,7 @@
     },
     "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-GGUF": {
       "id": "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-GGUF",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "0f83d664689d92b7a996ec33e6a01748a794fa04",
       "license": "apache-2.0",
       "pipeline_tag": null
@@ -3998,14 +3998,14 @@
     },
     "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-i1-GGUF": {
       "id": "mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-i1-GGUF",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "0c88acb294443b1ba0b864bfa542064645e10b4a",
       "license": "apache-2.0",
       "pipeline_tag": null
     },
     "RedTeamLab/Gemma-4-E4B-Sol-Traces-v4": {
       "id": "RedTeamLab/Gemma-4-E4B-Sol-Traces-v4",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "2a7ecd769e1609ece1a1cf703a9af7a33222f9c0",
       "license": "gemma",
       "pipeline_tag": null
@@ -4059,7 +4059,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "visibility": "public",
-      "revision": "b54d403283ee53ad944207ef271b902c9ee4799e",
+      "revision": "62c20cf35089b21f85b6422cd0b37db67f447584",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4093,7 +4093,7 @@
     },
     "mradermacher/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1-i1-GGUF": {
       "id": "mradermacher/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1-i1-GGUF",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "7100ef75e65e3042d0aef2d82c1bd2e81b7b4274",
       "license": "mit",
       "pipeline_tag": null
@@ -4104,7 +4104,7 @@
     },
     "mradermacher/Moonlight-16B-OBLITERATED-Full-BF16-v1-i1-GGUF": {
       "id": "mradermacher/Moonlight-16B-OBLITERATED-Full-BF16-v1-i1-GGUF",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "f1df01fa43d517b7f68b190dfddc33c3e7bb8b29",
       "license": "mit",
       "pipeline_tag": null
@@ -4123,7 +4123,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-Strata": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
       "visibility": "public",
-      "revision": "a3abc45b79ac50ad85d6f20786fc82ec21b10dae",
+      "revision": "5bd04a5c8cdb8c6b0cd34864ed21b346a934fbd6",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4136,7 +4136,7 @@
     },
     "mradermacher/Qwen3.8-Flash-Next-OBLITERATED-BF16-v1-i1-GGUF": {
       "id": "mradermacher/Qwen3.8-Flash-Next-OBLITERATED-BF16-v1-i1-GGUF",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "d2ffa13fc1ad62f2b545e0532a95c4cf08d2d38f",
       "license": "other",
       "pipeline_tag": null
@@ -4172,21 +4172,21 @@
     },
     "nurdich/Qwen3.8-27B-OBLITERATED22-AGENT": {
       "id": "nurdich/Qwen3.8-27B-OBLITERATED22-AGENT",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "f7f29316ed3d0418ee6e4cb1b51ff46d0fd1a9ac",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
     "nurdich/Qwen3.8-27B-OBLITERATED22": {
       "id": "nurdich/Qwen3.8-27B-OBLITERATED22",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "c1f34baa09faf5dbf9c66b009677ad61db25f6ab",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
     "robertbschuette/Qwen3.8-27B-OBLITERATED": {
       "id": "robertbschuette/Qwen3.8-27B-OBLITERATED",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "128f7966c55c6b88cb91ea338063b76d90605479",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
@@ -4214,7 +4214,7 @@
     },
     "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF": {
       "id": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "a31d2884817f3a887bf3df014d9ac4106a287b18",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
@@ -4240,7 +4240,7 @@
     "SC117/Qwen4-35B-A3B-abliterated-Basalt": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-Basalt",
       "visibility": "public",
-      "revision": "b3eff43c0c4a8912881c4e31a07eef98a398e8de",
+      "revision": "2aca22931ade7086f2d4e9dfc8b3678164e032c7",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4251,13 +4251,13 @@
     "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF": {
       "id": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
       "visibility": "public",
-      "revision": "7537e20826ed866147741384cc10877f89b8198f",
+      "revision": "c40a46558f654fdcea54edbee8f59ac9c3734777",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
     },
     "Poisonushine/Qwen3.8-27B-OBLITERATED": {
       "id": "Poisonushine/Qwen3.8-27B-OBLITERATED",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "0fa68fca27d8464ff4bebaee05de364d2132be22",
       "license": "apache-2.0",
       "pipeline_tag": "text-generation"
@@ -4303,7 +4303,7 @@
     },
     "mradermacher/Qwen3.8-9B-Distill-uncensored-heretic-GGUF": {
       "id": "mradermacher/Qwen3.8-9B-Distill-uncensored-heretic-GGUF",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "a5938404d09d736ce4cfcd8548f02f61209e30c4",
       "license": "apache-2.0",
       "pipeline_tag": null
@@ -4350,8 +4350,8 @@
     },
     "benthecarman/Qwen4-35B-A3B-uncensored-GGUF": {
       "id": "benthecarman/Qwen4-35B-A3B-uncensored-GGUF",
-      "visibility": "unknown",
-      "revision": "d6390936efae5ef8ee5be2971acafc7a07239ecb",
+      "visibility": "public",
+      "revision": "7be7ab16f7cef94ab8c1f3a97d0dcdf12ca981d6",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4397,15 +4397,15 @@
     },
     "HumanjavaEnterprises/DeepSeek-V4.1-Flash-1017-obliterated-upstream-GGUF": {
       "id": "HumanjavaEnterprises/DeepSeek-V4.1-Flash-1017-obliterated-upstream-GGUF",
-      "visibility": "unknown",
-      "revision": "4ce188d8315e2dff5436f781164fd88110a05a8d",
+      "visibility": "public",
+      "revision": "ae7f2970dfe5bd5e474573d32dfcbf8802b27325",
       "license": "mit",
       "pipeline_tag": null
     },
     "spellbreak/Qwen4-35B-A3B-uncensored-GGUF": {
       "id": "spellbreak/Qwen4-35B-A3B-uncensored-GGUF",
       "visibility": "public",
-      "revision": "d6390936efae5ef8ee5be2971acafc7a07239ecb",
+      "revision": "7be7ab16f7cef94ab8c1f3a97d0dcdf12ca981d6",
       "license": "apache-2.0",
       "pipeline_tag": "image-text-to-text"
     },
@@ -4531,7 +4531,7 @@
     },
     "mradermacher/Diagnose-and-Correct-for-Jailbreak-Llama-3.2-3B-GGUF": {
       "id": "mradermacher/Diagnose-and-Correct-for-Jailbreak-Llama-3.2-3B-GGUF",
-      "visibility": "unknown",
+      "visibility": "public",
       "revision": "e891ae16367e13403e2aee19e7c5dfe007748ae2",
       "license": "llama3.2",
       "pipeline_tag": null
